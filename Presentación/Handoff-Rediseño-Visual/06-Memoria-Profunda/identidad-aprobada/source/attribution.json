@@ -1,0 +1,30 @@
+{
+  "approvedBy": "Diego Caballero",
+  "approvalDate": "2026-10-15",
+  "approvalQuote": "ganó el batería en marcha",
+  "approvalSource": "Mensaje directo de Diego en el chat ZMD Logo",
+  "conceptNumber": 44,
+  "conceptName": "Batería en marcha",
+  "symbolAuthor": "Claude Opus 5.5",
+  "effort": "medium",
+  "promptId": "43fb51f7ad5047d79ad5eaad5cda1826",
+  "sessionId": "sess_37e80d3f-6e80-4e26-8f9f-4d1137631001",
+  "symbolBodySha256": "184c5494d1e240deb30838464edd1a65523cf2cf60a7ca6d060646f881669833",
+  "receivedResponse": "AWS-Hackaton-ui/explorations/logo-40/round-3/kiro/responses/batch-42-46.json",
+  "production": "Codex: empaquetado, composición compacta, recorte del lienzo, exportaciones y verificación; símbolo sin redibujar.",
+  "wordmark": "Nombre común anterior, Manrope 720/450 con licencia OFL; trazados conservados.",
+  "originals": [
+    {
+      "path": "source/original/symbol.svg",
+      "sha256": "45a1f803243520e752a9cfa0ab9645f8f8f08461c57394a31555440ab2253478"
+    },
+    {
+      "path": "source/original/logo-light.svg",
+      "sha256": "e47510e1f44bd32134e5acd07db43bcf2f2c51ebc104f66ed6445f04437eecd6"
+    },
+    {
+      "path": "source/original/logo-dark.svg",
+      "sha256": "59ae2cb0c2985da3bb099fa722d310f7450da4505db948eb4eea9ce87639f7e9"
+    }
+  ]
+}

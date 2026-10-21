@@ -1,0 +1,71 @@
+{
+  "checked_at": "2026-10-16",
+  "resources": 11,
+  "selected_files": 8,
+  "reference_only": 3,
+  "folder_bytes": 15564480,
+  "within_20_MB": true,
+  "file_checks": [
+    {
+      "id": "01-santiago-skyline",
+      "exists": true,
+      "sha256_matches": true,
+      "dimensions_match": true,
+      "image_verified": true
+    },
+    {
+      "id": "02-santiago-noche",
+      "exists": true,
+      "sha256_matches": true,
+      "dimensions_match": true,
+      "image_verified": true
+    },
+    {
+      "id": "03-fcfm-fachada",
+      "exists": true,
+      "sha256_matches": true,
+      "dimensions_match": true,
+      "image_verified": true
+    },
+    {
+      "id": "04-ann-arbor-aerea",
+      "exists": true,
+      "sha256_matches": true,
+      "dimensions_match": true,
+      "image_verified": true
+    },
+    {
+      "id": "05-bus-santiago",
+      "exists": true,
+      "sha256_matches": true,
+      "dimensions_match": true,
+      "image_verified": true
+    },
+    {
+      "id": "10-reparto-electrico-chile",
+      "exists": true,
+      "sha256_matches": true,
+      "dimensions_match": true,
+      "image_verified": true
+    },
+    {
+      "id": "11-carga-terminal-alameda",
+      "exists": true,
+      "sha256_matches": true,
+      "dimensions_match": true,
+      "image_verified": true
+    },
+    {
+      "id": "09-concepto-logistica-ia",
+      "exists": true,
+      "sha256_matches": true,
+      "dimensions_match": true,
+      "image_verified": true
+    }
+  ],
+  "missing_local_links": [],
+  "visual_review": "Hoja de contacto de8recursos seleccionados revisada; v1 yv2 inspeccionadas a tamaño completo envisor; v2 separa cargador/depósito.",
+  "product_files_modified": false,
+  "pptx_modified": false,
+  "git_mutations": false
+}

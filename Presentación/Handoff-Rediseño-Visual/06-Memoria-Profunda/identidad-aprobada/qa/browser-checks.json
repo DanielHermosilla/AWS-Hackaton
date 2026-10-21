@@ -1,0 +1,311 @@
+{
+  "status": "passed",
+  "date": "2026-10-15T16:09:12.765Z",
+  "browser": "Chrome headless",
+  "checks": [
+    {
+      "name": "1440px: no horizontal overflow",
+      "passed": true,
+      "evidence": {
+        "overflow": false,
+        "imagesLoaded": true,
+        "fontLoaded": true,
+        "compactRatio": 4.25
+      }
+    },
+    {
+      "name": "1440px: images, local font and logo ratio",
+      "passed": true
+    },
+    {
+      "name": "800px: no horizontal overflow",
+      "passed": true,
+      "evidence": {
+        "overflow": false,
+        "imagesLoaded": true,
+        "fontLoaded": true,
+        "compactRatio": 4.25
+      }
+    },
+    {
+      "name": "800px: images, local font and logo ratio",
+      "passed": true
+    },
+    {
+      "name": "390px: no horizontal overflow",
+      "passed": true,
+      "evidence": {
+        "overflow": false,
+        "imagesLoaded": true,
+        "fontLoaded": true,
+        "compactRatio": 4.25
+      }
+    },
+    {
+      "name": "390px: images, local font and logo ratio",
+      "passed": true
+    },
+    {
+      "name": "319px: no horizontal overflow",
+      "passed": true,
+      "evidence": {
+        "overflow": false,
+        "imagesLoaded": true,
+        "fontLoaded": true,
+        "compactRatio": 4.25
+      }
+    },
+    {
+      "name": "319px: images, local font and logo ratio",
+      "passed": true
+    },
+    {
+      "name": "Theme uses inverse logo and mint symbol on the real dark surface",
+      "passed": true,
+      "evidence": {
+        "pressed": "true",
+        "logo": "svg/logo-inverse.svg",
+        "symbol": "svg/symbol-mint.svg",
+        "background": "rgb(20, 37, 31)"
+      }
+    },
+    {
+      "name": "Theme toggle works from keyboard",
+      "passed": true
+    },
+    {
+      "name": "Logo-only links expose their destination",
+      "passed": true
+    },
+    {
+      "name": "logo-black.svg: painted vector bounds fit the canvas",
+      "passed": true,
+      "evidence": {
+        "x": 11.75,
+        "y": 15.75,
+        "w": 235.6173095703125,
+        "h": 33.49000549316406,
+        "canvas": [
+          0,
+          0,
+          272,
+          64
+        ]
+      }
+    },
+    {
+      "name": "logo-inverse.svg: painted vector bounds fit the canvas",
+      "passed": true,
+      "evidence": {
+        "x": 11.75,
+        "y": 15.75,
+        "w": 235.6173095703125,
+        "h": 33.49000549316406,
+        "canvas": [
+          0,
+          0,
+          272,
+          64
+        ]
+      }
+    },
+    {
+      "name": "logo-white.svg: painted vector bounds fit the canvas",
+      "passed": true,
+      "evidence": {
+        "x": 11.75,
+        "y": 15.75,
+        "w": 235.6173095703125,
+        "h": 33.49000549316406,
+        "canvas": [
+          0,
+          0,
+          272,
+          64
+        ]
+      }
+    },
+    {
+      "name": "logo.svg: painted vector bounds fit the canvas",
+      "passed": true,
+      "evidence": {
+        "x": 11.75,
+        "y": 15.75,
+        "w": 235.6173095703125,
+        "h": 33.49000549316406,
+        "canvas": [
+          0,
+          0,
+          272,
+          64
+        ]
+      }
+    },
+    {
+      "name": "signature-black.svg: painted vector bounds fit the canvas",
+      "passed": true,
+      "evidence": {
+        "x": 12.812999725341797,
+        "y": 12.160000801086426,
+        "w": 166.37399291992188,
+        "h": 59.68000030517578,
+        "canvas": [
+          0,
+          0,
+          192,
+          84
+        ]
+      }
+    },
+    {
+      "name": "signature-inverse.svg: painted vector bounds fit the canvas",
+      "passed": true,
+      "evidence": {
+        "x": 12.812999725341797,
+        "y": 12.160000801086426,
+        "w": 166.37399291992188,
+        "h": 59.68000030517578,
+        "canvas": [
+          0,
+          0,
+          192,
+          84
+        ]
+      }
+    },
+    {
+      "name": "signature-white.svg: painted vector bounds fit the canvas",
+      "passed": true,
+      "evidence": {
+        "x": 12.812999725341797,
+        "y": 12.160000801086426,
+        "w": 166.37399291992188,
+        "h": 59.68000030517578,
+        "canvas": [
+          0,
+          0,
+          192,
+          84
+        ]
+      }
+    },
+    {
+      "name": "signature.svg: painted vector bounds fit the canvas",
+      "passed": true,
+      "evidence": {
+        "x": 12.812999725341797,
+        "y": 12.160000801086426,
+        "w": 166.37399291992188,
+        "h": 59.68000030517578,
+        "canvas": [
+          0,
+          0,
+          192,
+          84
+        ]
+      }
+    },
+    {
+      "name": "symbol-black.svg: painted vector bounds fit the canvas",
+      "passed": true,
+      "evidence": {
+        "x": 6,
+        "y": 22,
+        "w": 84,
+        "h": 52,
+        "canvas": [
+          0,
+          0,
+          96,
+          96
+        ]
+      }
+    },
+    {
+      "name": "symbol-currentcolor.svg: painted vector bounds fit the canvas",
+      "passed": true,
+      "evidence": {
+        "x": 6,
+        "y": 22,
+        "w": 84,
+        "h": 52,
+        "canvas": [
+          0,
+          0,
+          96,
+          96
+        ]
+      }
+    },
+    {
+      "name": "symbol-ink.svg: painted vector bounds fit the canvas",
+      "passed": true,
+      "evidence": {
+        "x": 6,
+        "y": 22,
+        "w": 84,
+        "h": 52,
+        "canvas": [
+          0,
+          0,
+          96,
+          96
+        ]
+      }
+    },
+    {
+      "name": "symbol-mint.svg: painted vector bounds fit the canvas",
+      "passed": true,
+      "evidence": {
+        "x": 6,
+        "y": 22,
+        "w": 84,
+        "h": 52,
+        "canvas": [
+          0,
+          0,
+          96,
+          96
+        ]
+      }
+    },
+    {
+      "name": "symbol-white.svg: painted vector bounds fit the canvas",
+      "passed": true,
+      "evidence": {
+        "x": 6,
+        "y": 22,
+        "w": 84,
+        "h": 52,
+        "canvas": [
+          0,
+          0,
+          96,
+          96
+        ]
+      }
+    },
+    {
+      "name": "symbol.svg: painted vector bounds fit the canvas",
+      "passed": true,
+      "evidence": {
+        "x": 6,
+        "y": 22,
+        "w": 84,
+        "h": 52,
+        "canvas": [
+          0,
+          0,
+          96,
+          96
+        ]
+      }
+    },
+    {
+      "name": "No JavaScript errors in preview",
+      "passed": true,
+      "evidence": []
+    }
+  ],
+  "scope": "Local artifact and prepared integration examples; not a full webapp integration test."
+}

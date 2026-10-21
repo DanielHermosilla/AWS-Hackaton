@@ -1,0 +1,1791 @@
+{
+  "date": "2026-10-16T11:48:03.172232+00:00",
+  "original_prompts": [
+    {
+      "source": "/Users/caballero/.codex/attachments/fd37c095-29df-4271-ac3b-79f432179e63/Pasted text.txt",
+      "copy": "00-Originales/01-Prompt-ZMD-Memory-INTEGRO.txt",
+      "sha256": "0131380055f69581c336002d268b02b71b3fbe256aae7bd4ff05730a4ed38a53",
+      "identical": true,
+      "bytes": 29547
+    },
+    {
+      "source": "/Users/caballero/.codex/attachments/839a3fca-b0e3-4646-ae0a-03d9632cc17d/Pasted text.txt",
+      "copy": "00-Originales/02-Prompt-Convergencia-Final-INTEGRO.txt",
+      "sha256": "9e01d9d6f6555f0f0e91b83d8c386bcccaf4fbe6d2954c7155f738942530021d",
+      "identical": true,
+      "bytes": 38031
+    },
+    {
+      "source": "/Users/caballero/.codex/attachments/b0095f82-e739-46ce-a203-4f82757d3c55/Pasted text.txt",
+      "copy": "00-Originales/03-Prompt-Sesion-Madre-INTEGRO.txt",
+      "sha256": "ebc23b8d10e3de0a9da21b3491b27811cefec744662fc36de05398692fffac71",
+      "identical": true,
+      "bytes": 7120
+    },
+    {
+      "source": "/Users/caballero/.codex/attachments/741c5e5c-169c-4e3e-8a80-d0bf387ed513/Pasted text.txt",
+      "copy": "00-Originales/04-Prompt-Integracion-Producto-INTEGRO.txt",
+      "sha256": "dad0781d28d83ac57c602c0b1da8195101c2dd98bdcf28d878c4105dab4b4568",
+      "identical": true,
+      "bytes": 17859
+    }
+  ],
+  "snapshot_commit": "5d8745e3faa90b9ae4aca541ad90f665c6974b3a",
+  "files": [
+    {
+      "path": ".gitignore",
+      "git_blob": "51067a9007bf8e495cf8dcd9d8c0a2767d137abb",
+      "sha256": "44278dea706c3d4b7e3c4e94804ca282b088c837aa00120a1ee99668630fc079"
+    },
+    {
+      "path": "AGENTS.md",
+      "git_blob": "648de7f8bd29adb5e7056d1d8882ad7c19103f86",
+      "sha256": "bb92d5beceed1f512e122276cc1765edb6c5721b52f6ef5c728c7aecb82fb46a"
+    },
+    {
+      "path": "README.md",
+      "git_blob": "693d3543fa77c20bfda60e724236c019497e91ab",
+      "sha256": "2bb0599aec416998e01bc2d71d25e0b38ad8fca107428a6a293de0cbd6c99068"
+    },
+    {
+      "path": "STRUCTURE.md",
+      "git_blob": "7108f4c51f8f9dcf7ae02233b0d9a60566346da4",
+      "sha256": "5a860f8c820913967f026890d1cb5badbb1d494fcc7bd4232114f5d953e10f73"
+    },
+    {
+      "path": "backend/API_CONTRACT.md",
+      "git_blob": "91f6ce8243baf16d83922391df2a15f41e2d2b11",
+      "sha256": "07156be25eeb0cd48255e2f01df75ac72a9fa6254b48afd1b39d6753ca558b23"
+    },
+    {
+      "path": "backend/__init__.py",
+      "git_blob": "debe205208b811f53d1f0eb73b3f9ad0adf017a6",
+      "sha256": "28c58a5b6f538b22292a6d4aa7ded090765a0f2f163c084e19381f3c2b2598fc"
+    },
+    {
+      "path": "backend/bedrock_session.py",
+      "git_blob": "0a43e8cded1a5277c44216a9e530544b07e18fac",
+      "sha256": "4602e0b8e1806a883fd6911fa56a14129188c010b7c2ac7ae0fc4824d034071f"
+    },
+    {
+      "path": "backend/daniel_adapter.py",
+      "git_blob": "e1a0396cf3a4b3d3d8276f5ee6d53781c609bf1d",
+      "sha256": "eac0456b73c28c66e85c1bcfa5f3d9ec691b2c87c52fdb86bae8d80e89d874dd"
+    },
+    {
+      "path": "backend/fixtures/native-operations-request.json",
+      "git_blob": "336748889afe165a31b001c5381b74d1a4276e25",
+      "sha256": "5219808c9fb4f60006d51b62900dd374b6aa204e0429417bd7c64d839855e1ed"
+    },
+    {
+      "path": "backend/fixtures/native-operations-response.json",
+      "git_blob": "8dc87b57a9afcca9f23c765cabc2b32f6442007f",
+      "sha256": "034ba1a2cc544c13c127183ac7b4256c8674672060bbc85fd7b7fa2fa30bff44"
+    },
+    {
+      "path": "backend/fixtures/native-request.json",
+      "git_blob": "d78f2b2e499d47b77b872fd0047a3bd937e775f3",
+      "sha256": "e29ad7a4f8002c8536797113664a765f1934d5f2a9e06388672cf9b5b70af116"
+    },
+    {
+      "path": "backend/fixtures/native-response.json",
+      "git_blob": "98d6c8f3498df178d7cbedcb180401d693c74afc",
+      "sha256": "d74cb301998e22035ff1405b4b4eb0c321c35babb9e9fa393e8a06db8be6e7d3"
+    },
+    {
+      "path": "backend/fixtures/synthetic-prepare-request.json",
+      "git_blob": "2085e777375d5370a5b823430e2845c8561b2fa3",
+      "sha256": "15ea98d0f63ec7dbe64ab7d31585af59aa7631208ccff6e1007673a3b967bac2"
+    },
+    {
+      "path": "backend/history_store.py",
+      "git_blob": "b522a883aa2bdb8102dded23f64e9f8d4516f0e9",
+      "sha256": "e8ac4fb135e826cdf4d740f5ec576e10852951fa041af1d2cd6f3d5f8539181d"
+    },
+    {
+      "path": "backend/local_server.py",
+      "git_blob": "ce584f7d28de19ad60dcd11d1fd54c692ca2e7da",
+      "sha256": "09b4afbff9ddda838aa174ad258616d82cfbd461c08890d217ba79102e7e0e0c"
+    },
+    {
+      "path": "backend/runtime.py",
+      "git_blob": "99fc1262871e0236f29890eb1ef4d6c26e02256b",
+      "sha256": "2da2c9340c4e099342ada4070783f52d7eb7e5f822887ca766fe86d41d0af59a"
+    },
+    {
+      "path": "backend/scenarios.py",
+      "git_blob": "5f3b41d783add943d38c1836804e79869b59a13f",
+      "sha256": "989ae436c5042927d4db598bf1e871dfbe9334a635f8b691f66c1872876b7d5f"
+    },
+    {
+      "path": "backend/service.py",
+      "git_blob": "06a27020367a5f78deb734ab6b1016d0d4db027f",
+      "sha256": "6b442ebc613d38654cb33129685e8997fa025a44f14d124ba6aa1e0c25001683"
+    },
+    {
+      "path": "config/benchmark-impact.example.json",
+      "git_blob": "e904678c6fe8c61e8b967b5f9d3c5da4428eb759",
+      "sha256": "96571a93611bfba1237840577ddc3a6ac486bb12fff993dea941b1a4a82d0dfd"
+    },
+    {
+      "path": "config/benchmark-scenarios.example.json",
+      "git_blob": "59b2b7552d3743fb029aa7a2e9b369d7798654b3",
+      "sha256": "31d8ed7ff586875d153f521c2682329a255a222698a4f77422f33b64c424d716"
+    },
+    {
+      "path": "config/default.json",
+      "git_blob": "e1a3d0f69a375c485501e4e3b5e7c9ed57f9b97b",
+      "sha256": "5bc1ebaf2e3d52cdeab30cfb7d0e2139d38e9a7b4422f586e96b824c7ff5a4cd"
+    },
+    {
+      "path": "config/operations.example.json",
+      "git_blob": "c706adc8f5289a4dc76b52d9377a48a25bb9074f",
+      "sha256": "5a564e1f0a25767b9043aa6e9a78e50c6f4a79b41850320a6f7950df4a999ec6"
+    },
+    {
+      "path": "config/presentation-impact.json",
+      "git_blob": "c1f12fc77a117f3a46e71e4966f5666b07e84c04",
+      "sha256": "f2a9d04af51fc5db268680577316a328d00c289350395c949555d7e74f3a0c0f"
+    },
+    {
+      "path": "config/presentation-impact.optimistic.json",
+      "git_blob": "d21f45beadf9a350d9a8057ced71b01c8fe9d51f",
+      "sha256": "8fc1d636e3a9258673019293a640fde638838c11fce367e8ac30e9c338f47782"
+    },
+    {
+      "path": "diccionario.md",
+      "git_blob": "663766c35b50ebeb06a1ebdd1ed06f4ac735c723",
+      "sha256": "4edb326c42c5bdb8b313446d6e9fa23c27dca5e96bc238f988ff6ea9d51998f6"
+    },
+    {
+      "path": "docs/ZMD-MASTER-CONTEXT.md",
+      "git_blob": "40bd294494d607c7e0de2d9d6cf90a789acd0ccf",
+      "sha256": "0cd806c755449cd4ebc7a0a52ec58e7000d721c4dba0efb855a573008d45d66a"
+    },
+    {
+      "path": "docs/ZMD-ORCHESTRATION.md",
+      "git_blob": "57818d63ad35430c0e2cdf35b0deef1c16039b83",
+      "sha256": "9b58f02713c4886d5d30dfa77f10cd154a74b019b175e1562458c4f0d7c3d46e"
+    },
+    {
+      "path": "docs/benchmark-evidence.md",
+      "git_blob": "92fba513527519ca755822aa4c9dede9b2029868",
+      "sha256": "f4acd278463771b96b4a65687f4f2bb5e87e639a4dcb648c11aebea3dd1a8f87"
+    },
+    {
+      "path": "docs/benchmark-llm.md",
+      "git_blob": "5958ea708f89a1f9aafe298b49270b2b1407ed7b",
+      "sha256": "5916dbc94f5c19a64a2ee781d6902c904a61246d3489887c04cd83e1f755f7f5"
+    },
+    {
+      "path": "docs/benchmark-presentation.md",
+      "git_blob": "af771cea4d39c15703be5d818c2c9438eaf2fab7",
+      "sha256": "dc276b70e5a193784b4a6730d3cf02b6e66464df19feeedda3a18e4f9c086009"
+    },
+    {
+      "path": "docs/benchmark-results-2026-10-16.md",
+      "git_blob": "df01f6a6033ccda9e5d55a99f8427718fa3423af",
+      "sha256": "5b117a598d9b6b82459b2f47cd89ec1b6d489634958e0f1543b7668981924321"
+    },
+    {
+      "path": "docs/benchmarks/2026-10-16/.gitattributes",
+      "git_blob": "dd3834ce5c633d2cc971ad70d72e2417c87878e9",
+      "sha256": "21dddf4780132f4b11381828276fcbf4a91871e2aa2da81b20539b98d74b5e7a"
+    },
+    {
+      "path": "docs/benchmarks/2026-10-16/README.md",
+      "git_blob": "193f4c1a2e952211e1a8ab8ae96449a48335f3ec",
+      "sha256": "9f4cb225da860bb5d463c932e5e53a7c7d4a9113990dc258332adc9d17517370"
+    },
+    {
+      "path": "docs/benchmarks/2026-10-16/SHA256.json",
+      "git_blob": "9e8e681ec515263883efd3b2863122da4634a387",
+      "sha256": "0d19b94280ff59ce77c3efdd67fb7f322abc2542af92e55387a41e457d7a7858"
+    },
+    {
+      "path": "docs/benchmarks/2026-10-16/arithmetic-audit.json",
+      "git_blob": "e65887a9d61d5c0a9d6933e2c84391e0a20cbcc2",
+      "sha256": "cfeb063c08a4a6c2f1065737be690aee57e47c0823e348818b2d5b98c7fe682c"
+    },
+    {
+      "path": "docs/benchmarks/2026-10-16/benchmark-hackathon-2026-10-16.pdf",
+      "git_blob": "2988a65eabcf1320f4db56dd29ea5d09824bd1c7",
+      "sha256": "acb9d811d263b0008cb01d7550fdd1b5bbebb7b63d675ef4ab77ed219f895b4a"
+    },
+    {
+      "path": "docs/benchmarks/2026-10-16/callback-notification-delays.csv",
+      "git_blob": "654493f65e2b40a74136ec4fb841606c445d770c",
+      "sha256": "e96159eccb04efef4939b45e2ec02e7644b2166e27f440962179faf3b55f12eb"
+    },
+    {
+      "path": "docs/benchmarks/2026-10-16/callbacks-kpis.csv",
+      "git_blob": "f26edfbc9c4e1016425856706e0d61def504959b",
+      "sha256": "8ae88429375293a06eb4976712428269719e0d66acd996474edf46c01cd49bfe"
+    },
+    {
+      "path": "docs/benchmarks/2026-10-16/callbacks-pairs.csv",
+      "git_blob": "2cf594a71a60d12a5a3c717b8661c70909282ea0",
+      "sha256": "f56c878b04e2c0e370bb133334f74db14d93a79c7206d17799be2c263e52f443"
+    },
+    {
+      "path": "docs/benchmarks/2026-10-16/campaign-inventory.csv",
+      "git_blob": "d5bce5394778c5345e116f09956982bfdb57c7de",
+      "sha256": "c4329941c092c8f59b5484f60f875f9ac989a52405c0621e4aa617d738f1b03f"
+    },
+    {
+      "path": "docs/benchmarks/2026-10-16/figures/callback-notification-delay-waves.png",
+      "git_blob": "51a7f4cc5751e81db6cc042dd666395e6d5a2992",
+      "sha256": "024242ac817e13cc713a96ed525fe01dfc31e6e9dfb6edb6ceb37abbcb6c0761"
+    },
+    {
+      "path": "docs/benchmarks/2026-10-16/figures/callback-notification-delay-waves.svg",
+      "git_blob": "0cb5db494ec70a70030700556067758628381a3c",
+      "sha256": "e76b9457d6e4c7588e848d2b11e68c08f9da192ce90fde4e370207c95223c874"
+    },
+    {
+      "path": "docs/benchmarks/2026-10-16/figures/callback-notification-delay.png",
+      "git_blob": "6c445541fdd3b2c159bf5ef13ba6e3068a323cf8",
+      "sha256": "d9bdeb6e488cdc2dce324fe9ec57ab9175aba1547f7c3c8ff32bbf1b44d2cd85"
+    },
+    {
+      "path": "docs/benchmarks/2026-10-16/figures/callback-notification-delay.svg",
+      "git_blob": "9b5005287ba16443185f95d40c265c4ee68e81c1",
+      "sha256": "342efe111af6c3a4dcef1766a36a617c7063f9efcc559ffbf331fc31377cb508"
+    },
+    {
+      "path": "docs/benchmarks/2026-10-16/figures/competition-route-battery.png",
+      "git_blob": "b9ad6e089316f7e8fafa2a6292ef461172e7a1fc",
+      "sha256": "616f47b71752106ba4fe520dbaf71c010cfc194f30c37d181c4feded176e6aea"
+    },
+    {
+      "path": "docs/benchmarks/2026-10-16/figures/competition-route-battery.svg",
+      "git_blob": "3c727c4dce711438cf5dd1f3b2e11fbac4db7f89",
+      "sha256": "8de7e7c3fa95c3deade646e85132bda614a98065040c58b567e2066398926950"
+    },
+    {
+      "path": "docs/benchmarks/2026-10-16/figures/evaluation_access250-route-battery.png",
+      "git_blob": "a973ed3b433c32f65417729e8f01e64c2a7527b4",
+      "sha256": "72ece0c7c06e8ad6cf5bf427373a7c057174d10f07154d11224ede2811517abb"
+    },
+    {
+      "path": "docs/benchmarks/2026-10-16/figures/evaluation_access250-route-battery.svg",
+      "git_blob": "8c7149f6cf125305b25bcdc845fd9765045779ee",
+      "sha256": "66eaab5cc5ef207fe7c37047cb8e8753f8ed49749a53c9b9a5335978a82f1a0c"
+    },
+    {
+      "path": "docs/benchmarks/2026-10-16/figures/llm-comparator-effect.png",
+      "git_blob": "9a1d6afb65b38e745b587df691be6c81925b2410",
+      "sha256": "eb479e39c3b0ca9f025e712fc277d87a8f44155c48458594546388da4d6e3557"
+    },
+    {
+      "path": "docs/benchmarks/2026-10-16/figures/llm-comparator-effect.svg",
+      "git_blob": "b63c59c34b19a7d6c1fb9247baa0cbcd4fdc2716",
+      "sha256": "b54320662ec4718387daa04f59014946b3d57866e70dec699f31ad3b2cd54c75"
+    },
+    {
+      "path": "docs/benchmarks/2026-10-16/figures/llm-demo-200-customers.png",
+      "git_blob": "690c775bdd420fd84bdc1211b325eaf66905b754",
+      "sha256": "4d3d06d30d82dd8d668ca214b81365443d82306e177fec2c9b4b1d1d36716b3e"
+    },
+    {
+      "path": "docs/benchmarks/2026-10-16/figures/llm-demo-200-customers.svg",
+      "git_blob": "e4e1689682c2860006549c96b15bc2fb2f3043ec",
+      "sha256": "a6fcbaf640b84c8af4f5789a54b93f7437a1eaebe2e91c510cebae6d2264819f"
+    },
+    {
+      "path": "docs/benchmarks/2026-10-16/figures/llm-net-savings.png",
+      "git_blob": "7e48d0b7ba81cb06e600760e6afb6aa6daefe738",
+      "sha256": "408fe871d556a0abc4607fedce14126ef4c9ff5d6d049f864e997b37411349dc"
+    },
+    {
+      "path": "docs/benchmarks/2026-10-16/figures/llm-net-savings.svg",
+      "git_blob": "74f06c8368e60cdb1fcd2a718b98b5132afb0feb",
+      "sha256": "0a56deef2debee4b1f5a0ff3b4b3b9bae19f274c871786ec253e58d5bd0ef380"
+    },
+    {
+      "path": "docs/benchmarks/2026-10-16/figures/official-energy.png",
+      "git_blob": "e2c03a097fc27f47f6d75e1406f149d6ac94673f",
+      "sha256": "d8f4f449ba5f43c2380c1d9494a1d1e5be1b22384e9d72681adccaa03ea9a981"
+    },
+    {
+      "path": "docs/benchmarks/2026-10-16/figures/official-energy.svg",
+      "git_blob": "4d842355ecb5bb3636afb143b7dbf508be65dab5",
+      "sha256": "c664a1c904a87af8a351864d2ae46b40187a118379218ca7098b7c51ba918b9f"
+    },
+    {
+      "path": "docs/benchmarks/2026-10-16/figures/official-time-breakdown.png",
+      "git_blob": "36c0d24ef05ef69899501972060bf27429886d2f",
+      "sha256": "bddb3360e96c821a4017cc3aa26b6152ab84be475df8645aa6388081ac54e981"
+    },
+    {
+      "path": "docs/benchmarks/2026-10-16/figures/official-time-breakdown.svg",
+      "git_blob": "cb9c9dfce8f88cf02cdc47a49b6cb6068bf3611b",
+      "sha256": "010866f529987c4bec8d28a2b8d19663a92d9276c4702951ef575202883581c4"
+    },
+    {
+      "path": "docs/benchmarks/2026-10-16/figures/scalability-coverage.png",
+      "git_blob": "96d091561a235ba882ba431d3e7d2de38500c5b8",
+      "sha256": "bfb819c23f9067725bbc7f78e5b5504cb7b361e193b103036519bbc56b5b343f"
+    },
+    {
+      "path": "docs/benchmarks/2026-10-16/figures/scalability-coverage.svg",
+      "git_blob": "b4a86903fdc3c622a37ac1b65991f77e8fea3e71",
+      "sha256": "c77c887bf9c89043ff07bf3ef39aee959704f51be28bf5805bfcd62d983104c9"
+    },
+    {
+      "path": "docs/benchmarks/2026-10-16/figures/scalability-fleet.png",
+      "git_blob": "64d2af7df4124c6848d96bdf45b3318cc201275b",
+      "sha256": "a5f8245f57e139107817ac13b40c81af439cd2e62dad448900008b1b37a7953c"
+    },
+    {
+      "path": "docs/benchmarks/2026-10-16/figures/scalability-fleet.svg",
+      "git_blob": "03f6018c188c7354fce6531201d039a537091016",
+      "sha256": "222f7e18323012f527d25e534bd07592afcfa696652017b414f3e392a039a180"
+    },
+    {
+      "path": "docs/benchmarks/2026-10-16/fleet-kpis.csv",
+      "git_blob": "000e34a473e5b1632f74c2843959058e05ed08a0",
+      "sha256": "a27ec697946768944cc8690abcd1d9ea31feabbe35617cd44bbc2735f8e0105a"
+    },
+    {
+      "path": "docs/benchmarks/2026-10-16/fleet-pairs.csv",
+      "git_blob": "f44189cd1adf66c1e5cbb78cddd7b4ac825ccebd",
+      "sha256": "d9be1827731f3c12b0a5cf71c164df630bf3055a6da2d5e43226590fdf551146"
+    },
+    {
+      "path": "docs/benchmarks/2026-10-16/llm-decisions.csv",
+      "git_blob": "23bb86b5c162cbb32c920bf436344d5f915cea67",
+      "sha256": "cbf97bc8e23bf1915f72316f5492f193d904528a85737523061f6362d77fdcd2"
+    },
+    {
+      "path": "docs/benchmarks/2026-10-16/official-kpis.csv",
+      "git_blob": "0a46b11ba73d72337e0b1f76987c3f0493dac90c",
+      "sha256": "2af64aa378e370793820b282131e68265e25ae4445c279972c8c19d0bee3775d"
+    },
+    {
+      "path": "docs/benchmarks/2026-10-16/official-runs.csv",
+      "git_blob": "661654a2240748c18d0d9c1aeddeca874adc8efe",
+      "sha256": "570352ff1226aaa48b887ca0d45178b94d3af622871d99fdb13e33f0ce7929e1"
+    },
+    {
+      "path": "docs/benchmarks/2026-10-16/phase-b/all-reference-pairs.csv",
+      "git_blob": "75afad55926c8b9218e7df99455baf2bcbf5c33b",
+      "sha256": "6e94db770aa8f24a79df2a5fb97fcf7edbad71409a10c4cc826e85af1a9984f8"
+    },
+    {
+      "path": "docs/benchmarks/2026-10-16/phase-b/factors.json",
+      "git_blob": "380aeca88db0c31ad05e6e7f9088d0e41bd23a69",
+      "sha256": "ed45475a6e20be4ecb69e2c661d9a78326b669e8b8850d1f547aa96f3ea056f7"
+    },
+    {
+      "path": "docs/benchmarks/2026-10-16/phase-b/kpis.csv",
+      "git_blob": "bed592030708e8844c0f43913bb3c7884eeedfeb",
+      "sha256": "ab2e566bf0056711a82db4f2b5f89c93b6552a562bb2890eded3bb751963a24e"
+    },
+    {
+      "path": "docs/benchmarks/2026-10-16/phase-b/llm-impact.csv",
+      "git_blob": "7c148a6e8bd1a52696aba04dd7641f8657e3701c",
+      "sha256": "2e48f40f2877c69afd0160981b571f2fdd7f5d3bdc88389ba2f99a8d27432a60"
+    },
+    {
+      "path": "docs/benchmarks/2026-10-16/phase-b/paired-impact.csv",
+      "git_blob": "b34f28be6acd47a585b6b98bdf5e69ca43755a4b",
+      "sha256": "171f4ed4c1a5db723a3185a55732131c594807bde5247616d2a32d8c97a214ed"
+    },
+    {
+      "path": "docs/benchmarks/2026-10-16/phase-b/provenance.json",
+      "git_blob": "eaf0e5342e97315b937830e9c0be78fc670375ec",
+      "sha256": "1792deab3643e134e2810236f4872aaa5bf2b5773380d2be4ebb57d8b4f2e072"
+    },
+    {
+      "path": "docs/benchmarks/2026-10-16/phase-c/all-reference-pairs.csv",
+      "git_blob": "fa058624aae1447b7d2d39088fb98161790bf197",
+      "sha256": "78de0a355d066d089cbfb20157fc5758f42ef6949abc758e8fb28c79288ba0e4"
+    },
+    {
+      "path": "docs/benchmarks/2026-10-16/phase-c/factors.json",
+      "git_blob": "380aeca88db0c31ad05e6e7f9088d0e41bd23a69",
+      "sha256": "ed45475a6e20be4ecb69e2c661d9a78326b669e8b8850d1f547aa96f3ea056f7"
+    },
+    {
+      "path": "docs/benchmarks/2026-10-16/phase-c/kpis.csv",
+      "git_blob": "f17ff540c08e537de7c951b3a3c626935aa8d204",
+      "sha256": "bd3a2fab02d1f486ce30b5063f9e198c35af8e4d9ae7587d937f78aaa3399a2e"
+    },
+    {
+      "path": "docs/benchmarks/2026-10-16/phase-c/llm-impact.csv",
+      "git_blob": "10d0c29b166cae890784fd6a6acee49502528626",
+      "sha256": "12094f912bd109424c53f2b98c70f236a25c4c03fad0e8823955fab138a338da"
+    },
+    {
+      "path": "docs/benchmarks/2026-10-16/phase-c/paired-impact.csv",
+      "git_blob": "dca1657c0bf793219026b9b6afc989f2ad68df5d",
+      "sha256": "d6e1eb4e01a403d4e66924a01eaaf9603ed65dce68eb4fa00cd95acb43065f93"
+    },
+    {
+      "path": "docs/benchmarks/2026-10-16/phase-c/provenance.json",
+      "git_blob": "a979f73ebcb989749e4e503612b8bbaf559c11fa",
+      "sha256": "582e57ed60f0ffdade56424304c1d808c318201f60320a1c40a6df1813d475d1"
+    },
+    {
+      "path": "docs/benchmarks/2026-10-16/pilots/phase-a.csv",
+      "git_blob": "532807f96ed85311c7b57577ca53fd804eb36ab7",
+      "sha256": "fd82f9a5b9bd6ea0c0d9fe35eda240a317b39025ee45aaa6d3f8edd237ec91f3"
+    },
+    {
+      "path": "docs/benchmarks/2026-10-16/pilots/phase-b.csv",
+      "git_blob": "222de7c78f83cded7e1ea2e2c9e07b505ed57fca",
+      "sha256": "53386245dd120f0df5d8266010f2b2916852daa12e3ebd9799d12f4f1d29e5b2"
+    },
+    {
+      "path": "docs/benchmarks/2026-10-16/pilots/phase-c.csv",
+      "git_blob": "0647f6661455a55e87528dac833fda230bb892b7",
+      "sha256": "f2915730d9629bfe90462bd9af919e22920ef838fb48413cb96d85678e1b9f98"
+    },
+    {
+      "path": "docs/benchmarks/2026-10-16/prompt-blinding-spot-check.json",
+      "git_blob": "45b67106e4381e6944c65fa13ee8abe2b35fdd55",
+      "sha256": "e9fb0e2343edd85a30bca4f07f4aa4d1635c7261def02f7a64555a4fd54e4188"
+    },
+    {
+      "path": "docs/benchmarks/2026-10-16/provenance/export.json",
+      "git_blob": "50113be878195292ce9edfb3109d245d3e34362a",
+      "sha256": "6279c23438dc40b2aa532fbd907facde6b071b062046319cb23f0d85f248809b"
+    },
+    {
+      "path": "docs/benchmarks/2026-10-16/provenance/fleet-plan.json",
+      "git_blob": "9905e62b6e744ae97ef7482c0eaba283d316b1f5",
+      "sha256": "6beadfbcf163d79ddc160836c41fe25e7ddd18bfbcdfc5857a6ee23869ec91f0"
+    },
+    {
+      "path": "docs/benchmarks/2026-10-16/provenance/phase-a/frozen-source.json",
+      "git_blob": "b0f1910b4f85018f3da2a8f5c8c94993bbeb03e3",
+      "sha256": "6bb5748ea6cee3b4583c5c210abeccbbdcad179953077a4bf5a9f903e0495af4"
+    },
+    {
+      "path": "docs/benchmarks/2026-10-16/provenance/phase-a/pilot-manifest.json",
+      "git_blob": "f2a7b26a1adc3e579b797a377725aa7a125c3563",
+      "sha256": "c7ae2389edb608aeb2bc30937446a10674471db43c981e7b08899608af63014e"
+    },
+    {
+      "path": "docs/benchmarks/2026-10-16/provenance/phase-a/presentation-plan.json",
+      "git_blob": "d31d07a9fafa38004d4107a455e55ff8a85f27ac",
+      "sha256": "a83d8b86cff389f655bc431f26f7f130c8a51514f232de74b3dfebda3303ac1c"
+    },
+    {
+      "path": "docs/benchmarks/2026-10-16/provenance/phase-b/comparison-manifest.json",
+      "git_blob": "ef104eddf33d8cf8211f739aaf14f510405e4a4c",
+      "sha256": "d512865db06ec812bcf47bed2f9cf045a2b0db68a5b4e70cc84e357b4b33d238"
+    },
+    {
+      "path": "docs/benchmarks/2026-10-16/provenance/phase-b/frozen-source.json",
+      "git_blob": "679bebbd944540ed6a81fda790954c934c6269aa",
+      "sha256": "7fd94b229b6d6901730c0f92ecba2e4f4631ab957fea59b13f87a7df9d5343e5"
+    },
+    {
+      "path": "docs/benchmarks/2026-10-16/provenance/phase-b/pilot-manifest.json",
+      "git_blob": "0538eac5468449d12added241bd20d7ec34d1a9e",
+      "sha256": "38bf48a1c025a967e6087cdba225561e0437d13ad5acaa7aca4a179633383245"
+    },
+    {
+      "path": "docs/benchmarks/2026-10-16/provenance/phase-b/pilot-selected-policy.json",
+      "git_blob": "3d51cd010700de67c522deaa26366ad98bd2c2ab",
+      "sha256": "ba783605a6ba43077567360ce69d107e27f9bc1a3a6bf030383138e7efcfc1a0"
+    },
+    {
+      "path": "docs/benchmarks/2026-10-16/provenance/phase-b/presentation-plan.json",
+      "git_blob": "0ddacefe630d36e8818c284bfe79abf3391843fb",
+      "sha256": "feeb0b20ae07160e73b84e316d0af54458fba065a58abb531e4626a147cbda8c"
+    },
+    {
+      "path": "docs/benchmarks/2026-10-16/provenance/phase-c/comparison-manifest.json",
+      "git_blob": "368eb84ed471d5464ba64ca006ca51f8bf9077fe",
+      "sha256": "282a399ba686fc1741c2df579a9ccec29de2f0add57f0def17954ce4c6d36665"
+    },
+    {
+      "path": "docs/benchmarks/2026-10-16/provenance/phase-c/factors.json",
+      "git_blob": "d21f45beadf9a350d9a8057ced71b01c8fe9d51f",
+      "sha256": "8fc1d636e3a9258673019293a640fde638838c11fce367e8ac30e9c338f47782"
+    },
+    {
+      "path": "docs/benchmarks/2026-10-16/provenance/phase-c/frozen-source.json",
+      "git_blob": "7332e88f7882a3ae8a075ce30bd4dfa5ee240b66",
+      "sha256": "059bd5c69847cab3a9b636668b43665b1a149b13c8092cde92088cf3d4d5b7b7"
+    },
+    {
+      "path": "docs/benchmarks/2026-10-16/provenance/phase-c/pilot-manifest.json",
+      "git_blob": "10ca54e51621fff6a9b6d1ffc8e66e5972c1dc78",
+      "sha256": "73d5ed79fed5a23aa6b7097aa29f3872680eab8702a97c8b10f2761c5da385b1"
+    },
+    {
+      "path": "docs/benchmarks/2026-10-16/provenance/phase-c/pilot-selected-policy.json",
+      "git_blob": "14c6bc84593e33b515d4420c3b1c7b17b77dc653",
+      "sha256": "a2623d348186f7df6ac6d4dcc5cab402cbc66a96a9c67c67a6f217ea744546e5"
+    },
+    {
+      "path": "docs/benchmarks/2026-10-16/provenance/phase-c/presentation-plan.json",
+      "git_blob": "da74e90f65dc98346e87f73c6f9e623f97f37c4e",
+      "sha256": "3696a055afd8a17e94ed315566265f6461784e78595afe19ac33a14c8f50c853"
+    },
+    {
+      "path": "docs/benchmarks/2026-10-16/provenance/phase-d/frozen-source.json",
+      "git_blob": "aab0905b102df74f7106f7f02409482d0b1a26a6",
+      "sha256": "78b02c1c891f83c5aa1a62e42802f34bba5e9ba9072dd1fecad6096cf8817cdc"
+    },
+    {
+      "path": "docs/benchmarks/2026-10-16/provenance/phase-d/plan.json",
+      "git_blob": "97d2c22f7bbadb51705cfc1daf74e95111dd7a8b",
+      "sha256": "1fd8791b0d955bd087a31900d3fdda9e58b4ec7b3a1668f33d769407e55718d4"
+    },
+    {
+      "path": "docs/benchmarks/2026-10-16/provenance/phase-d/prospective-extension.json",
+      "git_blob": "54205d909de7d1802013937e43ae591eb812e3c1",
+      "sha256": "f12601a9809c47ca0c3c53ac5e3ab000d33a524da28476014b5dacfdf6c3695b"
+    },
+    {
+      "path": "docs/benchmarks/2026-10-16/provenance/phase-d/tests.json",
+      "git_blob": "b614eeed8e00be3ad973c318aeeb464a9b34e3d3",
+      "sha256": "53b41ceef53db7c6286a6fbad6c156cf2fea82d6001c3b06949b8d27bdb113e7"
+    },
+    {
+      "path": "docs/benchmarks/2026-10-16/resultados-presentacion.md",
+      "git_blob": "76a8acce3617135a651decfbd0084447b214426f",
+      "sha256": "c1593763b8e7dd0c5e966bc940e9e978d24c4dc3d2b3bfdbcc300b9e75633a93"
+    },
+    {
+      "path": "docs/benchmarks/2026-10-16/scalability.csv",
+      "git_blob": "42f8c8ce21f47b5a86c23237a0a43f5d9a0a74e6",
+      "sha256": "4fad5c25290930686dd12a19ad0c0b089f725b5edcf3ff023c2ab82d30e007e6"
+    },
+    {
+      "path": "docs/benchmarks/2026-10-16/selected-llm-transcript/b-crossed-n80-instance501-adaptive/01/llm-response.json",
+      "git_blob": "5a0b7d80b6e670b6cbaeb1046c4e299cc0db637e",
+      "sha256": "b5259900ca685728b6fccc9938b69354f6ee830da5e3cd71b6a37c2e82ea656d"
+    },
+    {
+      "path": "docs/benchmarks/2026-10-16/selected-llm-transcript/b-crossed-n80-instance501-adaptive/02/llm-response.json",
+      "git_blob": "951d6c0444149686352d6302340876cd0d18c8cc",
+      "sha256": "f8f6f09d4c0c591f70abf514c08f15756786dac92bf2f8ca5edfd4aba42af93e"
+    },
+    {
+      "path": "docs/benchmarks/2026-10-16/selected-llm-transcript/b-crossed-n80-instance501-adaptive/selection.json",
+      "git_blob": "4897acd5623cd334661211c9994645fcca0e634a",
+      "sha256": "90fd0cf632cd126750b85272ab454aed0052f82e69823229f34179b8c65fd518"
+    },
+    {
+      "path": "docs/benchmarks/2026-10-16/selected-llm-transcript/c-dispatch-n120-instance702-adaptive/01/llm-response.json",
+      "git_blob": "d1e6e8212c2a4f08d2424225a1e37dbcbbcab6b2",
+      "sha256": "cb8cf333f047f21fa047b8499282519379f8a8c62a396f7b6dcf2d02de8d6920"
+    },
+    {
+      "path": "docs/benchmarks/2026-10-16/selected-llm-transcript/c-dispatch-n120-instance702-adaptive/02/llm-response.json",
+      "git_blob": "55626c68479251cbb97116213f24d408ef9ab863",
+      "sha256": "08f331637c3553b2e847b08a641c7ee17bf9a788c12598e3ef6eea9b742b740b"
+    },
+    {
+      "path": "docs/benchmarks/2026-10-16/selected-llm-transcript/c-dispatch-n120-instance702-adaptive/selection.json",
+      "git_blob": "bf210e89094551a5cb0f1dadf518c30831dfb2ee",
+      "sha256": "9268710a60acbdc29e43d22c854389cfe2cf6b41e9fa605d24f3c365f988ef37"
+    },
+    {
+      "path": "docs/benchmarks/2026-10-16/selected-llm-transcript/d-dispatch-n200-instance1301-adaptive_waves/01/llm-response.json",
+      "git_blob": "7dc4fff807479a4cef3aac3686e23df6873f40bd",
+      "sha256": "41af06747eb6a3e9b3ab6a5045b8af98aa5ba5c45d37ff6e8b1f1c515890106b"
+    },
+    {
+      "path": "docs/benchmarks/2026-10-16/selected-llm-transcript/d-dispatch-n200-instance1301-adaptive_waves/02/llm-response.json",
+      "git_blob": "d71d4867097205051388a27190f05f22cbf39bfc",
+      "sha256": "0afa30d2db07441e1332460e28303b4844a1520847cf2db594240e62b6303114"
+    },
+    {
+      "path": "docs/benchmarks/2026-10-16/selected-llm-transcript/d-dispatch-n200-instance1301-adaptive_waves/selection.json",
+      "git_blob": "d50871eac6ed6fa24a51d3ec881133a8e4bbafec",
+      "sha256": "3acdb7f0b0931bcf38d989737ddab57963cd6704bdea2536796cd98d6ad60113"
+    },
+    {
+      "path": "docs/benchmarks/2026-10-16/source-checks.json",
+      "git_blob": "059e339cb34fc7ec1016c2ef3db016cd5cd7ad4a",
+      "sha256": "cc3d5d94b150102e66da1d21a394fcd56c3a987796d049950b1f1e04070d5f12"
+    },
+    {
+      "path": "docs/benchmarks/2026-10-16/visual-qa.json",
+      "git_blob": "5ac3fe569f98ac7ca0f913cf8c3f6221b41b17ff",
+      "sha256": "5df98338f438c8febfcaa8c10757fd73c5da0aca3c4a068e0471d8920c6f4c0a"
+    },
+    {
+      "path": "docs/contracts.md",
+      "git_blob": "9ad2608beebf8e67d0b5fb24f30ddef302862daf",
+      "sha256": "a0f927f822a64a40327f933395cedaff1fdb9597cc6db4044cbc8f35a9035653"
+    },
+    {
+      "path": "docs/dantzig-wolfe-positional.md",
+      "git_blob": "c65698c2df602469d9df4fae1b649afc4a8d350a",
+      "sha256": "d28465beedeb6c68105af397059a52ccaffab6d38841d86a78d81cf49eb1fbd4"
+    },
+    {
+      "path": "docs/dantzig-wolfe.md",
+      "git_blob": "c3be083ba5024f388e49001c4766829e1b295d34",
+      "sha256": "72a188ac8fb87d170d826511c92da23290bafdb4f1f2a07985e8f69ed43e14d6"
+    },
+    {
+      "path": "docs/heuristics.md",
+      "git_blob": "80b9c8872f7e6dac85554eebb19284e7ae661a1d",
+      "sha256": "8f1b232061310706be27042fef54fac90c3fe88de500184c8d13af0a7de6ba17"
+    },
+    {
+      "path": "docs/historical-web-validation.md",
+      "git_blob": "50d1e0869a2afda1c49ff8e980d93e8ea42282ab",
+      "sha256": "633c0000b0beb160a38ecf834326b331d3747b9cc6a5f5e447f24ec01a07a3cc"
+    },
+    {
+      "path": "docs/implementation/ENTREGA-FEATURES.md",
+      "git_blob": "50d345d306c91b929fc216a8bc2f225363b3413e",
+      "sha256": "ac4ce94393b21d172f561eaffa1e7dd1a08f411d1c991f7355286a10b18a2e13"
+    },
+    {
+      "path": "docs/implementation/F02-chargers.md",
+      "git_blob": "ec173835d8c7d54df45c15a2fc2009a6ff47c117",
+      "sha256": "22fd59ae40e88d551b990e7986edd4aee65f84e7aca81f680bcebe29f88a1589"
+    },
+    {
+      "path": "docs/implementation/F02-explicacion.md",
+      "git_blob": "b77542226dfd0faaa00ca6e6ef3724fea125bb62",
+      "sha256": "c07ffaf673d3a13c2885bdf8c0b8a43c4dc1bada530861eb9084d5ebbed3457b"
+    },
+    {
+      "path": "docs/implementation/F03-explicacion.md",
+      "git_blob": "9398583ed6329c7a741ddfcb226a175b81767226",
+      "sha256": "ad04b954640476b32b1852c4c64d3702265479cee0151456f43adae4271ed1b2"
+    },
+    {
+      "path": "docs/implementation/F03-plan-summary.md",
+      "git_blob": "369d317a9825ed13d5fcf94c135f450b8edcdeb9",
+      "sha256": "fe705c03f15d3dd3a976a94c09c9b1f9e6a700fb6c3ea2f8074ddec5e191d55f"
+    },
+    {
+      "path": "docs/implementation/F05-address-autocomplete.md",
+      "git_blob": "1215e1c9c13e15659cab20246425c208a0b0797e",
+      "sha256": "616d382aeb18293767012ae50161df99cd8efff62ba753cf982626f95c713006"
+    },
+    {
+      "path": "docs/implementation/F05-explicacion.md",
+      "git_blob": "cecfe55bee3de8a52ea3eec6880ed76c51efb03f",
+      "sha256": "8ede1c502b82f26b10b3efd2e536373fb3755a8d39412bdcd9fb8b4d82eec05f"
+    },
+    {
+      "path": "docs/implementation/F05-location-editor.md",
+      "git_blob": "95046f22d2c0289250b6fd26c942ecc1e89f513f",
+      "sha256": "e704ec79beb60431571cabb4c6ebbfd130bef044a824977fcd8b2f57be1ddfba"
+    },
+    {
+      "path": "docs/implementation/GUIA-CONSUMO-HISTORICO.md",
+      "git_blob": "bcef3300bd42be8ce87d53094cd23828de310ce3",
+      "sha256": "a152fed8cb9de7875dbdb5edd4983106150286c18a52d6b7e69705da0a875421"
+    },
+    {
+      "path": "docs/implementation/GUIA-HISTORICOS-BEDROCK.md",
+      "git_blob": "94e68a209fbc35f97b41f57aa58d5039ab166ad6",
+      "sha256": "16e29d4cc193a0256b947bc64c72dda7d7b32228ba49d2d6b22a34c9c6e0930e"
+    },
+    {
+      "path": "docs/implementation/GUIA-MOTOR-Y-ARCHIVOS.md",
+      "git_blob": "d0f93bb7ea7771e99c3b39d339b8ea6f9b95dfd9",
+      "sha256": "937f05bf529ebb527a01819f9619f5e33f4e1cbae1361c106a9c6f31864d5db8"
+    },
+    {
+      "path": "docs/implementation/GUIA-PANEL-DE-CALCULO.md",
+      "git_blob": "99c8c5c8bf1cd1c0572cc6700ca149628610564d",
+      "sha256": "e06ba6593a7326872477d0526138a879dbe1ed80965278cf6b117b9de38f0af3"
+    },
+    {
+      "path": "docs/implementation/GUIA-RESULTADOS-Y-NAVEGACION.md",
+      "git_blob": "fe65848f8a673726294b22d303f72fe547a22b4d",
+      "sha256": "ceba4067109898eed514597998804276daf39a9c47151998bdb01b98cca3d66f"
+    },
+    {
+      "path": "docs/implementation/ZMD-FULL-INTEGRATION.md",
+      "git_blob": "942f34743c58b668632ced9dc5e7f724852c58d3",
+      "sha256": "75b4e8ce66b0dddee5fd4633afbc37fd7caaaa76951801d9f987300dffb76423"
+    },
+    {
+      "path": "docs/implementation/ZMD-HISTORICAL-ENERGY.md",
+      "git_blob": "218d0470e164c883efc4ffcb818af6d209e6f8b9",
+      "sha256": "a734de557ddf8fbbbd55fbda3710386639909c3972502b0502f0136e76920a64"
+    },
+    {
+      "path": "docs/integration-beta.md",
+      "git_blob": "c9dc3b435cf59448490aeeb4be2d2afb6b33bb8c",
+      "sha256": "d48ae85e5086023a4824236e7c36e7129747642bb2aeb0ef4d844d5ec1e397b8"
+    },
+    {
+      "path": "docs/investigacion-caminos-recursos.md",
+      "git_blob": "7cfb3591da7da975b03338e122a134479426c56c",
+      "sha256": "e755996821342583f9a25a49966f204c4e9faf217fa3b486a6ab27734a2b28a8"
+    },
+    {
+      "path": "docs/licenses/LLM4MIP.txt",
+      "git_blob": "91d6f7b62a0bdaf4ba0f8c32e524cf5883545012",
+      "sha256": "181b960a58a806893b99cecb657fc07ed20f3fa50b84f70752b446a221967adf"
+    },
+    {
+      "path": "docs/llm-head-search.md",
+      "git_blob": "ca2cc3fcc09687ba925836b22e9664eaa726dff2",
+      "sha256": "9191fa1d96e26eb6f123f2f81a046e8b95f7c7f39d677b8cee6a159242dc3509"
+    },
+    {
+      "path": "docs/llm4mip-adaptation.md",
+      "git_blob": "92ead52570b4a8add6615168f211063a3b087bbc",
+      "sha256": "8bf39d48c9f9ac32f48a6c32838406d2c302232eb248a5c7407282a474395ece"
+    },
+    {
+      "path": "docs/main-integration-validation.md",
+      "git_blob": "3970ac60fd220e5f6feec8f8bcf68070d497ba95",
+      "sha256": "0a02e34c8a9f5bd9e653e18c2617af202155b8677541bf272090ba2cf2f7685c"
+    },
+    {
+      "path": "docs/model.md",
+      "git_blob": "e073a82f76435213c9f13def2fd4f0c5cfa1b1a0",
+      "sha256": "262ad4ae4bbbc9b7abc4db1b5905a8027d863b7304984bb2e4e95175edf66d25"
+    },
+    {
+      "path": "docs/operations.md",
+      "git_blob": "a737b9534a968180db55f9a4b6e00fa2ecd21155",
+      "sha256": "7c5a448923b48b0c0d5bd75b3678ad37538bf3aa7222858256311999eb6defe0"
+    },
+    {
+      "path": "docs/orchestration.md",
+      "git_blob": "8494873a0a11d26e26c5c9eb96c967fa1135ee40",
+      "sha256": "e5cd0a558e50d5ac85ef6090703a244551e434e375a6082fa1603c209a1b0a62"
+    },
+    {
+      "path": "docs/overnight-benchmark-method.md",
+      "git_blob": "db193924698d00dd4af4a7eeb064aa5df7a98ec1",
+      "sha256": "e1fb8e393bdb0ae0eab355af0f7585b06878f7f24006c3f43b377fd004042240"
+    },
+    {
+      "path": "docs/performance-orchestrator.md",
+      "git_blob": "734496b62dde8df7677182359cc7bd04b013d617",
+      "sha256": "f18097e54d42be3f8f6dea86674747a1a0d95a87196a6350559ab19e9245494e"
+    },
+    {
+      "path": "docs/research-evrp-llm.md",
+      "git_blob": "0605c68a2dc4d0fb35bfb4159e02e1f2e0225a5d",
+      "sha256": "295a3d62ae518bdf19ad209df67051fbb58e7a8a42e28ce40ff76a7f6614211f"
+    },
+    {
+      "path": "docs/resource-paths.md",
+      "git_blob": "b9987342952076409ffb793f8184091e06bce502",
+      "sha256": "63bf91c54ef93a5dd8a0b1ec665bb1672243b8dfa3cac75b9b7791059d8c12e0"
+    },
+    {
+      "path": "docs/service-graph.md",
+      "git_blob": "0c580d28323e6d6a8241cab55d36cbac2e8c8c19",
+      "sha256": "2574341a798d97214626f5c1a99bc2cebd6fb9b1b3631c504691454320a2ea30"
+    },
+    {
+      "path": "docs/solver-repair.md",
+      "git_blob": "5b1db79b94c5cf69bed1ee51da051608aeeaa782",
+      "sha256": "b0ffc739fd649fb33bafac6df6429347a44acb3bf8ed02ca7a6eeeffb85deb16"
+    },
+    {
+      "path": "docs/solver-source.json",
+      "git_blob": "2c70c1c903f7737bb66fb84a7e05daf02393a275",
+      "sha256": "3504f0cd1a50cc4529a432772f45b9a3ec95b46d74d2f04d4aeabb468d7ad7b6"
+    },
+    {
+      "path": "docs/solvers.md",
+      "git_blob": "d413d02afc64e8600ab2322886c4cc003012fe0b",
+      "sha256": "85d8d2e666b9e5acfa467e5af4ca4e24b7ef9a807c31dab564502ff36d4e0433"
+    },
+    {
+      "path": "docs/validation.md",
+      "git_blob": "56cd7a31b74749f07aed3398731e6172716ee5f4",
+      "sha256": "331b62a982afc8a51b75351be59f2054294d994954342e4b9b397dd6c8166bd7"
+    },
+    {
+      "path": "docs/webapp-integration.md",
+      "git_blob": "8ad771c102be5d21a4a64c228866709976910046",
+      "sha256": "81da1837780e1f1b2f5795a914e4f850651733de23b5ced0c63f235b509144b2"
+    },
+    {
+      "path": "examples/toy_recharge.json",
+      "git_blob": "18ad165f0c9aad37fec66d78b5704c95c5a7a8f1",
+      "sha256": "1ce0e438067f1a9cf5a9aaa1e8c98e8a80a32ff6f87aea7a9e7ae2356722e907"
+    },
+    {
+      "path": "examples/toy_regeneration.json",
+      "git_blob": "fa718d6390666e9f3fbcc3c2c62503f684802796",
+      "sha256": "dc11c8eace4250c36e8c55c622583cbe6cbb1b753ab2ece1b3577d60cb412a33"
+    },
+    {
+      "path": "modelamiento.pdf",
+      "git_blob": "1f06b9a4a1d01ca201da6c307b3525e32d8f4008",
+      "sha256": "2c4f0981cf3a3c55d6baa72f8b7ba621bfd4f79e6fe972f2027ab63a7417e692"
+    },
+    {
+      "path": "modelamiento.tex",
+      "git_blob": "048c8a3439f22d197a3f2b55e9ee2aa1b6b5a1a8",
+      "sha256": "94f51aa226f1399e9cee95b3a24b2588c262bf20072dc82964f3f38b22ca1068"
+    },
+    {
+      "path": "pyproject.toml",
+      "git_blob": "706445f68de8b5e2e2803fc44352fc0d98bde580",
+      "sha256": "b20befe8fd2aa81376ad518958a868f5fccb3077f94e24756444c85e1f071ef2"
+    },
+    {
+      "path": "scripts/benchmark_dw.sh",
+      "git_blob": "1c9619287764756fe2866c021493407e47c084f5",
+      "sha256": "a335e4eef884adbc2d2c1389648384e31dee13f74dbfc6ca22aa21e9ee0f736d"
+    },
+    {
+      "path": "scripts/benchmark_evidence.sh",
+      "git_blob": "a8e77683a1cba0a2b9612806d782a22606959db7",
+      "sha256": "8905f854abf8d2dfe9e9e9b5353637d33ab1cb70e32a2c285d0f6b3976515d90"
+    },
+    {
+      "path": "scripts/benchmark_llm.sh",
+      "git_blob": "0db5049875265d025794b19d6c338abaf32c6088",
+      "sha256": "6c2cd050c476b1fede0e2df20af3bb98ec68a9973fbe6edb3efe8fc20893f203"
+    },
+    {
+      "path": "scripts/benchmark_presentation.sh",
+      "git_blob": "1f073cacd1c7c1fa8a9057ebc7d6737367eb6b30",
+      "sha256": "3c6592752714d1f4a2b4073650cebbd4f1599599b2d9cf8f35fdddf5e43d261e"
+    },
+    {
+      "path": "scripts/benchmark_resource_paths.py",
+      "git_blob": "b8b523c3b91d2ccd534883d3076490716db134e4",
+      "sha256": "4b590f68041e0a0287c0701415c52e600ca3060db3fbb1925a901557fd3dcec1"
+    },
+    {
+      "path": "scripts/prepare_hackathon.sh",
+      "git_blob": "ce712bd053168cd4e41b65fcce42099a8f5176d7",
+      "sha256": "888b0ebfa7f358d0e43f9f9448ca115b3be5f5046894f0da932071a49ef17d60"
+    },
+    {
+      "path": "scripts/reproduce_benchmark_20261016.sh",
+      "git_blob": "476898c65c93336829ee3f94c9e603143d4209d7",
+      "sha256": "77f3735c9dba9ce2e4220f78864dce6575988b6ea9f91aa29b0c1c71e1e86e52"
+    },
+    {
+      "path": "scripts/research_service_paths.py",
+      "git_blob": "91391853f7ac3ae70dbadf74d2106f9ed25bd32c",
+      "sha256": "9abe31403ea09e954db2f3744c08e03be4e844a7272dad924fb503eaed8ffd72"
+    },
+    {
+      "path": "scripts/run_pptx.sh",
+      "git_blob": "105f7953d7f3c0ba52580e457c213f522e57d987",
+      "sha256": "20e2582a30ac55e25960e659c431137bd6442cb6b26a4071bab637c1be25083c"
+    },
+    {
+      "path": "scripts/test_20_clients.sh",
+      "git_blob": "c6234c51fced93def2c951eb0d141eafa99f3548",
+      "sha256": "7ccdefb72cd53cec062c6eb4f75f06e4bcbf0191d672d9a8d71380cf4390231d"
+    },
+    {
+      "path": "scripts/test_clients.sh",
+      "git_blob": "f577d2228cc0617e0e6ace095cff4912057d140a",
+      "sha256": "f0dbcc637dde3aed2f210da0b74a79bc5129218758e6dae3caff6a75185034b5"
+    },
+    {
+      "path": "scripts/test_routing_verbose.py",
+      "git_blob": "6a9f863747ef7a29d17bf74b9ac0d1df9fc2e3aa",
+      "sha256": "5ad7496f918f6f31e41c458765927caa8b890530c132b416808f436d651d0e59"
+    },
+    {
+      "path": "src/ev_routing/AGENTS.md",
+      "git_blob": "89851a1ac0109e62813cdaacaa18c290661f67d4",
+      "sha256": "1d3cb276057229b977a672adc0a132dc18bc7cd168497f68fae9dbe068d80cbd"
+    },
+    {
+      "path": "src/ev_routing/__init__.py",
+      "git_blob": "a4a118b3ebd45fef290e62d913f7f4eefa7c9c6e",
+      "sha256": "325c8e6b93f739aae5a4d086d2acfcc6029840a22c1ac675deac9284f78b5440"
+    },
+    {
+      "path": "src/ev_routing/benchmark.py",
+      "git_blob": "3b982302330ddd70b68d5da3285c360a3687100b",
+      "sha256": "fb8f4603dee69893bd0034ae228a8dfd654f5dffe72080358a5cafc47423d0cd"
+    },
+    {
+      "path": "src/ev_routing/cli.py",
+      "git_blob": "1bad480cacedac318cb41eda2bc53f9ade0456f6",
+      "sha256": "5d6e237186e7783e9841fcd15ec0b2400b172b79a387a08ce600a4bb79cc5521"
+    },
+    {
+      "path": "src/ev_routing/config.py",
+      "git_blob": "b1e7c3d878953a19a20a9db396bf366847d46548",
+      "sha256": "ffc8f4f087d93e61565835b08a61aa99d2403101eba1046889ff714f68ce9c85"
+    },
+    {
+      "path": "src/ev_routing/contracts.py",
+      "git_blob": "661b1bb624207226737715b8697bf9799abaf171",
+      "sha256": "be79885a10653aececa15a1f6b0ff0f55efc0299e55346eef5c786b247e6ec99"
+    },
+    {
+      "path": "src/ev_routing/dw.py",
+      "git_blob": "d7971d5f71ed4b54118fe20901117629531e27cb",
+      "sha256": "26a068d5ed13f349f1b615f559bd26e3423a38ff0857e21f8af6a734075693e1"
+    },
+    {
+      "path": "src/ev_routing/dw_bridge.py",
+      "git_blob": "eba88412efdd42a81408205d4179bce199aa6c61",
+      "sha256": "6526769a86dba2c1f4c39198a8714f3075919ede240c03826e463beb60afbc3c"
+    },
+    {
+      "path": "src/ev_routing/dw_callbacks.py",
+      "git_blob": "37c9651c2fe535886185a0ee8b98ef47dcf59f9e",
+      "sha256": "a782adf2451fbeb80f9b05c8337b077142940934aba60c42440316730b6c5e3b"
+    },
+    {
+      "path": "src/ev_routing/energy.py",
+      "git_blob": "20332c320f36d3739b701cc91254e12466171108",
+      "sha256": "f1ea2364897d0b172180ebac20f20abfe99d4a9f85b2b848454b3328ed90b84a"
+    },
+    {
+      "path": "src/ev_routing/evidence.py",
+      "git_blob": "f46e464379374189be8c1e220ef58f997b55ccb3",
+      "sha256": "d5bb9bff11e789e9969eee0dfde25aa250d9e3b454f36343c2d29ba43f5f4d59"
+    },
+    {
+      "path": "src/ev_routing/heuristics.py",
+      "git_blob": "713be3c731f94aac95faccafd15bda05a1e4d3ea",
+      "sha256": "2dc4a7e7d743cd72478970393dad3c2a8e48ba66a2d4a939e0f0cd279ffe75c9"
+    },
+    {
+      "path": "src/ev_routing/historical_energy.py",
+      "git_blob": "30490666825884618b45e8cb73dd542f00885b52",
+      "sha256": "5dee14999694b30752259f4ef3979aac0f3c54b133629e0c8ddee62d8d4387a4"
+    },
+    {
+      "path": "src/ev_routing/inputs.py",
+      "git_blob": "fb68200dbda9b5aa171ef91a4e7cba8828fab95b",
+      "sha256": "0c87056038aa7b2d8fa2426dc617848a6949a4f67e87fddd174593f089e35f90"
+    },
+    {
+      "path": "src/ev_routing/llm/AGENTS.md",
+      "git_blob": "80c2d65e1205ce27dc923633ad29852e6cbdd86c",
+      "sha256": "17a500977f46511c97be81a4c08bfca4cb164fe211630d263e2ff82643691c7e"
+    },
+    {
+      "path": "src/ev_routing/llm/__init__.py",
+      "git_blob": "631ece7c80820ace1295a17b2f1b1c1985a356ca",
+      "sha256": "d84fb953b490725d4e05feb9ec8e738a8df25de79a996dfaf86d88eff1d629fe"
+    },
+    {
+      "path": "src/ev_routing/llm/bedrock.py",
+      "git_blob": "4c8287e88a18fd3d73de3152a8bb36f7bb1cef7f",
+      "sha256": "e91da02527ceb7ad48f9f37bb5827bad3b6fad0ff17663b4a94cdd20013a336e"
+    },
+    {
+      "path": "src/ev_routing/llm/history.py",
+      "git_blob": "2697884c4511ecd85ca11c482df58e73873bfde3",
+      "sha256": "92c40a9391eb6458129125a645cb49f1bf6c66c9ed2db25c34cf760efd347195"
+    },
+    {
+      "path": "src/ev_routing/llm/tuning.py",
+      "git_blob": "0480017eed124155bc7e990a7d1aff613469bcfa",
+      "sha256": "228f87fc5256a3e2f2d109609db98860499070c82c0cba0b5b6e980f0c3fda29"
+    },
+    {
+      "path": "src/ev_routing/llm_head.py",
+      "git_blob": "e0aa0b473f18ef356426086789cb06858c4a8283",
+      "sha256": "5e131679c4890978aab6367d21791fb7fed99523cface64b8768f5492be959bc"
+    },
+    {
+      "path": "src/ev_routing/metrics.py",
+      "git_blob": "39be1e424792421857199f808aec873f903f3b42",
+      "sha256": "dbe75a3fef4822384270adf018487cb29ee9b5b83433180de8abea3dea0e8a7c"
+    },
+    {
+      "path": "src/ev_routing/model.py",
+      "git_blob": "85bdb99afa8e26ffabe8f30249fd676d7499c747",
+      "sha256": "a6388ff621a2a112de751a8e28a83bf369f9461a58ffaef1438676a2fd2ba811"
+    },
+    {
+      "path": "src/ev_routing/network.py",
+      "git_blob": "b93f85765e74d4bf4348926ce575d491f6791df5",
+      "sha256": "a4d55f517a6e2cea022390f54c91d7f9d458e24ecfa8560b26d7fd5b14b2fa89"
+    },
+    {
+      "path": "src/ev_routing/operations.py",
+      "git_blob": "1f5c5acddd90187e8bc16f8c599a1fc8c3503a1a",
+      "sha256": "f471abb4b799833c996bb2452ddf68e322b08373dd15000fe603d07ffaa92425"
+    },
+    {
+      "path": "src/ev_routing/pipeline.py",
+      "git_blob": "bbbd7fabcff37d720fa661e29f9ef7ee17923394",
+      "sha256": "dd03202a4115177ca2d54db9b2605e1709cd8e55ba3cf9c60b2a97a1b5c419b8"
+    },
+    {
+      "path": "src/ev_routing/presentation_benchmark.py",
+      "git_blob": "fa6c3f7b6f369cbcf6cbd9b5814faa72e3ca6839",
+      "sha256": "a499c2f569e615ef88d8661e01d800faa7410bcb4dd41701e0f95d4a17d42157"
+    },
+    {
+      "path": "src/ev_routing/presentation_impact.py",
+      "git_blob": "f3f15a539b3355c6863ffdb16b1e966377d351d2",
+      "sha256": "b0a1ee3b5cc0893ed3bd832b99bbf967d8c37c011c6b9a90162a608d59893266"
+    },
+    {
+      "path": "src/ev_routing/resource_graph.py",
+      "git_blob": "87e4fca07feb7c50003ce9d4169372fb1ab4939d",
+      "sha256": "f0b5406a5c74c1d3cf187e1ab346cb8c22404026237f69e8f7000794b5a95319"
+    },
+    {
+      "path": "src/ev_routing/route_callbacks.py",
+      "git_blob": "852b31f11750ed221fc97ae19dd26ad214873705",
+      "sha256": "f33396a152376d1f475786fdbf6ad82071cfe69d360455d8623bdd48335baa35"
+    },
+    {
+      "path": "src/ev_routing/route_electric_local.py",
+      "git_blob": "9c8dc9526c43a1c27690f658a3989fb87d44522f",
+      "sha256": "b44cd100f1b19210cee15d59ad0fdb8423cd72db6a2da1e3482af94864469248"
+    },
+    {
+      "path": "src/ev_routing/route_heuristics.py",
+      "git_blob": "42ae04e7dcd0290dbaf242880e867c17af1d3681",
+      "sha256": "472e2be912a022fd0a6b28dd653cec0efc91dde14a245a23977ff3466e5caeb2"
+    },
+    {
+      "path": "src/ev_routing/route_hints.py",
+      "git_blob": "f722045ce95016227854ec66dd66d4d0fb441538",
+      "sha256": "e3abad3ad74d2f4027cb4e44f41683bf1a1274978499ea351eeeab071d42e254"
+    },
+    {
+      "path": "src/ev_routing/route_hybrid.py",
+      "git_blob": "a6c18753fd1b49dd1ba3e717a564d3df67e6fa55",
+      "sha256": "a8bc3784bb6ccb4b04f825fd5759b5ea68a3a808ce9a54367a96d33b25cf1a04"
+    },
+    {
+      "path": "src/ev_routing/route_orchestrator.py",
+      "git_blob": "31564f39af57cb8f47bd03876914784a1155eb13",
+      "sha256": "3608499e4b7f92859c9cde0cb358a79c63a751a2eb512f1cd1bdbe702843c3b8"
+    },
+    {
+      "path": "src/ev_routing/route_policy.py",
+      "git_blob": "e94bbb4a78f1cd59d26cfc76b25c3c1d42b41cd3",
+      "sha256": "1d7405f044d5f937b22389d7f505e72b62cc30e7ea4923fae5172041408762b1"
+    },
+    {
+      "path": "src/ev_routing/route_portfolio.py",
+      "git_blob": "e69d32128bc9af795e3bf60f6f95cbf288dca671",
+      "sha256": "a691ccf2bd9cd1c352b694ed9bd536eb63f74653ee994abbe91c42104a551866"
+    },
+    {
+      "path": "src/ev_routing/route_pricing.py",
+      "git_blob": "c0559fc84da4e0906b84bf8b9b3fec19aa64f3aa",
+      "sha256": "eabf7afe8808d02f90b7d783a8a2a67f8b258ebea7c363409c6d288bee14cdc4"
+    },
+    {
+      "path": "src/ev_routing/route_relaxation.py",
+      "git_blob": "34e042920ddfba4fd6e7dc24d282d6f9712e7761",
+      "sha256": "d7e4d45e6bb14218d72ae98571e5ebdfe488f406a0c5a3ee246b75bdd125f3d9"
+    },
+    {
+      "path": "src/ev_routing/route_resources.py",
+      "git_blob": "5ef5c04e9286b65110cd944f8585de31bcaba09f",
+      "sha256": "c0f10b170efd0d003fc5e1f6a55b282245fee30cb72b86b0f6090ac76997ec1b"
+    },
+    {
+      "path": "src/ev_routing/route_schedule.py",
+      "git_blob": "b5f0e3c579f66bfcaaa7e3fbf7b5246aab6056a7",
+      "sha256": "383832e8614f330123a4be41fa78eda571ba7ab12c6662ff23770d7557d98900"
+    },
+    {
+      "path": "src/ev_routing/route_solver.py",
+      "git_blob": "4360a0967c92b041074817f98a137b5da3b107ae",
+      "sha256": "3056642f295af2858052d5c238876c4f76fb463730036ce92da6c54cefe6b93d"
+    },
+    {
+      "path": "src/ev_routing/route_wave_schedule.py",
+      "git_blob": "2c23cb61b28e7e07a0567d739a28afea0868ac93",
+      "sha256": "d9f365424b00d27c6938fdf80acf319505359eab79f50499942d13c296a31f48"
+    },
+    {
+      "path": "src/ev_routing/scip_tuning.py",
+      "git_blob": "4f0e2eabe2e407b911ea02dfa69a67e4359e05ae",
+      "sha256": "5aad02f158c1c21a980efd9da1f2bd5b24479d221919761182ea912108d501be"
+    },
+    {
+      "path": "src/ev_routing/search_policy.py",
+      "git_blob": "67fb9ff92b6a658a6956405878fbb03d4156f329",
+      "sha256": "4ca3cfa66cd2abab9b0316be5e0618f413d31a4fbf3f35d68edb3b1b28b4f6e1"
+    },
+    {
+      "path": "src/ev_routing/service_graph.py",
+      "git_blob": "2cb45509b1b39dcb72282ffc9e0043149ad82755",
+      "sha256": "8d4231b7155e1a5a3b96737e3452a9995742273a1807642eac116ee8ab73090d"
+    },
+    {
+      "path": "src/ev_routing/simulation.py",
+      "git_blob": "0a158688f11d961a70031336429530f558d46bd9",
+      "sha256": "4cabb78047033005a2c0fe174f95c61f1c6edee8242af3c6ae71814c2dc8faf6"
+    },
+    {
+      "path": "src/ev_routing/solve.py",
+      "git_blob": "52115239fc3a184cb76d13768714f8c8ef0b750e",
+      "sha256": "4eb327eb9d93e305bf7e9435c3b3ab457ac8bf94d9b4f7a628e8fcf65d3b947c"
+    },
+    {
+      "path": "src/ev_routing/synthetic_benchmark.py",
+      "git_blob": "d48c119fffd834b12682b820e063e709bbbecb6a",
+      "sha256": "b9afcea094b8a2f1c7cd6ff066fc7f16ba234744eb6e3ff4b77e589d691df50a"
+    },
+    {
+      "path": "src/ev_routing/synthetic_instances.py",
+      "git_blob": "d0ef3723790a01f47961eed1442bbed2485b00ab",
+      "sha256": "27af63699740832cdb57bd239d7df3b9812bbe134387b041e0a7422e9b614624"
+    },
+    {
+      "path": "src/ev_routing/validation.py",
+      "git_blob": "7687567ec41e25ebe095ea0b89742b2e928bf0c3",
+      "sha256": "b5b1a84cf899fcd3e8037803b2cac81c64c9e8a029f90b834654b6dce6e4178e"
+    },
+    {
+      "path": "tests/AGENTS.md",
+      "git_blob": "61089e4e02d80c9011ab412cf62e85b228c48a3f",
+      "sha256": "7614fe50fc0f094b1b88b39e5b958e760dcd309e2f6b911000a7fbf926a1e1f8"
+    },
+    {
+      "path": "tests/oracle.py",
+      "git_blob": "e2ecf87b5a61ba23223f0d79f65ec90b5b2e0783",
+      "sha256": "6cfc573916933d43c9dbacd7e977af436735734dd0dece223410d2f38a595b1d"
+    },
+    {
+      "path": "tests/test_bedrock_gpt.py",
+      "git_blob": "ab491ae79ed74aaaf9a3928210e752e7e53c8130",
+      "sha256": "8a9ec369294cade3bee759d27eedbe057aaf7e069924e3849c4fe623e28a617a"
+    },
+    {
+      "path": "tests/test_bedrock_history_session.py",
+      "git_blob": "f1a01efd6bab6849e3ea27235ee2d586cfdbed13",
+      "sha256": "58e9b57f690169da69c4d866b28eeafb7fa867733fd8157806a9b250c71f8493"
+    },
+    {
+      "path": "tests/test_benchmark.py",
+      "git_blob": "044611e3aa3c0b20a91fefcb9cd70c2c77477e84",
+      "sha256": "4ee4cf7b64b8b8aab59f743c369dcbb73de8cceb551442dd03b9af6664925d1b"
+    },
+    {
+      "path": "tests/test_config.py",
+      "git_blob": "ba83c74befcad0fcecb5b6fda8aed0ba07c75cac",
+      "sha256": "d512c987248cc415b83ba9b2f7f9f53af9adca8fb08500d567e81fe118b0ce8d"
+    },
+    {
+      "path": "tests/test_contracts.py",
+      "git_blob": "553df7deb68b6695977bc557123702ede87de1f7",
+      "sha256": "1bf676b8f64daeda1ba9a452401855082bc4bea118dc41a4bf26780939d84b5e"
+    },
+    {
+      "path": "tests/test_daniel_pipeline.py",
+      "git_blob": "ee3e9a5df45043602e23064376572917c44f1f80",
+      "sha256": "f7a6b9e157164f9b0a0a430664ed5d234922cbc4b9b2d7ebbf5b0163535b1a5a"
+    },
+    {
+      "path": "tests/test_dw.py",
+      "git_blob": "5abb5bf94089824c7435e38f04b5f02a7097f1b4",
+      "sha256": "0bf7876ed08f88ec232fc7d6c3823b77279ec73220c4564a6954b1178aad726c"
+    },
+    {
+      "path": "tests/test_energy.py",
+      "git_blob": "32ebe5f596e1748c181c4d59e0dc50aecaded419",
+      "sha256": "88e930e463e612e8f16d2f523a99d7e67771ade12159cc9ec31588be72c72769"
+    },
+    {
+      "path": "tests/test_energy_gap.py",
+      "git_blob": "e29cf90caae97f444bba743aaf188ddc9b61bcbc",
+      "sha256": "5595767bf932f8e974792a272a5bc8cf011a6848c20c5a44f656c70f501eaede"
+    },
+    {
+      "path": "tests/test_evidence.py",
+      "git_blob": "1a23d80db66d15c0cbe1a3e8a3e2406072e58ac3",
+      "sha256": "2af99accc860afa830fab0460e7cee913265f061f35b12c2329ed4d46c0cf2ae"
+    },
+    {
+      "path": "tests/test_heuristics.py",
+      "git_blob": "1d329e28a5c5455e56cc56913bcd979e3bb36ee6",
+      "sha256": "a52eba32c52b51160a782d22313a74695c3930778fc6403c25e69888059f6292"
+    },
+    {
+      "path": "tests/test_historical_energy.py",
+      "git_blob": "9fefab990f06f837efbc6e0423e27e1beba6628e",
+      "sha256": "a402af28c8960a67bfc571eb8f59e98f6eb1b3d9d7a35e269525491a1351ed1e"
+    },
+    {
+      "path": "tests/test_historical_web.py",
+      "git_blob": "8021f7daba51ae5e69e96ec7583e12534cad59ea",
+      "sha256": "ba2a650c6d3d6465d7e58b727d3c4e7a8ec8083b50e184382fe861453df7627c"
+    },
+    {
+      "path": "tests/test_history_interpretation.py",
+      "git_blob": "5057a316995e7ba0db076c20e970d0b76e0e830b",
+      "sha256": "c59297d4abcb1c206a4efe6d458e644ef4fe00db6418f0b6d19223dd6369a2b2"
+    },
+    {
+      "path": "tests/test_inputs.py",
+      "git_blob": "d0bd17b92bad8b36088b2ce520ae23abe7f50b1e",
+      "sha256": "8b093147c015ba8a705662d45071cc2bf3ebe71584d36208277e2ca0d1967859"
+    },
+    {
+      "path": "tests/test_integrated_webapp.py",
+      "git_blob": "ce94944f878ae746eb69ba85423fd68490b8037d",
+      "sha256": "db741fac140ebc318a28be9a9bea14524b84ef3e8a7885963a06404b257fdf74"
+    },
+    {
+      "path": "tests/test_llm_head_search.py",
+      "git_blob": "719297967bd8d4b9132fd3fd24ea872db22d8191",
+      "sha256": "2c7ed533aeb642923c642bb06f83844bfed0a96fa1cf1b81908fcc6cc2146bc7"
+    },
+    {
+      "path": "tests/test_metrics.py",
+      "git_blob": "a03e0dcb5230a1a769b5d211f76a26f3de843c72",
+      "sha256": "dfc9ffa45a44b846193b17b563ad686c717e0014b8b36b8e168aec70daca6232"
+    },
+    {
+      "path": "tests/test_model.py",
+      "git_blob": "1f455a498022868c00da64496c1371ecaf27e713",
+      "sha256": "df6f8c3584c31539b4c17f99aae969a90396c9140b32fc24d6e6e6462853715f"
+    },
+    {
+      "path": "tests/test_native_output_parity.py",
+      "git_blob": "d3b5bf92e82827654308adaaf0764f414ab63ae9",
+      "sha256": "af2b6a93cf2e2379e98a8b9e97d9d7acebc9479bdfd1f3d38ce83ec0a27094a9"
+    },
+    {
+      "path": "tests/test_network.py",
+      "git_blob": "de05b1f5f0ab7530c3278b8f0be67ee56325da95",
+      "sha256": "c7c943df57f50d6043d524854d1d4b87c1e18be7724ab8f4e7b6e7ca94586f99"
+    },
+    {
+      "path": "tests/test_operations.py",
+      "git_blob": "8092280cea35a64a7ca141a24d80b8cbb60b9767",
+      "sha256": "1875f10b6198388add0c43052ead0e9877e9941a4ca9e1921b8f7f65ee0c6437"
+    },
+    {
+      "path": "tests/test_pipeline_cli.py",
+      "git_blob": "e0187b0a1f2288f00deadf26d2f93a96a664ee21",
+      "sha256": "880c81363bdb47b72bb31b878837a28e2af5ee870f18099b3cf1563cb61990ec"
+    },
+    {
+      "path": "tests/test_policy_provider_pipeline.py",
+      "git_blob": "2f21ba35da5a3c318cc7e5c25dfc3cec29cf4617",
+      "sha256": "3031708a5652c1b0f6d52afc62a13bfded39da65b55bb7860f00440ad6a2e095"
+    },
+    {
+      "path": "tests/test_presentation_benchmark.py",
+      "git_blob": "14d9b95d2d52434679f89ad06d36f0ab409f69f9",
+      "sha256": "9a458cb77ae1e1afb1bd3d26c2f164453d0eb9680bc9838ec27ec6733f960ab7"
+    },
+    {
+      "path": "tests/test_refined_web_input.py",
+      "git_blob": "3f9466a110adfb7f91c66f0197f00e504106dc17",
+      "sha256": "0da9182ad6dd9513b8f74b4bd0122b3e3da0372986e3e7f9b43ea9040893b716"
+    },
+    {
+      "path": "tests/test_resource_graph.py",
+      "git_blob": "b408ab23f151e6169dab173a45284448244363a5",
+      "sha256": "c6ecf1ef3fbb92222017dccb71d9ba66f95c3d4dd3dc42cc6f91f01d58836a15"
+    },
+    {
+      "path": "tests/test_route_orchestration.py",
+      "git_blob": "2b361b86bf2d91fb54e01569465bab560519e1b2",
+      "sha256": "5e633ebcfa162046bc342639081715722e093a638ae2a642ea72e0a0a1b8a5a3"
+    },
+    {
+      "path": "tests/test_route_solver.py",
+      "git_blob": "dc937136612176217075444a90abe386046d9a9e",
+      "sha256": "effe89c062dbf2771b60e9fab1e5a4cf24d50c8f44ddb835730aaf19b97da81c"
+    },
+    {
+      "path": "tests/test_search_policy.py",
+      "git_blob": "4813351fb91717d3dda3bbea67d02327c357f096",
+      "sha256": "b5f6afc062030e423b9087b4ca6e66b58af6da81572602c10e614a0a3b349a80"
+    },
+    {
+      "path": "tests/test_service_graph.py",
+      "git_blob": "9a5a7da9940874b8820aa83b3b6e99dc73d7877e",
+      "sha256": "1e50c265244b8bc191b11c2be20944baa391d677e7dbaf7203aa72fd69239f88"
+    },
+    {
+      "path": "tests/test_simulation.py",
+      "git_blob": "2702f8e47b88b8d750aa40dca84489123882af99",
+      "sha256": "98e1ea1d8478776e05c38cfe23efa92ab45d657edda2440d4da78985ee3115f2"
+    },
+    {
+      "path": "tests/test_solve.py",
+      "git_blob": "05cc1d92362dae5e176b81e65c57854f8c88d530",
+      "sha256": "cec9eb593fec725f59cb369190d38186aaf9ce5f842c17cca8561b2264caee47"
+    },
+    {
+      "path": "tests/test_solver_repair.py",
+      "git_blob": "562d55d4afec6027dac1685605033c33659cc209",
+      "sha256": "47c9a82816000a2236c3c64c4a640a3a4180e76fddbcf879ac590aa708c61292"
+    },
+    {
+      "path": "tests/test_synthetic_benchmark.py",
+      "git_blob": "43b5dac2fedcb221d5d6d6542220e155ce743689",
+      "sha256": "c9db3de8cbe381af0256efc666be4721c28858412997cc5b7200393bcd26fdb8"
+    },
+    {
+      "path": "tests/test_tuning.py",
+      "git_blob": "c734afb2efaced7339e311e002ffd76aeca4be6b",
+      "sha256": "6a8b3262b36011a1a7525e76de5d005e5bf89b18d448da1bc1e79c3bd4d4f3b1"
+    },
+    {
+      "path": "tests/test_validation.py",
+      "git_blob": "237678987bddee8023bb76f12b40fda9822a1f9b",
+      "sha256": "c0e046402f5f87de46cc5b98024477e3e574337dadf455800ab2f088157c8eb3"
+    },
+    {
+      "path": "tests/test_verbose_run.py",
+      "git_blob": "7158eca1bfb448b304640600e00d5ee365dc2f46",
+      "sha256": "2d796733103c8d252dfbaa21bd0467d3fcb7ed0122fa00d2e15931a7d0dec972"
+    },
+    {
+      "path": "tests/test_warm_start.py",
+      "git_blob": "6206cf737f8377d72ec88936eb31c1e7f9da0b97",
+      "sha256": "80166b1a2745316a2afe050f31783ae1df3e2c1c34ebdb7e6caf36e353b314a4"
+    },
+    {
+      "path": "tests/test_web_bridge.py",
+      "git_blob": "95dbd0446380762d8d407f19c1f20d09521210f2",
+      "sha256": "ec57d83d57ceb438d458e660f1233b3be9dce60cef35ba6f5d3d83d3ab984f11"
+    },
+    {
+      "path": "uv.lock",
+      "git_blob": "65d84bdd1c619f10cd4ba9dc9cb1009c49b93796",
+      "sha256": "4c0ca91df9ec9d8c36ac524121f59df75172d2d8ffd4935aae2f0306a4f21ed2"
+    },
+    {
+      "path": "webapp/README.md",
+      "git_blob": "0438dcce2b391b5bc416245f70e0230a742b4380",
+      "sha256": "b7ab64faa52ede44604da6d370a8782ba46771823c296ecd02c5d0fdee7c5ebe"
+    },
+    {
+      "path": "webapp/app-shell.js",
+      "git_blob": "23fc80820421183a434fba90aeea102290f28307",
+      "sha256": "08374b6b11857d82b97cf499d452d6a76662b63e4949ad6ddd7ba3b7ff94a13d"
+    },
+    {
+      "path": "webapp/app.css",
+      "git_blob": "f2b167df69c3f25f8b7b390ceebddae951a428b1",
+      "sha256": "3194298ae2b43e1ed4ccb9c429ddf8692ca626f6b8640b6c73cd4e1206ab0149"
+    },
+    {
+      "path": "webapp/assets/brand/icons/apple-touch-icon.png",
+      "git_blob": "e8793b55e55c18b8ffdbc84815b745bab6ca3cca",
+      "sha256": "cc4f99e431e5a091494930b339a81be1971405da6b17458c76441cd77b8458ee"
+    },
+    {
+      "path": "webapp/assets/brand/icons/favicon.ico",
+      "git_blob": "9aaa5d1561c8890b126e59dbd3294b8ae6c59f78",
+      "sha256": "1bf067aedf7c80f692447e29e1fcc8db47a8e42221b533fb218c15df5540adff"
+    },
+    {
+      "path": "webapp/assets/brand/icons/favicon.svg",
+      "git_blob": "29049d4cc39732197a1be684d655cbd23e46cb26",
+      "sha256": "fd9570d4fb6de00d1cd835bba1ca5e97f2990d3c23b5b31e31b41ef271db951e"
+    },
+    {
+      "path": "webapp/assets/brand/integration/brand-assets.js",
+      "git_blob": "385fa67d2b4816af5822d5538490d47e23c5b757",
+      "sha256": "4a443bd6d8e7fbd06728e1e5935fad3ec87c075b3114079b18f8d6bd908db574"
+    },
+    {
+      "path": "webapp/assets/brand/integration/brand.css",
+      "git_blob": "f5d4def59a72a6b032ff23f19d9d6511d1d03321",
+      "sha256": "9f07a04f1f69a34c03693126291f28582a64d8ec5619cc95252473976c177c93"
+    },
+    {
+      "path": "webapp/assets/brand/licenses/Manrope-OFL.txt",
+      "git_blob": "793d053a8ff58d7185913fc7a33903b58a9826ba",
+      "sha256": "d6a309fcfb963d329a93baf9df66fa5f3c23a4be2b5f67edf24d6cafecde12ac"
+    },
+    {
+      "path": "webapp/assets/brand/svg/logo-inverse.svg",
+      "git_blob": "1b705ec619d54b3e94877408e8aed86567b1dfb4",
+      "sha256": "b35b88bf9979aa67fe0cd9fe89cdbdf3a51e3260703a4cc967706c5250e663a7"
+    },
+    {
+      "path": "webapp/assets/brand/svg/logo.svg",
+      "git_blob": "bd6e6f42f5693ae5381dd2ab73dc726783b1ab03",
+      "sha256": "80159ef0dca840ab497b4df16b44f872d2f86e5333e58f19928b7d84c7fc00f8"
+    },
+    {
+      "path": "webapp/assets/brand/svg/signature.svg",
+      "git_blob": "04775e6d4bf33fbab364c1eea0f5d847f319916c",
+      "sha256": "87a1a904d6049eae802d794b9f85aa2d3d3db1fce9227650f2edf21bf697a7d1"
+    },
+    {
+      "path": "webapp/assets/brand/svg/symbol-mint.svg",
+      "git_blob": "4d341f29441b220e961d8ac0d179bedfded8b9fc",
+      "sha256": "f7c4224a56662526572c6ce2c04f1f9c8414f078fa92dff0b096b877a94e9786"
+    },
+    {
+      "path": "webapp/assets/brand/svg/symbol.svg",
+      "git_blob": "9ac89f1f2ea809222f58853ed8d9de3c88d5ca56",
+      "sha256": "207003880319ae26d5f3386498ca59fc57b3591903aa765fce64444f77982151"
+    },
+    {
+      "path": "webapp/boot.js",
+      "git_blob": "1ef5adec691455e62ab0662ba55f120fa5d36de4",
+      "sha256": "4371c9c0705b6ea159e0953bf78a27e2c777f2d519cf67f7befeeb6d9909d8c6"
+    },
+    {
+      "path": "webapp/charger-details.css",
+      "git_blob": "b80353f1265a19db367ac5907bb59883eeac1bcf",
+      "sha256": "c7d6306e2551502aa640adc22c24249e390b47418b24f18d694dcb7dd0a27921"
+    },
+    {
+      "path": "webapp/data/demo.synthetic.json",
+      "git_blob": "cbddb4b45c3f38d2215dce5ffae0738fc68bf4ce",
+      "sha256": "05d8b7aa0ebab556e82df152f8500096410d434f8d66569ec594a15c67656f5a"
+    },
+    {
+      "path": "webapp/home-navigation.js",
+      "git_blob": "97ea0f4a7563348fe0050da37fa1f1a12e22c4ff",
+      "sha256": "51f4714c92fb5b8c0bd38ed0953cbdc5d7325c8bd8b3185b3d33c91e0e6da9c4"
+    },
+    {
+      "path": "webapp/home.css",
+      "git_blob": "719335de2ed2e5ac1391e65f385c4f84790f4274",
+      "sha256": "9c7b062eb45fd8ebb9f32e9f05fa6e0ee2592363d62a8e6ff377c307d491f8a5"
+    },
+    {
+      "path": "webapp/home.js",
+      "git_blob": "4cedd75d7dfd17ea6f8aeb8bf2d02e03133acc43",
+      "sha256": "b65930dd4b234420b7a1c801d534c053011e1caa01b2261c19452ec2363dbc56"
+    },
+    {
+      "path": "webapp/index.html",
+      "git_blob": "c23b4db34309b2ac34cbb23ff9733d8fbb381ba4",
+      "sha256": "49b1bee678338bdadec9e7b7cce1908cc4c976ca218bf225cd459ce1e2ebc8d4"
+    },
+    {
+      "path": "webapp/location-editor.css",
+      "git_blob": "5a173f339157034f87e67187e969f474d6a80dc9",
+      "sha256": "5fc024a4685397b5f6192448a8e2f62da9f0a8db6fb5e00291dcf9f257efb440"
+    },
+    {
+      "path": "webapp/location-editor.js",
+      "git_blob": "871314767125f63033591f2520084552e20f1dad",
+      "sha256": "6a97b80546e3bdc1e71f28e9941444c71ab9a6e64ee512d6b0d77cf551612003"
+    },
+    {
+      "path": "webapp/map.js",
+      "git_blob": "528fa3ea8129dff85f53276c0b6181b9d84c1afd",
+      "sha256": "c1b7e823c884bb3f03f5e37801cc0fc1284e3992e9616a6362053e6957d75374"
+    },
+    {
+      "path": "webapp/material.css",
+      "git_blob": "8294beddfcfbfd7beba33d69b3ca67077aa18be4",
+      "sha256": "d87d9c94622991ed0be2878241cdbfe2c57bec952117e44c68c6ebff3c960072"
+    },
+    {
+      "path": "webapp/plan-summary.css",
+      "git_blob": "21c786a2fa58335c12979b53e535c110c9102942",
+      "sha256": "16ca15e20ff3252e421fee8e118616354be89e7fd10d3c0e03b6dc533e0c44be"
+    },
+    {
+      "path": "webapp/plan-summary.js",
+      "git_blob": "e8cd7fa1c3c6af789420fd2af0d0f5c17e6db855",
+      "sha256": "198100797fa0499f12c0fc3c234ac41f4094e488f4cc959da5a8ecfc5b961539"
+    },
+    {
+      "path": "webapp/plan.css",
+      "git_blob": "898adf9719b73b91c737255ab61242c0b3b92dae",
+      "sha256": "d3a8bc1a21d257ad1cf279e98c9698e65b199af465d945079fa78b8be56ec322"
+    },
+    {
+      "path": "webapp/plan.html",
+      "git_blob": "eb86ec8193b5e74ca6369ba307a8ae346fd6454b",
+      "sha256": "19d1ae401e9420cfb419d6bf3836b53752994b238c049628a35480ed13fda8f8"
+    },
+    {
+      "path": "webapp/plan.js",
+      "git_blob": "aca2beddbcde1ee6bad92ec77cd4c9258707406e",
+      "sha256": "76c078ce60c77b1049916a9121ef10108837137c0806bf28e329b0c07781132c"
+    },
+    {
+      "path": "webapp/run-panel.css",
+      "git_blob": "38744cf8dfc5e9d286b5384213d5eb9d0efbde2c",
+      "sha256": "b2aa091a8737fef642db62b7a5d7418aba31b8ba18f28501e3d2dc0c3275ac6b"
+    },
+    {
+      "path": "webapp/run-panel.js",
+      "git_blob": "0320101ef9934794ac5d65457cde2eb244b54c9a",
+      "sha256": "fc6e2e7c8f9e9cdd5dd639ff6b9654f27076f86fe404b2e7070cb575bab65979"
+    },
+    {
+      "path": "webapp/salida.html",
+      "git_blob": "1589900e9c223639e5299a5f279fab32b887dd95",
+      "sha256": "137d7472ef24413da54f51b4da5c28852707fef604eec4120c52f950e88ad691"
+    },
+    {
+      "path": "webapp/scenario-workspace.css",
+      "git_blob": "42040e0afe067507efe33c4c0eecba017121c146",
+      "sha256": "a6b24064c4253b0d3569437efdc5191bbef29756d66bc5e5e53573f338994372"
+    },
+    {
+      "path": "webapp/scenario-workspace.js",
+      "git_blob": "106d335e84bc38d6aad488346d51fedc1b6c8627",
+      "sha256": "37234f886794823767ed41d9b2add2fe575b62f877affbf0b5c43da7d9fea877"
+    },
+    {
+      "path": "webapp/shared/base.css",
+      "git_blob": "3956d064f374ccba7178fda6430da19217365c97",
+      "sha256": "90a3b2fa7df6e79736985f719b199921f8093426f84f5322fc17cd8db7283c73"
+    },
+    {
+      "path": "webapp/shared/charger-details.js",
+      "git_blob": "a41872b77c2dea1e3e864b6c2d951f94b98147a5",
+      "sha256": "b5a53a1d6c665311dd95bf6115f754807d131eec66b2cb9253389067781d2c57"
+    },
+    {
+      "path": "webapp/shared/data.js",
+      "git_blob": "a49aea1c7540d2aa80a3286696811f41e36959e5",
+      "sha256": "4224342a670e8ced847de1ee5c2c872bbfab7a44e130c0b5eedbb7e03e16d674"
+    },
+    {
+      "path": "webapp/shared/history-client.js",
+      "git_blob": "ed68d951a9ff31169df1b174139e4d9e2076e3c8",
+      "sha256": "33ac1dc371c0fbf644bf5c3e3ce8e28d651f137bacdf2572abaf2689afdf444f"
+    },
+    {
+      "path": "webapp/shared/history-details.js",
+      "git_blob": "bab8b35ca1a24334a53cc3c0074a76088a1db676",
+      "sha256": "ec051e6d084bc8b74507f8e7ef16de7f3c4b724cccede59b961d4039aee7906e"
+    },
+    {
+      "path": "webapp/shared/history-panel.js",
+      "git_blob": "261fcb5e8480c94bb3dda7621e510f08813b76ae",
+      "sha256": "c5b368448ff277be26b5e955904bd68377278a483a40ce145c4953163119bbad"
+    },
+    {
+      "path": "webapp/shared/html.js",
+      "git_blob": "10342c372f756708aefb0ab5d6b1833e65042de2",
+      "sha256": "2afed03c534bfc7fc0b830aa45e716eabe06218ed67915fdab5ac843ea0178d4"
+    },
+    {
+      "path": "webapp/shared/icons.js",
+      "git_blob": "ebf2e7ecb6c067fb59f071e8f8ee66c11b9569d7",
+      "sha256": "fa23adbcdd24d055d23e65d2a4c57becdff4c490073bbdd73b347d8047b44804"
+    },
+    {
+      "path": "webapp/shared/location-draft.js",
+      "git_blob": "1e99e15b0a6ce7e49152040e2af256773e1b2b61",
+      "sha256": "30f8065b5d97f97c3fcec0ab73310c517f37d3a0f85cda9b87930aaae2523b36"
+    },
+    {
+      "path": "webapp/shared/motion.js",
+      "git_blob": "ab03307d25c15050e759096c0fb13bfa944bf512",
+      "sha256": "1dd4c13c88a2028e39049c13491a0a08516a7fd4f9d7707704d25313fe3bdd34"
+    },
+    {
+      "path": "webapp/shared/plan-summary-model.js",
+      "git_blob": "99fbaee104baf9ff61519ae793fa5950071f5f28",
+      "sha256": "57c6f87f2d92539d24c58945f00d780a78008e13e71c47cc99812647a960cad4"
+    },
+    {
+      "path": "webapp/shared/presentation-labels.js",
+      "git_blob": "c1b6a32c19d9e2e1557f3e06f26f4a69578a9d91",
+      "sha256": "d6526a26139f5e8cb86d4b4dd96bac48ffe01e356613da402059b230fb09a080"
+    },
+    {
+      "path": "webapp/shared/scenario-client.js",
+      "git_blob": "8ce28a3e46914d6151454fb4db5c9d350c1cebe7",
+      "sha256": "f4b40783a2126cd40be074333bf46f9edcf41d05bd17b94fc6a8258ed30dbb1b"
+    },
+    {
+      "path": "webapp/shared/solver-adapter.js",
+      "git_blob": "50a93204495bd226e76736bf8069b1268531c1a5",
+      "sha256": "ddc4f85e532d28b14fde39a2a69d9830bc5bfbca2a5b9a253276982c69608f77"
+    },
+    {
+      "path": "webapp/shared/solver-client.js",
+      "git_blob": "fdd5bccc52fadade30877df92f6692e866530ca6",
+      "sha256": "de417cb74403f1bebe30efbe5b70606c9b8ab62eb9404891bfcfa35a388ae2fa"
+    },
+    {
+      "path": "webapp/shared/solver-input.js",
+      "git_blob": "a8d4f8094992833c8b81da1ba86d1e52069087c4",
+      "sha256": "09a6f715cd6e1a8f84ed8aa323df7cf575591330176fdb7a1b3b8fb17dd52a52"
+    },
+    {
+      "path": "webapp/shared/solver-output.js",
+      "git_blob": "b03e2432a34c601634ac1edf39f8c87ef79815c8",
+      "sha256": "b69b1a213d59b3ed99d0fb0ef9872a387467508755b6829a3bb7da38567092d8"
+    },
+    {
+      "path": "webapp/shared/validate-fixture.js",
+      "git_blob": "25eea09699c12333b1d9921b18d111d13540c8cf",
+      "sha256": "edf8a9baf58ba4a6a5a3f6981eddd641a5c11ef373461301987d73660e3ede29"
+    },
+    {
+      "path": "webapp/state.js",
+      "git_blob": "56573e4c7c6b5f7a4d23bc6869a5eeb99c5aefb2",
+      "sha256": "9aeacbd5a45ac7f9b289e347622d87a0e452db922974c35561cd21357d1fd535"
+    },
+    {
+      "path": "webapp/tests/charger-details.test.mjs",
+      "git_blob": "09a3ce5262c837591297e030a999b76e202ac1a3",
+      "sha256": "d09aa3f6a6c06e991d33de9965795c255a546f6853a0ef7264d8c040173578da"
+    },
+    {
+      "path": "webapp/tests/experience.browser.mjs",
+      "git_blob": "6c86443afa389937b29fd6ad794ddbb2a6fb5d35",
+      "sha256": "36663858004902ab7c7c18bde0de21ccc4b2d5b5bd19e3ba24e67429b6e2ec0d"
+    },
+    {
+      "path": "webapp/tests/fixture.test.mjs",
+      "git_blob": "153cfb3998ed9f0282f6cff31c7633d0c5c48cb3",
+      "sha256": "1ef1410382373be6116f006874759776be8e6b67b1066dec9cf9da081732dd2e"
+    },
+    {
+      "path": "webapp/tests/hackathon-history.browser.mjs",
+      "git_blob": "5af16fe07cd7afd5bd8f0e7bec1f887959c83973",
+      "sha256": "250eb0adf817bbf81fd22528a80672745936d5e709e4c106ab8c54631870584d"
+    },
+    {
+      "path": "webapp/tests/history-details.test.mjs",
+      "git_blob": "09e411f9c6499c4c86a01f1b4314e5dcdedd6c9a",
+      "sha256": "8f8d78874f8c322edbf2adc65978bebdc82bee8f9082ecd06dfa930605fa2b0f"
+    },
+    {
+      "path": "webapp/tests/history-input.test.mjs",
+      "git_blob": "688759b4e94ecc38de0b3c15da79761d8a985027",
+      "sha256": "30aab6200a24506101091f32465d909b4341d30e5c27ceb194ef091e63fe1c49"
+    },
+    {
+      "path": "webapp/tests/history-navigation.browser.mjs",
+      "git_blob": "1dd78293824a1f87dd6e6d0eeb12d288793a1a34",
+      "sha256": "26bc8fcb77c734964f742999cc3124e8c6c43d46997d552bfe1dd6a226f36b22"
+    },
+    {
+      "path": "webapp/tests/history-panel.browser.mjs",
+      "git_blob": "96c3316b5c6e647a829a6ebc66e33e304298a9f4",
+      "sha256": "b1da10052e24d05dec3bd488f7fec75ce397203ff204dc6827c39f65eb65e633"
+    },
+    {
+      "path": "webapp/tests/location-draft.test.mjs",
+      "git_blob": "3aa0d12a86484cddff229df18893881e033161d9",
+      "sha256": "235cea5dff99627cee66f1cff04a07772493334b545df13960b5eed080caa0e0"
+    },
+    {
+      "path": "webapp/tests/location-editor.browser.mjs",
+      "git_blob": "c7c827084adf1d01380cd95ef01fab636a8e8a5b",
+      "sha256": "681c55c51dd60d7dad0bf2945dfad699f603d2dda363fdb449cf7c49678de8ee"
+    },
+    {
+      "path": "webapp/tests/location-navigation.browser.mjs",
+      "git_blob": "d674970e2660adc6d7a9d04e7e34e05d203fdb9f",
+      "sha256": "fef3a29d2803afa83afd27b744d7fc4eac3e0262e517c309bf69da942f65403c"
+    },
+    {
+      "path": "webapp/tests/merged-engine.test.mjs",
+      "git_blob": "d6358111791931ca2b55fd37158036129d3c2593",
+      "sha256": "3f9bf78d74d63abb7475b18779190cef5d426bd3c2bc22e894b04f144f507076"
+    },
+    {
+      "path": "webapp/tests/native-input.test.mjs",
+      "git_blob": "b4df896c146f746c2e752e4cc869c5d03f62183c",
+      "sha256": "07febaa8951337e69a677adcaaab4d2238be4857ce833f6c60fb6a888dc0b4e0"
+    },
+    {
+      "path": "webapp/tests/plan-summary.test.mjs",
+      "git_blob": "8357caf2019fc1ccb3e877f31cf28098e622e026",
+      "sha256": "2376cf49492d60c17c2b5c1ade30b2523d0f4f9365beea17fced55923d0e9bb5"
+    },
+    {
+      "path": "webapp/tests/preferences.test.mjs",
+      "git_blob": "135a47224ef11966365057bbb55af69ac48dfd16",
+      "sha256": "ef45c53602f496b3133d8adf02d2edc44825d9cabd663bdb4b862a20382ab999"
+    },
+    {
+      "path": "webapp/tests/refined-input.test.mjs",
+      "git_blob": "4fe9cdb22328e76bca3c93a6cef319c4abe111af",
+      "sha256": "e262fa61861ab5daf1141a556606409a93f1bdabc6cb732c50811ff5dc45770f"
+    },
+    {
+      "path": "webapp/tests/run-export.browser.mjs",
+      "git_blob": "741b755a03da072af7fefd43ff3d6c019353bb93",
+      "sha256": "2d3a38e6889fee53b9565481ceabeda57c1fce452491e1a66243d26a31b1ab59"
+    },
+    {
+      "path": "webapp/tests/run-panel.browser.mjs",
+      "git_blob": "a8947742264315f01aff1cbeee44f467cd8668e8",
+      "sha256": "63e13147e042defad732fe9e3c2de49220dd5b616627682d0c43eb2d58c5d260"
+    },
+    {
+      "path": "webapp/tests/scenario-client.test.mjs",
+      "git_blob": "2dd605a8319071929f3583eb7abb35392c3e3d6b",
+      "sha256": "30734cbd56df85b7af001c419f480ff6c2bc2e8d2b3bd15eb93569a98a58b08a"
+    },
+    {
+      "path": "webapp/tests/scenario-workspace.browser.mjs",
+      "git_blob": "6a236c49f15e74f20c865e4eb41dfd8cfa38ce44",
+      "sha256": "32b93773aaea07fa226f5894739b25ca3af8bb01e57637431b11b1a6d09d3486"
+    },
+    {
+      "path": "webapp/tests/solver-adapter.test.mjs",
+      "git_blob": "ded1b714a3f3adee43b83d9cb5223d8bd684de07",
+      "sha256": "31efd0cc3fc7e9724ad1f85088fdbf94a23105b9611280d3106c49f527d2c81a"
+    },
+    {
+      "path": "webapp/tests/solver-client.test.mjs",
+      "git_blob": "52912a691bcbca6852a6ca3b7985f2438b8bd6ba",
+      "sha256": "adb5f011c5ab524e2ead44975448510a1b59b71eb1415ef2b3fc2374a90f68f3"
+    },
+    {
+      "path": "webapp/tests/solver-output.test.mjs",
+      "git_blob": "62046ad6d9f2394060ba71f7718cee0d6c33ae1f",
+      "sha256": "db3e86f7c0993ce9b05f5a0c2a949388b1d001049008c249270436b5b1ab91c1"
+    },
+    {
+      "path": "webapp/theme.css",
+      "git_blob": "cfa95f02a7631e8e8a63ff2bf12eead44860a759",
+      "sha256": "71ce569c6c62c202c8d94bb7cc2393e17a182ebbbb33a5b679baa88b34db4693"
+    },
+    {
+      "path": "webapp/theme.js",
+      "git_blob": "a6102a185de9f6c983bc841359e508f859b6be1f",
+      "sha256": "5e3b8beb0f1aca250ffe188c9b8ae2288c07dc16898361cd10ee6a46c5fdf8d4"
+    },
+    {
+      "path": "webapp/vendor/maplibre/LICENSE.txt",
+      "git_blob": "1e8acbb54fa7baddc844377507cc5a79353174fb",
+      "sha256": "ee5fc05a0677eaf69601d2c7db0d9ecd6cc27c3abc1d0733bc9ed34707cf8ef2"
+    },
+    {
+      "path": "webapp/vendor/maplibre/maplibre-gl-worker.mjs",
+      "git_blob": "4e7572726cca774f995f9800eb896809ab462d0e",
+      "sha256": "5f1e2f0e1624082b7e88a06e4c86085992b0f8c02929801e552f3f7a119856a9"
+    },
+    {
+      "path": "webapp/vendor/maplibre/maplibre-gl.css",
+      "git_blob": "a5aa9fb17ee493aa2f861ed034a3aadf4ae7feed",
+      "sha256": "bacba6a85a867fcf602f2ff88331b8acf7edf3fbd063a519888cfbff39970193"
+    },
+    {
+      "path": "webapp/vendor/maplibre/maplibre-gl.mjs",
+      "git_blob": "beec1abee3254968a60eff862f16a3effbda733e",
+      "sha256": "244d36122c1398da3a8259817cc6d71e04321afe6404f32606b4b6c6cc4f26fb"
+    },
+    {
+      "path": "webapp/vendor/maplibre/positron.json",
+      "git_blob": "8e7886268a6932f455351f76ff413501525678ae",
+      "sha256": "a0f5b8487480a47ba5a5eaf25e165a19789dfa422f9ef9442f04da79c7d216db"
+    },
+    {
+      "path": "webapp/vendor/motion/MOTION-LICENSE.md",
+      "git_blob": "81110442c72270dd317667cc52181522647401f2",
+      "sha256": "1bf0dc3f7727723e5a032ed12164a47cf92c05204cb1a3485f123c24e2833ed1"
+    },
+    {
+      "path": "webapp/vendor/motion/motion-14.2.0.js",
+      "git_blob": "4a42771ac4ce475aff56532b4ccce5ace76a9ad8",
+      "sha256": "7893e009c6a71eb372a599e1bf97a330247ca15f579aecd21f0c791413b259b9"
+    }
+  ]
+}

@@ -1,0 +1,3 @@
+vehicle_id,served_count,served_visit_ids,distance_km,energy_kwh,duration_seconds
+vehicle_1,17,V12;V3;V6;V19;V7;V15;V14;V1;V18;V8;V17;V4;V20;V10;V2;V9;V5,57.5998632227257,11.51997264454514,
+vehicle_2,3,V16;V13;V11,16.714621414606153,3.3429242829212313,

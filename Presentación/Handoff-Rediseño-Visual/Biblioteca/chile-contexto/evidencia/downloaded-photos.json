@@ -1,0 +1,190 @@
+[
+  {
+    "id": "04-ann-arbor-aerea",
+    "title": "File:Ann Arbor Michigan Aerial - July 2018 (28768431657).jpg",
+    "source_page": "https://commons.wikimedia.org/wiki/File:Ann_Arbor_Michigan_Aerial_-_July_2018_(28768431657).jpg",
+    "direct_url": "https://upload.wikimedia.org/wikipedia/commons/9/9c/Ann_Arbor_Michigan_Aerial_-_July_2018_%2828768431657%29.jpg",
+    "download_url": "https://upload.wikimedia.org/wikipedia/commons/9/9c/Ann_Arbor_Michigan_Aerial_-_July_2018_%2828768431657%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+    "local_file": "assets/04-ann-arbor-aerea.jpg",
+    "creator": "formulanone",
+    "license": "CC BY-SA 2.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/2.0",
+    "photo_date": "2018-07-16 09:09",
+    "description": "Ann Arbor Michigan Aerial - July 2018 (28768431657).jpg",
+    "original_dimensions": {
+      "width": 2400,
+      "height": 1600
+    },
+    "download_dimensions": {
+      "width": 2400,
+      "height": 1600
+    },
+    "bytes": 2356375,
+    "sha256": "02c4c4c58584c107ac8a53490e08e48499430ba135af612c43f120c8910759c4",
+    "verified_at": "2026-10-16",
+    "attribution_required": "true",
+    "copyrighted": "True",
+    "restrictions_metadata": "",
+    "status": "downloaded"
+  },
+  {
+    "id": "05-bus-santiago",
+    "title": "File:Bus 555.jpg",
+    "source_page": "https://commons.wikimedia.org/wiki/File:Bus_555.jpg",
+    "direct_url": "https://upload.wikimedia.org/wikipedia/commons/e/e2/Bus_555.jpg",
+    "download_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e2/Bus_555.jpg/3840px-Bus_555.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "local_file": "assets/05-bus-santiago.jpg",
+    "creator": "TomasVial",
+    "license": "CC0",
+    "license_url": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+    "photo_date": "2024-06-07 08:11:56",
+    "description": "Electric bus 555 of the Metropolitan Mobility Network (Red Metropolitana de Movilidad) in Santiago, Chile",
+    "original_dimensions": {
+      "width": 4000,
+      "height": 3000
+    },
+    "download_dimensions": {
+      "width": 3840,
+      "height": 2880
+    },
+    "bytes": 2086466,
+    "sha256": "22cba9e4f33ee958aa9a207f4d6365d3565176acc9bd036103ed990f9dc1f8de",
+    "verified_at": "2026-10-16",
+    "attribution_required": "false",
+    "copyrighted": "True",
+    "restrictions_metadata": "",
+    "status": "downloaded"
+  },
+  {
+    "id": "03-fcfm-fachada",
+    "title": "File:FCFM Universidad de Chile, Ingeniería Civil y Geofísica.jpg",
+    "source_page": "https://commons.wikimedia.org/wiki/File:FCFM_Universidad_de_Chile,_Ingenier%C3%ADa_Civil_y_Geof%C3%ADsica.jpg",
+    "direct_url": "https://upload.wikimedia.org/wikipedia/commons/8/8f/FCFM_Universidad_de_Chile%2C_Ingenier%C3%ADa_Civil_y_Geof%C3%ADsica.jpg",
+    "download_url": "https://upload.wikimedia.org/wikipedia/commons/8/8f/FCFM_Universidad_de_Chile%2C_Ingenier%C3%ADa_Civil_y_Geof%C3%ADsica.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+    "local_file": "assets/03-fcfm-fachada.jpg",
+    "creator": "Ricardo Hurtubia",
+    "license": "CC BY 2.0",
+    "license_url": "https://creativecommons.org/licenses/by/2.0",
+    "photo_date": "2007-08-10 10:36:32",
+    "description": "University of Chile, Faculty of Engineering",
+    "original_dimensions": {
+      "width": 2272,
+      "height": 1704
+    },
+    "download_dimensions": {
+      "width": 2272,
+      "height": 1704
+    },
+    "bytes": 1634847,
+    "sha256": "aa3df2e21ab98340df086fede6a6e5929f2572bced6f2f8661976cde65eca7f9",
+    "verified_at": "2026-10-16",
+    "attribution_required": "true",
+    "copyrighted": "True",
+    "restrictions_metadata": "",
+    "status": "downloaded"
+  },
+  {
+    "id": "02-santiago-noche",
+    "title": "File:Santiago night skyline.jpg",
+    "source_page": "https://commons.wikimedia.org/wiki/File:Santiago_night_skyline.jpg",
+    "direct_url": "https://upload.wikimedia.org/wikipedia/commons/2/2e/Santiago_night_skyline.jpg",
+    "download_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/2e/Santiago_night_skyline.jpg/3840px-Santiago_night_skyline.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "local_file": "assets/02-santiago-noche.jpg",
+    "creator": "Javier Vieras",
+    "license": "CC BY 2.0",
+    "license_url": "https://creativecommons.org/licenses/by/2.0",
+    "photo_date": "Taken on 9 January 2011",
+    "description": "Santiago night skyline",
+    "original_dimensions": {
+      "width": 4795,
+      "height": 3053
+    },
+    "download_dimensions": {
+      "width": 3840,
+      "height": 2445
+    },
+    "bytes": 1644218,
+    "sha256": "4bbd97bf3d340f008e427cef53b63d47768844d55ce62e1c9dc4ee5340e04959",
+    "verified_at": "2026-10-16",
+    "attribution_required": "true",
+    "copyrighted": "True",
+    "restrictions_metadata": "",
+    "status": "downloaded"
+  },
+  {
+    "id": "01-santiago-skyline",
+    "title": "File:Skyline of Santiago, Chile.jpg",
+    "source_page": "https://commons.wikimedia.org/wiki/File:Skyline_of_Santiago,_Chile.jpg",
+    "direct_url": "https://upload.wikimedia.org/wikipedia/commons/d/d7/Skyline_of_Santiago%2C_Chile.jpg",
+    "download_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d7/Skyline_of_Santiago%2C_Chile.jpg/3840px-Skyline_of_Santiago%2C_Chile.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "local_file": "assets/01-santiago-skyline.jpg",
+    "creator": "Pablo García Saldaña",
+    "license": "CC0",
+    "license_url": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+    "photo_date": "2015-09-06",
+    "description": "Skyline of Santiago, Chile",
+    "original_dimensions": {
+      "width": 5760,
+      "height": 3840
+    },
+    "download_dimensions": {
+      "width": 3840,
+      "height": 2560
+    },
+    "bytes": 1395704,
+    "sha256": "c75aeaf4b023588ec2543f3dd03672014f39cb251ee3942966b8a24b6410ac24",
+    "verified_at": "2026-10-16",
+    "attribution_required": "false",
+    "copyrighted": "True",
+    "restrictions_metadata": "",
+    "status": "downloaded"
+  },
+  {
+    "id": "11-carga-terminal-alameda",
+    "title": "File:Estación de carga eléctrica Terminal Alameda.jpg",
+    "source_page": "https://commons.wikimedia.org/wiki/File:Estaci%C3%B3n_de_carga_el%C3%A9ctrica_Terminal_Alameda.jpg",
+    "direct_url": "https://upload.wikimedia.org/wikipedia/commons/1/18/Estaci%C3%B3n_de_carga_el%C3%A9ctrica_Terminal_Alameda.jpg",
+    "download_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/18/Estaci%C3%B3n_de_carga_el%C3%A9ctrica_Terminal_Alameda.jpg/1920px-Estaci%C3%B3n_de_carga_el%C3%A9ctrica_Terminal_Alameda.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "local_file": "assets/11-carga-terminal-alameda.jpg",
+    "creator": "José Ignacio Gallardo",
+    "license": "CC BY-SA 4.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+    "photo_date": "2022-12-12 15:06:36",
+    "description": "Terminal de carga Voltex de Copec para buses eléctricos ubicado en el Terminal Alameda, Estación Central, Chile.",
+    "original_dimensions": {
+      "width": 8000,
+      "height": 6000
+    },
+    "bytes": 726201,
+    "sha256": "aabe7bf6e89ab1281ad9305f6fc31b03221e806544b87cc86779591921d34a5a",
+    "verified_at": "2026-10-16",
+    "attribution_required": "true",
+    "copyrighted": "True",
+    "restrictions_metadata": "",
+    "status": "downloaded"
+  },
+  {
+    "id": "10-reparto-electrico-chile",
+    "title": "File:Furgón eléctrico de reparto Chilexpress.jpg",
+    "source_page": "https://commons.wikimedia.org/wiki/File:Furg%C3%B3n_el%C3%A9ctrico_de_reparto_Chilexpress.jpg",
+    "direct_url": "https://upload.wikimedia.org/wikipedia/commons/2/2b/Furg%C3%B3n_el%C3%A9ctrico_de_reparto_Chilexpress.jpg",
+    "download_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/2b/Furg%C3%B3n_el%C3%A9ctrico_de_reparto_Chilexpress.jpg/1920px-Furg%C3%B3n_el%C3%A9ctrico_de_reparto_Chilexpress.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "local_file": "assets/10-reparto-electrico-chile.jpg",
+    "creator": "Igallards7",
+    "license": "CC BY 4.0",
+    "license_url": "https://creativecommons.org/licenses/by/4.0",
+    "photo_date": "2023-12-04 15:43:54",
+    "description": "Furgón de reparto de último kilómetro 100% eléctrico de la compañía Chilexpress, transitando por las calles de Santiago de Chile",
+    "original_dimensions": {
+      "width": 8000,
+      "height": 4500
+    },
+    "bytes": 489342,
+    "sha256": "0a0994a63211a6bcea0330fad00e85ac55747f9e4f9d2d54103c29b860f0d936",
+    "verified_at": "2026-10-16",
+    "attribution_required": "true",
+    "copyrighted": "True",
+    "restrictions_metadata": "",
+    "status": "downloaded"
+  }
+]

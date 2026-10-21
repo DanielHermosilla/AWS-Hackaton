@@ -1,0 +1,673 @@
+[
+  {
+    "source": "/Users/caballero/Documents/AWS-Hackaton/Presentación/EVALUACION-Y-ESTRATEGIA.md",
+    "copy": "01-Memoria/EVALUACION-Y-ESTRATEGIA.md",
+    "source_sha256": "4a5dba1105c3b67b5252725ff1cb565688bc5a31d1aee8cf08feb4196b5d0577",
+    "copy_sha256": "4a5dba1105c3b67b5252725ff1cb565688bc5a31d1aee8cf08feb4196b5d0577",
+    "link_rebases": [
+      {
+        "from": "FUENTES.md",
+        "to": "FUENTES.md"
+      },
+      {
+        "from": "referencias/proceso-evaluacion-oficial-2026-10-15.pptx",
+        "to": "referencias/proceso-evaluacion-oficial-2026-10-15.pptx"
+      },
+      {
+        "from": "PENDIENTES.md",
+        "to": "PENDIENTES.md"
+      }
+    ],
+    "content_change": "only local link targets; original text and evidence preserved"
+  },
+  {
+    "source": "/Users/caballero/Documents/AWS-Hackaton/Presentación/INVESTIGACION-ACADEMICA.md",
+    "copy": "01-Memoria/INVESTIGACION-ACADEMICA.md",
+    "source_sha256": "4c4d3f9e105823f5cefe2e9c4eecf0c457babafba3ebab0987440e149db23d20",
+    "copy_sha256": "4c4d3f9e105823f5cefe2e9c4eecf0c457babafba3ebab0987440e149db23d20",
+    "link_rebases": [],
+    "content_change": "only local link targets; original text and evidence preserved"
+  },
+  {
+    "source": "/Users/caballero/Documents/AWS-Hackaton/Presentación/FICHAS-PRODUCTO.md",
+    "copy": "01-Memoria/FICHAS-PRODUCTO.md",
+    "source_sha256": "1a4f9ca6e27f6aa93eee1d45b99dbdef24ef6c66f5c7641ae777365a5ce28882",
+    "copy_sha256": "1a4f9ca6e27f6aa93eee1d45b99dbdef24ef6c66f5c7641ae777365a5ce28882",
+    "link_rebases": [],
+    "content_change": "only local link targets; original text and evidence preserved"
+  },
+  {
+    "source": "/Users/caballero/Documents/AWS-Hackaton/Presentación/FUENTES.md",
+    "copy": "01-Memoria/FUENTES.md",
+    "source_sha256": "85ba18b4e6391e7679289cd86f86ac34266ce4a54e20017426926a3f04e71cf0",
+    "copy_sha256": "85ba18b4e6391e7679289cd86f86ac34266ce4a54e20017426926a3f04e71cf0",
+    "link_rebases": [
+      {
+        "from": "MODELO-MATEMATICO.md",
+        "to": "MODELO-MATEMATICO.md"
+      },
+      {
+        "from": "INVESTIGACION-ACADEMICA.md",
+        "to": "INVESTIGACION-ACADEMICA.md"
+      }
+    ],
+    "content_change": "only local link targets; original text and evidence preserved"
+  },
+  {
+    "source": "/Users/caballero/Documents/AWS-Hackaton/Presentación/DEMO-Y-CONTINGENCIA.md",
+    "copy": "01-Memoria/DEMO-Y-CONTINGENCIA.md",
+    "source_sha256": "537f85ee746be0d77a187f93d7ad925bda64e5b37be0cd94030da4fc36026d6a",
+    "copy_sha256": "910fefe356aabbac5e8d608b8a103a6df36cd5b6c3d15481e3291a6088d27eb3",
+    "link_rebases": [
+      {
+        "from": "../.local/final-convergence-20261016/B/demo-local.zip",
+        "to": "/Users/caballero/Documents/AWS-Hackaton/.local/final-convergence-20261016/B/demo-local.zip"
+      },
+      {
+        "from": "INTEGRACION-FINAL.md",
+        "to": "INTEGRACION-FINAL.md"
+      }
+    ],
+    "content_change": "only local link targets; original text and evidence preserved"
+  },
+  {
+    "source": "/Users/caballero/Documents/AWS-Hackaton/Presentación/README.md",
+    "copy": "01-Memoria/README.md",
+    "source_sha256": "0ddefec22bbd521a356f522099f1548d5e448282de2b8b154c74ed29b3cbe9a8",
+    "copy_sha256": "112bac0cceba6b73663d3e500b2d438e40f0df877ccf84841add10dc67adddb4",
+    "link_rebases": [
+      {
+        "from": "REPORTE-EJECUTIVO.md",
+        "to": "REPORTE-EJECUTIVO.md"
+      },
+      {
+        "from": "REPORTE-EJECUTIVO.md",
+        "to": "REPORTE-EJECUTIVO.md"
+      },
+      {
+        "from": "Pitches/Pitch-A-Impacto.pptx",
+        "to": "../02-Pitches-Anteriores/Pitch-A-Impacto.pptx"
+      },
+      {
+        "from": "Pitches/Pitch-B-Innovacion.pptx",
+        "to": "../02-Pitches-Anteriores/Pitch-B-Innovacion.pptx"
+      },
+      {
+        "from": "Pitches/Pitch-C-Demo.pptx",
+        "to": "../02-Pitches-Anteriores/Pitch-C-Demo.pptx"
+      },
+      {
+        "from": "Pitches/Comparacion-Pitches.md",
+        "to": "../02-Pitches-Anteriores/Comparacion-Pitches.md"
+      },
+      {
+        "from": "DEMO-Y-CONTINGENCIA.md",
+        "to": "DEMO-Y-CONTINGENCIA.md"
+      },
+      {
+        "from": "QA-FINAL.md",
+        "to": "QA-FINAL.md"
+      },
+      {
+        "from": "INTEGRACION-FINAL.md",
+        "to": "INTEGRACION-FINAL.md"
+      },
+      {
+        "from": "MEJORAS-PARA-REVISION.md",
+        "to": "MEJORAS-PARA-REVISION.md"
+      },
+      {
+        "from": "FICHAS-PRODUCTO.md",
+        "to": "FICHAS-PRODUCTO.md"
+      },
+      {
+        "from": "COORDINACION-FINAL.md",
+        "to": "COORDINACION-FINAL.md"
+      },
+      {
+        "from": "../.local/final-convergence-20261016/coordinacion/CLAIMS-AUDIT.md",
+        "to": "/Users/caballero/Documents/AWS-Hackaton/.local/final-convergence-20261016/coordinacion/CLAIMS-AUDIT.md"
+      },
+      {
+        "from": "MEMORIA-ESENCIAL.md",
+        "to": "MEMORIA-ESENCIAL.md"
+      },
+      {
+        "from": "MEMORIA-MAESTRA.md",
+        "to": "MEMORIA-MAESTRA.md"
+      },
+      {
+        "from": "EVALUACION-Y-ESTRATEGIA.md",
+        "to": "EVALUACION-Y-ESTRATEGIA.md"
+      },
+      {
+        "from": "PENDIENTES.md",
+        "to": "PENDIENTES.md"
+      },
+      {
+        "from": "MODELO-MATEMATICO.md",
+        "to": "MODELO-MATEMATICO.md"
+      },
+      {
+        "from": "INVESTIGACION-ACADEMICA.md",
+        "to": "INVESTIGACION-ACADEMICA.md"
+      },
+      {
+        "from": "FUENTES.md",
+        "to": "FUENTES.md"
+      },
+      {
+        "from": "referencias/modelo-matematico-branch-price-evrp-llm.pdf",
+        "to": "referencias/modelo-matematico-branch-price-evrp-llm.pdf"
+      },
+      {
+        "from": "referencias/formulacion-main-9f03027.pdf",
+        "to": "referencias/formulacion-main-9f03027.pdf"
+      },
+      {
+        "from": "referencias/proceso-evaluacion-oficial-2026-10-15.pptx",
+        "to": "referencias/proceso-evaluacion-oficial-2026-10-15.pptx"
+      }
+    ],
+    "content_change": "only local link targets; original text and evidence preserved"
+  },
+  {
+    "source": "/Users/caballero/Documents/AWS-Hackaton/Presentación/MODELO-MATEMATICO.md",
+    "copy": "01-Memoria/MODELO-MATEMATICO.md",
+    "source_sha256": "edf0732616076f433b6533ac9131972cd56e0620cf34ecbc14339825b9d78bbf",
+    "copy_sha256": "edf0732616076f433b6533ac9131972cd56e0620cf34ecbc14339825b9d78bbf",
+    "link_rebases": [],
+    "content_change": "only local link targets; original text and evidence preserved"
+  },
+  {
+    "source": "/Users/caballero/Documents/AWS-Hackaton/Presentación/COORDINACION-FINAL.md",
+    "copy": "01-Memoria/COORDINACION-FINAL.md",
+    "source_sha256": "bebf89c5899b65fc2c741182b1b0ad3eb3c4dcf102bfc8b8e3fb5a544f205538",
+    "copy_sha256": "c599cbc002cdc8fafe956be65b3cccef4d9c1563fd8dc805bec2ba7d876f144a",
+    "link_rebases": [
+      {
+        "from": "REPORTE-EJECUTIVO.md",
+        "to": "REPORTE-EJECUTIVO.md"
+      },
+      {
+        "from": "../.local/final-convergence-20261016/coordinacion/official-fetch.json",
+        "to": "/Users/caballero/Documents/AWS-Hackaton/.local/final-convergence-20261016/coordinacion/official-fetch.json"
+      },
+      {
+        "from": "../.local/final-convergence-20261016/coordinacion/evaluacion-oficial.txt",
+        "to": "/Users/caballero/Documents/AWS-Hackaton/.local/final-convergence-20261016/coordinacion/evaluacion-oficial.txt"
+      },
+      {
+        "from": "../.local/final-convergence-20261016/coordinacion/CLAIMS-AUDIT.md",
+        "to": "/Users/caballero/Documents/AWS-Hackaton/.local/final-convergence-20261016/coordinacion/CLAIMS-AUDIT.md"
+      },
+      {
+        "from": "../.local/final-convergence-20261016/coordinacion/independent-demo-parity.json",
+        "to": "/Users/caballero/Documents/AWS-Hackaton/.local/final-convergence-20261016/coordinacion/independent-demo-parity.json"
+      },
+      {
+        "from": "QA-FINAL.md",
+        "to": "QA-FINAL.md"
+      },
+      {
+        "from": "INTEGRACION-FINAL.md",
+        "to": "INTEGRACION-FINAL.md"
+      },
+      {
+        "from": "DEMO-Y-CONTINGENCIA.md",
+        "to": "DEMO-Y-CONTINGENCIA.md"
+      },
+      {
+        "from": "Pitches/Comparacion-Pitches.md",
+        "to": "../02-Pitches-Anteriores/Comparacion-Pitches.md"
+      },
+      {
+        "from": "MEJORAS-PARA-REVISION.md",
+        "to": "MEJORAS-PARA-REVISION.md"
+      },
+      {
+        "from": "../.local/final-convergence-20261016/coordinacion/delivery-verification.json",
+        "to": "/Users/caballero/Documents/AWS-Hackaton/.local/final-convergence-20261016/coordinacion/delivery-verification.json"
+      }
+    ],
+    "content_change": "only local link targets; original text and evidence preserved"
+  },
+  {
+    "source": "/Users/caballero/Documents/AWS-Hackaton/Presentación/INTEGRACION-FINAL.md",
+    "copy": "01-Memoria/INTEGRACION-FINAL.md",
+    "source_sha256": "a38e7341a6844c17a8bc5a76fe63d11668d22370c94a33dbed2b745bc3c12bcd",
+    "copy_sha256": "e6192018fac5e19fa7f24fba91a75e04bb07a0649b59741d210ea80121745eb0",
+    "link_rebases": [
+      {
+        "from": "../.local/final-convergence-20261016/B/",
+        "to": "/Users/caballero/Documents/AWS-Hackaton/.local/final-convergence-20261016/B"
+      },
+      {
+        "from": "DEMO-Y-CONTINGENCIA.md",
+        "to": "DEMO-Y-CONTINGENCIA.md"
+      },
+      {
+        "from": "../.local/final-convergence-20261016/B/demo-local.zip",
+        "to": "/Users/caballero/Documents/AWS-Hackaton/.local/final-convergence-20261016/B/demo-local.zip"
+      }
+    ],
+    "content_change": "only local link targets; original text and evidence preserved"
+  },
+  {
+    "source": "/Users/caballero/Documents/AWS-Hackaton/Presentación/REPORTE-EJECUTIVO.md",
+    "copy": "01-Memoria/REPORTE-EJECUTIVO.md",
+    "source_sha256": "793d3a917568a84ffd26d4826891571a4fc763c33ae614b4043be5fb91b0655c",
+    "copy_sha256": "810a2198b1d58f5cd765b7922aa363db99097fb524ff7e76b3e93ac71e82e4c7",
+    "link_rebases": [
+      {
+        "from": "QA-FINAL.md",
+        "to": "QA-FINAL.md"
+      },
+      {
+        "from": "INTEGRACION-FINAL.md",
+        "to": "INTEGRACION-FINAL.md"
+      },
+      {
+        "from": "../.local/final-convergence-20261016/coordinacion/independent-demo-parity.json",
+        "to": "/Users/caballero/Documents/AWS-Hackaton/.local/final-convergence-20261016/coordinacion/independent-demo-parity.json"
+      },
+      {
+        "from": "Pitches/Pitch-A-Impacto.pptx",
+        "to": "../02-Pitches-Anteriores/Pitch-A-Impacto.pptx"
+      },
+      {
+        "from": "Pitches/Guion-A.md",
+        "to": "../02-Pitches-Anteriores/Guion-A.md"
+      },
+      {
+        "from": "Pitches/Pitch-A-Impacto.pdf",
+        "to": "../02-Pitches-Anteriores/Pitch-A-Impacto.pdf"
+      },
+      {
+        "from": "Pitches/Pitch-B-Innovacion.pptx",
+        "to": "../02-Pitches-Anteriores/Pitch-B-Innovacion.pptx"
+      },
+      {
+        "from": "Pitches/Guion-B.md",
+        "to": "../02-Pitches-Anteriores/Guion-B.md"
+      },
+      {
+        "from": "Pitches/Pitch-B-Innovacion.pdf",
+        "to": "../02-Pitches-Anteriores/Pitch-B-Innovacion.pdf"
+      },
+      {
+        "from": "Pitches/Pitch-C-Demo.pptx",
+        "to": "../02-Pitches-Anteriores/Pitch-C-Demo.pptx"
+      },
+      {
+        "from": "Pitches/Guion-C.md",
+        "to": "../02-Pitches-Anteriores/Guion-C.md"
+      },
+      {
+        "from": "Pitches/Pitch-C-Demo.pdf",
+        "to": "../02-Pitches-Anteriores/Pitch-C-Demo.pdf"
+      },
+      {
+        "from": "../.local/final-convergence-20261016/coordinacion/independent-pitch-package-check.json",
+        "to": "/Users/caballero/Documents/AWS-Hackaton/.local/final-convergence-20261016/coordinacion/independent-pitch-package-check.json"
+      },
+      {
+        "from": "Pitches/Comparacion-Pitches.md",
+        "to": "../02-Pitches-Anteriores/Comparacion-Pitches.md"
+      },
+      {
+        "from": "../.local/final-convergence-20261016/coordinacion/CLAIMS-AUDIT.md",
+        "to": "/Users/caballero/Documents/AWS-Hackaton/.local/final-convergence-20261016/coordinacion/CLAIMS-AUDIT.md"
+      },
+      {
+        "from": "FICHAS-PRODUCTO.md#d01--entender-el-resultado-y-continuar",
+        "to": "FICHAS-PRODUCTO.md#d01--entender-el-resultado-y-continuar"
+      },
+      {
+        "from": "FICHAS-PRODUCTO.md#d02--aws-visible-donde-se-elige-la-búsqueda",
+        "to": "FICHAS-PRODUCTO.md#d02--aws-visible-donde-se-elige-la-búsqueda"
+      },
+      {
+        "from": "FICHAS-PRODUCTO.md#d03--reconocer-la-ejecución-seleccionada-en-inicio",
+        "to": "FICHAS-PRODUCTO.md#d03--reconocer-la-ejecución-seleccionada-en-inicio"
+      },
+      {
+        "from": "FICHAS-PRODUCTO.md#d04--saber-qué-falta-antes-de-calcular",
+        "to": "FICHAS-PRODUCTO.md#d04--saber-qué-falta-antes-de-calcular"
+      },
+      {
+        "from": "FICHAS-PRODUCTO.md#d05--comparar-dos-ejecuciones-guardadas",
+        "to": "FICHAS-PRODUCTO.md#d05--comparar-dos-ejecuciones-guardadas"
+      },
+      {
+        "from": "FICHAS-PRODUCTO.md#d06--piloto-de-comprensión-y-utilidad-con-case",
+        "to": "FICHAS-PRODUCTO.md#d06--piloto-de-comprensión-y-utilidad-con-case"
+      },
+      {
+        "from": "MEJORAS-PARA-REVISION.md",
+        "to": "MEJORAS-PARA-REVISION.md"
+      },
+      {
+        "from": "../.local/final-convergence-20261016/coordinacion/patches/",
+        "to": "/Users/caballero/Documents/AWS-Hackaton/.local/final-convergence-20261016/coordinacion/patches"
+      },
+      {
+        "from": "DEMO-Y-CONTINGENCIA.md",
+        "to": "DEMO-Y-CONTINGENCIA.md"
+      },
+      {
+        "from": "QA-FINAL.md",
+        "to": "QA-FINAL.md"
+      },
+      {
+        "from": "INTEGRACION-FINAL.md",
+        "to": "INTEGRACION-FINAL.md"
+      },
+      {
+        "from": "COORDINACION-FINAL.md",
+        "to": "COORDINACION-FINAL.md"
+      },
+      {
+        "from": "../.local/final-convergence-20261016/coordinacion/official-fetch.json",
+        "to": "/Users/caballero/Documents/AWS-Hackaton/.local/final-convergence-20261016/coordinacion/official-fetch.json"
+      }
+    ],
+    "content_change": "only local link targets; original text and evidence preserved"
+  },
+  {
+    "source": "/Users/caballero/Documents/AWS-Hackaton/Presentación/QA-FINAL.md",
+    "copy": "01-Memoria/QA-FINAL.md",
+    "source_sha256": "b1e90805315766447e2481c8aca8f5a854fcac64a511c671a5e999f39382a1fb",
+    "copy_sha256": "2726234db8eda3b8b4416844c758f15ea94c715616b96ed2e28ebc83edf353e3",
+    "link_rebases": [
+      {
+        "from": "../.local/final-convergence-20261016/A/",
+        "to": "/Users/caballero/Documents/AWS-Hackaton/.local/final-convergence-20261016/A"
+      },
+      {
+        "from": "../.local/final-convergence-20261016/A/scripts/serve.py",
+        "to": "/Users/caballero/Documents/AWS-Hackaton/.local/final-convergence-20261016/A/scripts/serve.py"
+      },
+      {
+        "from": "../.local/final-convergence-20261016/A/logs/failed-attempt-red.log",
+        "to": "/Users/caballero/Documents/AWS-Hackaton/.local/final-convergence-20261016/A/logs/failed-attempt-red.log"
+      },
+      {
+        "from": "../.local/final-convergence-20261016/A/screenshots/30-recovered-road-attempt.png",
+        "to": "/Users/caballero/Documents/AWS-Hackaton/.local/final-convergence-20261016/A/screenshots/30-recovered-road-attempt.png"
+      },
+      {
+        "from": "../.local/final-convergence-20261016/A/logs/adversarial-cases.json",
+        "to": "/Users/caballero/Documents/AWS-Hackaton/.local/final-convergence-20261016/A/logs/adversarial-cases.json"
+      },
+      {
+        "from": "../.local/final-convergence-20261016/A/screenshots/34-obsolete-history-error.png",
+        "to": "/Users/caballero/Documents/AWS-Hackaton/.local/final-convergence-20261016/A/screenshots/34-obsolete-history-error.png"
+      },
+      {
+        "from": "../.local/final-convergence-20261016/A/logs/source-switch-red.log",
+        "to": "/Users/caballero/Documents/AWS-Hackaton/.local/final-convergence-20261016/A/logs/source-switch-red.log"
+      },
+      {
+        "from": "../.local/final-convergence-20261016/A/logs/source-switch-green.log",
+        "to": "/Users/caballero/Documents/AWS-Hackaton/.local/final-convergence-20261016/A/logs/source-switch-green.log"
+      },
+      {
+        "from": "../.local/final-convergence-20261016/A/screenshots/35-native-upload-blocked.png",
+        "to": "/Users/caballero/Documents/AWS-Hackaton/.local/final-convergence-20261016/A/screenshots/35-native-upload-blocked.png"
+      },
+      {
+        "from": "../.local/final-convergence-20261016/A/native/synthetic-first-envelope.json",
+        "to": "/Users/caballero/Documents/AWS-Hackaton/.local/final-convergence-20261016/A/native/synthetic-first-envelope.json"
+      },
+      {
+        "from": "../.local/final-convergence-20261016/A/logs/16-summary.txt",
+        "to": "/Users/caballero/Documents/AWS-Hackaton/.local/final-convergence-20261016/A/logs/16-summary.txt"
+      },
+      {
+        "from": "../.local/final-convergence-20261016/A/logs/campaign-cases.json",
+        "to": "/Users/caballero/Documents/AWS-Hackaton/.local/final-convergence-20261016/A/logs/campaign-cases.json"
+      },
+      {
+        "from": "../.local/final-convergence-20261016/A/scripts/browser-campaign.mjs",
+        "to": "/Users/caballero/Documents/AWS-Hackaton/.local/final-convergence-20261016/A/scripts/browser-campaign.mjs"
+      },
+      {
+        "from": "../.local/final-convergence-20261016/A/logs/adversarial-cases.json",
+        "to": "/Users/caballero/Documents/AWS-Hackaton/.local/final-convergence-20261016/A/logs/adversarial-cases.json"
+      },
+      {
+        "from": "../.local/final-convergence-20261016/A/scripts/browser-adversarial.mjs",
+        "to": "/Users/caballero/Documents/AWS-Hackaton/.local/final-convergence-20261016/A/scripts/browser-adversarial.mjs"
+      },
+      {
+        "from": "../.local/final-convergence-20261016/A/logs/browser-cases.json",
+        "to": "/Users/caballero/Documents/AWS-Hackaton/.local/final-convergence-20261016/A/logs/browser-cases.json"
+      },
+      {
+        "from": "../.local/final-convergence-20261016/A/logs/extra-cases.json",
+        "to": "/Users/caballero/Documents/AWS-Hackaton/.local/final-convergence-20261016/A/logs/extra-cases.json"
+      },
+      {
+        "from": "../.local/final-convergence-20261016/A/screenshots/42-csv-offline-map.png",
+        "to": "/Users/caballero/Documents/AWS-Hackaton/.local/final-convergence-20261016/A/screenshots/42-csv-offline-map.png"
+      },
+      {
+        "from": "../.local/final-convergence-20261016/A/logs/final-reserve-native.log",
+        "to": "/Users/caballero/Documents/AWS-Hackaton/.local/final-convergence-20261016/A/logs/final-reserve-native.log"
+      },
+      {
+        "from": "../.local/final-convergence-20261016/A/screenshots/43-infeasible-native.png",
+        "to": "/Users/caballero/Documents/AWS-Hackaton/.local/final-convergence-20261016/A/screenshots/43-infeasible-native.png"
+      },
+      {
+        "from": "../.local/final-convergence-20261016/A/scripts/check-parity.py",
+        "to": "/Users/caballero/Documents/AWS-Hackaton/.local/final-convergence-20261016/A/scripts/check-parity.py"
+      },
+      {
+        "from": "../.local/final-convergence-20261016/A/logs/parity.json",
+        "to": "/Users/caballero/Documents/AWS-Hackaton/.local/final-convergence-20261016/A/logs/parity.json"
+      },
+      {
+        "from": "../.local/final-convergence-20261016/A/audit-static.md",
+        "to": "/Users/caballero/Documents/AWS-Hackaton/.local/final-convergence-20261016/A/audit-static.md"
+      },
+      {
+        "from": "../.local/final-convergence-20261016/A/logs/node-final.log",
+        "to": "/Users/caballero/Documents/AWS-Hackaton/.local/final-convergence-20261016/A/logs/node-final.log"
+      },
+      {
+        "from": "../.local/final-convergence-20261016/A/review-source-switch.md",
+        "to": "/Users/caballero/Documents/AWS-Hackaton/.local/final-convergence-20261016/A/review-source-switch.md"
+      },
+      {
+        "from": "../.local/final-convergence-20261016/A/logs/source-review-final.log",
+        "to": "/Users/caballero/Documents/AWS-Hackaton/.local/final-convergence-20261016/A/logs/source-review-final.log"
+      },
+      {
+        "from": "../.local/final-convergence-20261016/D/OBSERVACION-UX.md",
+        "to": "/Users/caballero/Documents/AWS-Hackaton/.local/final-convergence-20261016/D/OBSERVACION-UX.md"
+      },
+      {
+        "from": "../.local/final-convergence-20261016/D/18-resumen-actual-B.txt",
+        "to": "/Users/caballero/Documents/AWS-Hackaton/.local/final-convergence-20261016/D/18-resumen-actual-B.txt"
+      }
+    ],
+    "content_change": "only local link targets; original text and evidence preserved"
+  },
+  {
+    "source": "/Users/caballero/Documents/AWS-Hackaton/Presentación/MEMORIA-ESENCIAL.md",
+    "copy": "01-Memoria/MEMORIA-ESENCIAL.md",
+    "source_sha256": "ba618bcdd3a631a08bd475f4b7bf7a65f2109e15ea2abc0f87f4e9d48ca440a2",
+    "copy_sha256": "ba618bcdd3a631a08bd475f4b7bf7a65f2109e15ea2abc0f87f4e9d48ca440a2",
+    "link_rebases": [],
+    "content_change": "only local link targets; original text and evidence preserved"
+  },
+  {
+    "source": "/Users/caballero/Documents/AWS-Hackaton/Presentación/PENDIENTES.md",
+    "copy": "01-Memoria/PENDIENTES.md",
+    "source_sha256": "cbcd1995cfe88377f4e9bd6e18e95304becae8a6d610a64fe758bc1837bffb4b",
+    "copy_sha256": "cbcd1995cfe88377f4e9bd6e18e95304becae8a6d610a64fe758bc1837bffb4b",
+    "link_rebases": [],
+    "content_change": "only local link targets; original text and evidence preserved"
+  },
+  {
+    "source": "/Users/caballero/Documents/AWS-Hackaton/Presentación/MEJORAS-PARA-REVISION.md",
+    "copy": "01-Memoria/MEJORAS-PARA-REVISION.md",
+    "source_sha256": "b84b86e464a6c0366b691b8b4a9e5c9f637ad385b15cfe85bb23e37adcdc10ce",
+    "copy_sha256": "f286e34cd9344d1dc4be0dd593929c95777f34295ce1572a6ec00a1fb115879f",
+    "link_rebases": [
+      {
+        "from": "../.local/final-convergence-20261016/D/OBSERVACION-UX.md",
+        "to": "/Users/caballero/Documents/AWS-Hackaton/.local/final-convergence-20261016/D/OBSERVACION-UX.md"
+      },
+      {
+        "from": "FICHAS-PRODUCTO.md#d01--entender-el-resultado-y-continuar",
+        "to": "FICHAS-PRODUCTO.md#d01--entender-el-resultado-y-continuar"
+      },
+      {
+        "from": "FICHAS-PRODUCTO.md#d02--aws-visible-donde-se-elige-la-búsqueda",
+        "to": "FICHAS-PRODUCTO.md#d02--aws-visible-donde-se-elige-la-búsqueda"
+      },
+      {
+        "from": "FICHAS-PRODUCTO.md#d03--reconocer-la-ejecución-seleccionada-en-inicio",
+        "to": "FICHAS-PRODUCTO.md#d03--reconocer-la-ejecución-seleccionada-en-inicio"
+      },
+      {
+        "from": "FICHAS-PRODUCTO.md#d04--saber-qué-falta-antes-de-calcular",
+        "to": "FICHAS-PRODUCTO.md#d04--saber-qué-falta-antes-de-calcular"
+      },
+      {
+        "from": "FICHAS-PRODUCTO.md#d05--comparar-dos-ejecuciones-guardadas",
+        "to": "FICHAS-PRODUCTO.md#d05--comparar-dos-ejecuciones-guardadas"
+      },
+      {
+        "from": "FICHAS-PRODUCTO.md#d06--piloto-de-comprensión-y-utilidad-con-case",
+        "to": "FICHAS-PRODUCTO.md#d06--piloto-de-comprensión-y-utilidad-con-case"
+      },
+      {
+        "from": "../.local/final-convergence-20261016/D/OBSERVACION-UX.md",
+        "to": "/Users/caballero/Documents/AWS-Hackaton/.local/final-convergence-20261016/D/OBSERVACION-UX.md"
+      },
+      {
+        "from": "../.local/final-convergence-20261016/D/review-case.md",
+        "to": "/Users/caballero/Documents/AWS-Hackaton/.local/final-convergence-20261016/D/review-case.md"
+      },
+      {
+        "from": "../.local/final-convergence-20261016/D/review-feasibility.md",
+        "to": "/Users/caballero/Documents/AWS-Hackaton/.local/final-convergence-20261016/D/review-feasibility.md"
+      },
+      {
+        "from": "../.local/final-convergence-20261016/D/review-ux.md",
+        "to": "/Users/caballero/Documents/AWS-Hackaton/.local/final-convergence-20261016/D/review-ux.md"
+      },
+      {
+        "from": "referencias/proceso-evaluacion-oficial-2026-10-15.pptx",
+        "to": "referencias/proceso-evaluacion-oficial-2026-10-15.pptx"
+      },
+      {
+        "from": "FUENTES.md",
+        "to": "FUENTES.md"
+      }
+    ],
+    "content_change": "only local link targets; original text and evidence preserved"
+  },
+  {
+    "source": "/Users/caballero/Documents/AWS-Hackaton/Presentación/MEMORIA-MAESTRA.md",
+    "copy": "01-Memoria/MEMORIA-MAESTRA.md",
+    "source_sha256": "881f0a07f2d2524d97cbc5ae6d184dfe7367835d58ae01435d2f1fdbce4f60c5",
+    "copy_sha256": "881f0a07f2d2524d97cbc5ae6d184dfe7367835d58ae01435d2f1fdbce4f60c5",
+    "link_rebases": [
+      {
+        "from": "FUENTES.md",
+        "to": "FUENTES.md"
+      },
+      {
+        "from": "MEMORIA-ESENCIAL.md",
+        "to": "MEMORIA-ESENCIAL.md"
+      },
+      {
+        "from": "PENDIENTES.md",
+        "to": "PENDIENTES.md"
+      },
+      {
+        "from": "EVALUACION-Y-ESTRATEGIA.md",
+        "to": "EVALUACION-Y-ESTRATEGIA.md"
+      },
+      {
+        "from": "FUENTES.md",
+        "to": "FUENTES.md"
+      }
+    ],
+    "content_change": "only local link targets; original text and evidence preserved"
+  },
+  {
+    "source": "/Users/caballero/Documents/AWS-Hackaton/Presentación/Pitches/Comparacion-Pitches.md",
+    "copy": "02-Pitches-Anteriores/Comparacion-Pitches.md",
+    "source_sha256": "189be1bd2daf7949319a5cd3fa997d2b99d2a86141860031c3b2eb9fcc9b0abe",
+    "copy_sha256": "189be1bd2daf7949319a5cd3fa997d2b99d2a86141860031c3b2eb9fcc9b0abe",
+    "link_rebases": [
+      {
+        "from": "Pitch-A-Impacto.pptx",
+        "to": "Pitch-A-Impacto.pptx"
+      },
+      {
+        "from": "Guion-A.md",
+        "to": "Guion-A.md"
+      },
+      {
+        "from": "Pitch-A-Impacto.pdf",
+        "to": "Pitch-A-Impacto.pdf"
+      },
+      {
+        "from": "Pitch-B-Innovacion.pptx",
+        "to": "Pitch-B-Innovacion.pptx"
+      },
+      {
+        "from": "Guion-B.md",
+        "to": "Guion-B.md"
+      },
+      {
+        "from": "Pitch-B-Innovacion.pdf",
+        "to": "Pitch-B-Innovacion.pdf"
+      },
+      {
+        "from": "Pitch-C-Demo.pptx",
+        "to": "Pitch-C-Demo.pptx"
+      },
+      {
+        "from": "Guion-C.md",
+        "to": "Guion-C.md"
+      },
+      {
+        "from": "Pitch-C-Demo.pdf",
+        "to": "Pitch-C-Demo.pdf"
+      }
+    ],
+    "content_change": "only local link targets; original text and evidence preserved"
+  },
+  {
+    "source": "/Users/caballero/Documents/AWS-Hackaton/Presentación/Pitches/Guion-A.md",
+    "copy": "02-Pitches-Anteriores/Guion-A.md",
+    "source_sha256": "4d5d20794b5095e3faa550f365929523015e0aed97bdd1fd0a76f77bce543d2a",
+    "copy_sha256": "4d5d20794b5095e3faa550f365929523015e0aed97bdd1fd0a76f77bce543d2a",
+    "link_rebases": [],
+    "content_change": "only local link targets; original text and evidence preserved"
+  },
+  {
+    "source": "/Users/caballero/Documents/AWS-Hackaton/Presentación/Pitches/Guion-C.md",
+    "copy": "02-Pitches-Anteriores/Guion-C.md",
+    "source_sha256": "fd6d8efd92b257e4b4139b70bfbdb48fde0ecdafe8886fbd8d4bbf45de9b1f9b",
+    "copy_sha256": "fd6d8efd92b257e4b4139b70bfbdb48fde0ecdafe8886fbd8d4bbf45de9b1f9b",
+    "link_rebases": [],
+    "content_change": "only local link targets; original text and evidence preserved"
+  },
+  {
+    "source": "/Users/caballero/Documents/AWS-Hackaton/Presentación/Pitches/Guion-B.md",
+    "copy": "02-Pitches-Anteriores/Guion-B.md",
+    "source_sha256": "47ac2359e024ead9778e5767d7d0a55197590e59d7db32fe774bf0fc9684bb10",
+    "copy_sha256": "47ac2359e024ead9778e5767d7d0a55197590e59d7db32fe774bf0fc9684bb10",
+    "link_rebases": [],
+    "content_change": "only local link targets; original text and evidence preserved"
+  }
+]

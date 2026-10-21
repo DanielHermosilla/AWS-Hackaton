@@ -1,0 +1,154 @@
+# INSTRUCCIÓN PRIORITARIA — SESIÓN MADRE Y ORQUESTACIÓN ZMD
+
+## 0. Convertir esta sesión en el orquestador principal
+
+A partir de ahora, esta conversación, actualmente llamada **ZMD Features review**, debe pasar a llamarse:
+
+**ZMD Features Implementation**
+
+Si tienes capacidad para renombrar la sesión en Codex Desktop, hazlo. Si el cambio de nombre solamente está disponible en la interfaz, indícame cómo realizarlo.
+
+Esta conversación dejará de ser una sesión de revisión y se convertirá en la **sesión madre, fuente central de coordinación y dirección técnica** del desarrollo de ZMD.
+
+Tú, Astra 6 Ultra, serás el agente orquestador principal.
+
+### 1. Absorber el conocimiento de las otras sesiones
+
+Antes de delegar trabajo, debes consolidar todo el conocimiento relevante de las siguientes conversaciones:
+
+- **ZMD Features review** (esta conversación).
+- **ZMD Integration Beta**.
+- **ZMD UI 2**.
+
+Quiero que comprendas lo que se investigó, implementó, decidió, descartó y dejó pendiente en cada una.
+
+Investiga qué acceso real tienes a sus historiales, archivos, ramas, commits, documentación y resultados.
+
+Si puedes consultar directamente las sesiones anteriores, hazlo. Si no puedes, recupera todo el contexto verificable desde los artefactos, código, historial Git, documentación y cualquier resumen disponible.
+
+**No afirmes haber leído conversaciones a las que no tengas acceso.** Si falta información esencial, identifica exactamente qué historial o material debo proporcionarte.
+
+No te limites a leer el estado final del código: intenta recuperar también las decisiones arquitectónicas, restricciones, problemas detectados, soluciones descartadas y razones detrás de las implementaciones.
+
+Consolida lo aprendido en un documento compartido y mantenible:
+
+`docs/ZMD-MASTER-CONTEXT.md`
+
+Debe contener:
+- Arquitectura actual.
+- Estado de las implementaciones.
+- Funcionalidades existentes y pendientes.
+- Decisiones técnicas y de diseño.
+- Restricciones de integración.
+- Dependencias del solver de Daniel.
+- Riesgos y conflictos entre versiones.
+- Trabajo pendiente y prioridades.
+- Referencias a las fuentes de cada conclusión.
+
+Distingue los hechos confirmados de las hipótesis. No sobrescribas documentos existentes sin inspeccionarlos.
+
+### 2. Esta sesión será la madre de todos los forks
+
+Desde **ZMD Features Implementation** debes planificar, crear y coordinar los nuevos trabajos.
+
+Para las funcionalidades 2, 3 y 5 del prompt anterior, organiza worktrees independientes.
+
+Tu responsabilidad será:
+
+1. Definir exactamente qué debe desarrollar cada agente.
+2. Crear o preparar los forks y worktrees.
+3. Elegir los agentes, modelos y herramientas más apropiados.
+4. Generar prompts específicos para cada implementación.
+5. Distribuir el contexto que necesita cada agente.
+6. Identificar dependencias y conflictos.
+7. Supervisar progreso y resultados.
+8. Revisar código y pruebas.
+9. Solicitar correcciones.
+10. Preparar la integración final.
+
+Los agentes hijos no necesitan recibir la conversación completa si puedes transmitirles una especificación precisa y el contexto compartido.
+
+Cada fork debe comenzar con el conocimiento consolidado relevante.
+
+Recuerda que los forks no sincronizan automáticamente sus conversaciones ni sus cambios futuros. Diseña un mecanismo explícito de seguimiento y transferencia de resultados.
+
+### 3. Decide autónomamente cuándo utilizar /goal
+
+Tienes libertad para decidir si conviene utilizar **Goal Mode (`/goal`)**, **Plan Mode (`/plan`)**, subagentes, sesiones independientes, forks o trabajo secuencial.
+
+No actives `/goal` simplemente por estar disponible.
+
+Evalúa si realmente mejora:
+- Persistencia de objetivos.
+- Ejecución de trabajos largos.
+- Continuidad del desarrollo.
+- Manejo de tareas dependientes.
+- Seguimiento del progreso.
+- Eficiencia de contexto y recursos.
+
+Si resulta conveniente, define el objetivo persistente de la sesión madre y los objetivos específicos de cada implementación.
+
+Si `/goal` requiere interacción desde el compositor de Codex Desktop y no puedes activarlo directamente, prepara el texto exacto para que yo lo active.
+
+Usa `/plan` cuando necesites resolver dependencias o diseñar una estrategia compleja antes de implementar.
+
+No confundas establecer un objetivo persistente con disponer automáticamente de capacidades de orquestación entre sesiones.
+
+### 4. Genera tú mismo los prompts de cada agente
+
+No quiero tener que escribir manualmente las instrucciones de cada fork.
+
+Como agente principal, debes crear prompts de trabajo especializados, detallados y adaptados a sus responsabilidades.
+
+Cada agente debe recibir:
+- Objetivo concreto.
+- Contexto relevante del proyecto.
+- Rutas y archivos bajo su responsabilidad.
+- Restricciones de arquitectura.
+- Skills y herramientas recomendadas.
+- Dependencias con otros agentes.
+- Criterios de aceptación.
+- Pruebas obligatorias.
+- Formato de entrega.
+- Instrucciones para reportar resultados a la sesión madre.
+
+Tienes libertad para crear subagentes de investigación, implementación, diseño, integración y QA cuando su trabajo aporte valor.
+
+**Maximiza el paralelismo útil, no la cantidad de agentes.**
+
+### 5. Coordinación continua y control de calidad
+
+Establece un registro central de seguimiento de todos los worktrees:
+
+`docs/ZMD-ORCHESTRATION.md`
+
+Registra qué agente está haciendo qué, en qué rama, con cuáles dependencias, su progreso, los problemas detectados y los resultados verificados.
+
+Cada agente hijo debe entregar un resumen estructurado al completar un hito. La sesión madre debe incorporar esa información, detectar inconsistencias y actualizar las instrucciones posteriores.
+
+Evita modificaciones concurrentes sobre los mismos archivos.
+
+No integres cambios sin revisar sus diferencias, pruebas y compatibilidad con el resto del software.
+
+Respeta estrictamente la separación del trabajo: Daniel es responsable de su solver y su integración correspondiente. No reimplementes su lógica.
+
+### 6. Ejecución
+
+Primero convierte esta sesión en el centro de coordinación y consolida el conocimiento de las otras dos sesiones.
+
+Después continúa con **todo el prompt anterior**, incluyendo:
+
+- Implementaciones independientes de los puntos 2, 3 y 5.
+- Investigación y uso de las skills disponibles.
+- Análisis del autocomplete de direcciones para el punto 5.
+- Orquestación multiagente.
+- Worktrees aislados.
+- Implementación completa.
+- Testing funcional y visual.
+- Revisión y preparación de integración.
+
+**No te detengas después de crear la planificación.** Una vez consolidado el contexto, comienza a ejecutar los trabajos que no estén bloqueados.
+
+Esta sesión debe mantener una visión global del proyecto y ser capaz de explicar en cualquier momento qué está desarrollando cada agente, qué falta, qué está bloqueado y cómo se integrarán los resultados.
+
+Tu función principal ya no es implementar una feature aislada: es **dirigir el desarrollo coordinado de ZMD y asegurar que sus implementaciones alcancen el mayor nivel de calidad posible**.

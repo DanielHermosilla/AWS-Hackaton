@@ -1,0 +1,25 @@
+{
+  "zip": "/Users/caballero/Documents/AWS-Hackaton/Presentación/ZMD-Handoff-Rediseño-Visual.zip",
+  "bytes": 55172889,
+  "sha256": "0cdb2aafcc5d90043c0032c6e840fd70b9d6dc2fbc97e3a587eddea3333879cd",
+  "members": 1004,
+  "crc_error": null,
+  "library": {
+    "counts": {
+      "Fotografías": 20,
+      "Ilustraciones": 4,
+      "Referencias": 3,
+      "Producto": 12,
+      "Marca": 7,
+      "Gráficos": 8
+    },
+    "logical_resources": 54,
+    "master_files": 59,
+    "selected_generated": 3
+  },
+  "entry_links_checked": 193,
+  "broken_entry_links": 0,
+  "source_snapshot_exact_files": 351,
+  "original_prompts_identical": 4,
+  "skills": 12
+}

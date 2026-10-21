@@ -1,0 +1,101 @@
+{
+  "original_prompts": [
+    {
+      "file": "00-Originales/01-Prompt-ZMD-Memory-INTEGRO.txt",
+      "identical": true
+    },
+    {
+      "file": "00-Originales/02-Prompt-Convergencia-Final-INTEGRO.txt",
+      "identical": true
+    },
+    {
+      "file": "00-Originales/03-Prompt-Sesion-Madre-INTEGRO.txt",
+      "identical": true
+    },
+    {
+      "file": "00-Originales/04-Prompt-Integracion-Producto-INTEGRO.txt",
+      "identical": true
+    }
+  ],
+  "repo": {
+    "commit": "5d8745e3faa90b9ae4aca541ad90f665c6974b3a",
+    "files": 351,
+    "different_blobs": []
+  },
+  "previous_decks": [
+    {
+      "file": "Pitch-B-Innovacion.pptx",
+      "sha256": "a446c9887e7e3c37c819749aca7922dacd75effafb7c758f2cdeb887942937f6",
+      "identical_to_previous": true,
+      "zip_crc_error": null
+    },
+    {
+      "file": "Pitch-A-Impacto.pptx",
+      "sha256": "81903e3c87f1a2538d7bfd8589d879aea5541fbfd13027be669d469bf25f79b2",
+      "identical_to_previous": true,
+      "zip_crc_error": null
+    },
+    {
+      "file": "Pitch-C-Demo.pptx",
+      "sha256": "186e07c6a5be669b2c0df89a09c3473105715fd75543d98bd04dacc64de63f83",
+      "identical_to_previous": true,
+      "zip_crc_error": null
+    }
+  ],
+  "entry_memory_links": {
+    "checked": 193,
+    "broken": [],
+    "local_machine_only_distinct": 39
+  },
+  "library": {
+    "counts": {
+      "Fotografías": 20,
+      "Ilustraciones": 4,
+      "Referencias": 3,
+      "Producto": 12,
+      "Marca": 7,
+      "Gráficos": 8
+    },
+    "logical_resources": 54,
+    "master_files": 59,
+    "selected_generated": 3
+  },
+  "skills": [
+    "copywriting",
+    "impeccable",
+    "pdf",
+    "zmd-apple-design",
+    "zmd-project-context",
+    "literature-review",
+    "presentations",
+    "zmd-logo-creator",
+    "pptx",
+    "apple-design",
+    "zmd-map-ui",
+    "imagegen"
+  ],
+  "benchmark_publication": {
+    "checked": 84,
+    "mismatches": [],
+    "scope": "Integridad de publicación respecto a SHA256.json; no reproduce mediciones."
+  },
+  "gallery_qa": {
+    "initial_resources": 54,
+    "concept_filter_results": 4,
+    "archived_concept_badges": 1,
+    "chart_filter_results": 8,
+    "expandable_details_opened": 1,
+    "leaf_search_results": 18,
+    "mobile_overflow": false,
+    "javascript_errors": [],
+    "scope": "Offline library on Chromium; desktop/mobile, filters, search, details; no software or AWS test"
+  },
+  "credential_pattern_check": {
+    "candidate_files": [],
+    "scope": "AWS access-key identifiers and private-key headers in text metadata; not a formal security audit"
+  },
+  "git_tracked_diff": "",
+  "git_checkout_head": "a372d03efc270b0ac23769e5d4334c2d3f4144ff",
+  "created_at": "2026-10-16T12:00:50.862056+00:00",
+  "no_new_solver_aws_or_product_tests": true
+}

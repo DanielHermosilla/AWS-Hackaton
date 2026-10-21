@@ -1,0 +1,54 @@
+{
+  "brand": "ZMD Mobility",
+  "version": "1.0.0",
+  "status": "logo-selected",
+  "symbol": {
+    "name": "Batería en marcha",
+    "number": 44,
+    "round": 3
+  },
+  "colors": {
+    "green": "#08795f",
+    "ink": "#19332c",
+    "paper": "#f5f6f1",
+    "night": "#14251f",
+    "mint": "#88e1bd",
+    "inverse": "#f4f7f3",
+    "white": "#ffffff",
+    "black": "#000000"
+  },
+  "layouts": {
+    "logo": {
+      "width": 272,
+      "height": 64,
+      "recommendedWidthCssPx": 204,
+      "minimumWidthCssPx": 170
+    },
+    "signature": {
+      "width": 192,
+      "height": 84,
+      "recommendedWidthCssPx": 192,
+      "minimumWidthCssPx": 144
+    },
+    "symbol": {
+      "width": 96,
+      "height": 96,
+      "recommendedSizesCssPx": [
+        24,
+        32,
+        40
+      ],
+      "faviconSizesPx": [
+        16,
+        32,
+        48
+      ]
+    }
+  },
+  "clearSpace": {
+    "rule": "Un cuarto de la altura del cuerpo de la batería alrededor del dibujo visible.",
+    "symbolUnits": 13,
+    "note": "Las composiciones incluyen protección. Para el símbolo, comprobar el espacio del contenedor. Los favicons son una excepción de tamaño, sin cambiar la geometría."
+  },
+  "globalGuide": "La selección del logo y la paleta están confirmadas; las restantes reglas globales de UI siguen siendo propuestas."
+}

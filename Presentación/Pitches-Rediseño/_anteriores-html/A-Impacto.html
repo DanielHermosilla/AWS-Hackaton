@@ -1,0 +1,189 @@
+<!doctype html>
+<html lang="es">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>ZMD Mobility · A · Impacto</title>
+<link rel="icon" href="assets/brand/symbol.svg">
+<link rel="stylesheet" href="vendor/reveal/reset.css">
+<link rel="stylesheet" href="vendor/reveal/reveal.css">
+<link rel="stylesheet" href="shared/deck.css?v=2">
+</head>
+<body>
+<div class="reveal"><div class="slides">
+
+<!-- A1 · Portada -->
+<section data-background-color="#14251f" class="night photo">
+  <img class="bleed" src="assets/photos/T07.jpg" alt="" style="object-position:70% 60%">
+  <div class="veil-left"></div>
+  <img class="logo fadein" src="assets/brand/logo-inverse.svg" alt="ZMD Mobility">
+  <h1 class="abs display rise" data-d=".2" style="left:80px;top:300px;width:900px;color:#fff;font-size:104px">Entregar todo.<br>Volver con energía.</h1>
+  <p class="abs lead rise" data-d=".45" style="left:84px;top:560px;width:720px;color:var(--mint)">Rutas para flotas eléctricas que cumplen las entregas y regresan al depósito sobre la reserva de batería.</p>
+  <p class="abs rise" data-d=".6" style="left:84px;top:770px;font-size:19px;color:#fff">Grupo 13 · Desafío CASE · AWS Breaking Barriers Chile 2026</p>
+  <div class="credit">Foto de contexto: Leaf en recarga nocturna, Campbell Town (Tasmania) · Chuq, CC BY-SA 4.0. No es la flota del caso.</div>
+  <aside class="notes">A1 · 0:00–0:20. «Cada mañana, alguien a cargo de una flota eléctrica tiene que prometer entregas sin saber si los autos volverán con batería suficiente. Somos ZMD Mobility, Grupo 13, y respondemos esa pregunta para el desafío de CASE.» Pausa tras «batería suficiente».</aside>
+</section>
+
+<!-- A2 · La decisión -->
+<section data-background-color="#f5f6f1">
+  <img class="bleed" src="assets/photos/10-reparto-electrico-chile.jpg" alt="" style="width:700px;object-position:30% 60%">
+  <div class="abs k rise" style="left:790px;top:120px">La decisión de cada mañana</div>
+  <h2 class="abs h2 rise" data-d=".1" style="left:790px;top:165px;width:730px;font-size:56px">¿Qué vehículo atiende cada entrega y cómo vuelve al depósito con energía?</h2>
+  <div class="abs" style="left:790px;top:470px;width:730px">
+    <div class="rise" data-d=".35" style="display:grid;grid-template-columns:270px 1fr;gap:20px;border-top:1px solid var(--line);padding:20px 0"><b class="green" style="font-size:22px">Batería limitada</b><span class="body" style="font-size:20px">Cada tramo consume. Quedarse corto deja una entrega o un vehículo sin volver.</span></div>
+    <div class="rise" data-d=".5" style="display:grid;grid-template-columns:270px 1fr;gap:20px;border-top:1px solid var(--line);padding:20px 0"><b class="green" style="font-size:22px">Recargar tiene costo</b><span class="body" style="font-size:20px">Desviarse a un cargador resuelve energía, pero agrega distancia y tiempo.</span></div>
+    <div class="rise" data-d=".65" style="display:grid;grid-template-columns:270px 1fr;gap:20px;border-top:1px solid var(--line);padding:20px 0"><b class="green" style="font-size:22px">Lo corto no siempre sirve</b><span class="body" style="font-size:20px">La ruta de menor distancia puede no ser viable con la batería disponible.</span></div>
+  </div>
+  <div class="src" style="left:790px;width:640px">Foto: furgón eléctrico de reparto en Santiago · Igallards7, CC BY 4.0; contexto chileno sin relación con ZMD ni con CASE. Carla, jefa de flota del caso, es un personaje ilustrativo.</div>
+  <div class="folio">ZMD Mobility · A · 02</div>
+  <aside class="notes">A2 · 0:20–0:50. «Pensemos en Carla, jefa de flota; es un personaje ilustrativo, no una clienta. Su pregunta no es solo qué ruta es corta, sino qué vehículo atiende cada entrega y cómo vuelve con energía. La batería es limitada, recargar cuesta desvíos y la ruta más corta puede no ser viable.» No decir «nuestra clienta» ni sugerir relación con la empresa de la foto.</aside>
+</section>
+
+<!-- A3 · El caso CASE como mapa -->
+<section data-background-color="#14251f" class="night">
+  <div class="zmap fadein" data-d=".1" data-map='{"junction":true,"routes":false,"visitColor":"#88e1bd","r":12}' style="left:620px;top:50px;width:930px;height:740px"></div>
+  <div class="abs k" style="left:80px;top:96px">El caso del desafío CASE</div>
+  <div class="abs rise" data-d=".2" style="left:80px;top:160px;display:grid;grid-template-columns:200px 300px;row-gap:46px;align-items:center">
+    <div class="num count" data-to="2" style="font-size:150px;color:#fff">2</div><div><div class="h3" style="color:#fff">Nissan Leaf 2013</div><div class="small">salen con 60 % de carga y deben volver</div></div>
+    <div class="num count" data-to="20" style="font-size:150px;color:var(--mint)">20</div><div><div class="h3" style="color:#fff">locales por atender</div><div class="small">puntos verdes</div></div>
+    <div class="num count" data-to="60" style="font-size:150px;color:#fff">60</div><div><div class="h3" style="color:#fff">cargadores posibles</div><div class="small">cuadros con borde verde</div></div>
+  </div>
+  <div class="abs small" style="left:1320px;top:770px;display:flex;align-items:center;gap:10px"><i style="width:18px;height:18px;background:#fff;border-radius:4px;display:inline-block"></i> Depósito</div>
+  <div class="src">Instancia pública Competition: 1 depósito, 20 locales, 60 cargadores, con coordenadas de Ann Arbor, Michigan (no Santiago). Los puntos tenues son una muestra de 900 cruces de la red vial usada (106.746 nodos). Dibujo vectorial ZMD a partir de los datos.</div>
+  <div class="folio">ZMD Mobility · A · 03</div>
+  <aside class="notes">A3 · 0:50–1:20. «Este es el caso que entrega CASE, dibujado con sus coordenadas reales: un depósito, veinte locales y sesenta cargadores en Ann Arbor, Michigan. Dos Nissan Leaf 2013 salen con sesenta por ciento de carga. Ambos deben volver. La prioridad es cumplir entregas con rutas factibles; después, gastar menos energía.» Fuente: presentación CASE, diap. 5–7 (O04). No decir «es Santiago» ni «20 nodos totales».</aside>
+</section>
+
+<!-- A4 · La batería decide -->
+<section data-background-color="#f5f6f1">
+  <div class="abs k" style="left:80px;top:96px">Por qué no basta la distancia</div>
+  <h2 class="abs h2 rise" style="left:80px;top:140px;width:520px">La batería decide qué entregas se pueden prometer.</h2>
+  <p class="abs lead rise" data-d=".25" style="left:80px;top:470px;width:500px;font-size:24px">Una ruta solo sirve si termina en el depósito sobre la reserva. El motor calcula la energía tramo a tramo y la verifica antes de mostrar el plan.</p>
+  <div class="battery abs" data-vehicles="0" style="left:660px;top:110px;width:860px;height:640px"></div>
+  <div class="abs rise" data-d=".2" style="left:830px;top:140px;font-size:20px;font-weight:700;line-height:1.35">Sale con 14,4 kWh<div class="small">60 % de 24 kWh supuestos</div></div>
+  <div class="abs rise" data-d=".3" style="left:1180px;top:200px;width:330px;font-size:18px;line-height:1.4"><b style="color:#1664ec">● Vehículo 1</b> · 17 entregas, 57,6 km<br><b style="color:#8152d9">● Vehículo 2</b> · 3 entregas, 16,7 km;<br><span class="muted">vuelve con 11,1 kWh</span></div>
+  <div class="abs" style="left:1180px;top:640px;width:320px;text-align:right;font-size:22px;font-weight:700;color:#1664ec">↑ Vuelve con 2,88 kWh</div>
+  <div class="src">Ejecución guardada 6018e0f3 (main@94a4e1d), caso Competition, 20/20 entregas. Supuestos configurados, no oficiales: 24 kWh útiles, reserva 2,4 kWh, consumo 0,2 kWh/km. Energía modelada, no medida en terreno.</div>
+  <div class="folio">ZMD Mobility · A · 04</div>
+  <aside class="notes">A4 · 1:20–1:50. «Esta es la batería de un plan calculado por nuestro motor. El vehículo 1 sale con 14,4 kilowatt-hora, que es el 60 % de 24 supuestos, visita 17 locales y vuelve con 2,88: justo sobre la reserva de 2,4 que configuramos. El vehículo 2 hace tres entregas cortas. Si una ruta cruzara la reserva, el motor la rechaza o agrega una recarga.» Gap energético de este run: 15,327 %. No decir «medido en la calle».</aside>
+</section>
+
+<!-- A5 · El plan en movimiento -->
+<section data-background-color="#eef1ee">
+  <div class="zmap" data-map='{"routes":true,"chargers":true,"labels":true,"journey":0,"link":"a5v1","journeyMs":8000,"r":11}' style="left:480px;top:40px;width:1080px;height:800px"></div>
+  <div class="abs k" style="left:80px;top:96px">El plan, recorrido</div>
+  <h2 class="abs h2 rise" style="left:80px;top:140px;width:420px;font-size:50px">Veinte entregas, dos rutas, retorno asegurado.</h2>
+  <div id="a5v1" class="ui-card vehicle-card abs rise" data-d=".3" style="left:80px;top:400px;--route:#1664ec">
+    <div class="vh"><span class="vdot"></span>Vehículo 1</div><div class="vm">Nissan Leaf 2013 · ruta azul</div>
+    <div class="battery-track"><span class="j-bar"></span></div>
+    <div class="soc-row"><span>Batería</span><strong><span class="j-soc">2,9</span> kWh</strong></div>
+    <div class="vehicle-stats"><div><strong class="j-del">17</strong><small>entregas</small></div><div><strong class="j-km">57,6</strong><small>km</small></div><div><strong>0</strong><small>recargas</small></div></div>
+  </div>
+  <div class="ui-card vehicle-card abs rise" data-d=".45" style="left:80px;top:665px;--route:#8152d9;padding:16px 22px">
+    <div class="vh"><span class="vdot"></span>Vehículo 2</div><div class="vm" style="font-size:14px">3 entregas · 16,7 km · vuelve con 11,1 kWh</div>
+  </div>
+  <div class="abs summary-pill fadein" data-d=".2" style="left:1010px;top:56px">
+    <div><strong class="count" data-to="20">20</strong><strong><span> / 20</span></strong><small>entregas del modelo</small></div>
+    <div><strong>14,9 <span>kWh</span></strong><small>energía modelada</small></div>
+    <div><strong>0</strong><small>recargas</small></div>
+  </div>
+  <div class="src" style="left:480px;width:900px">Recreación animada de la ejecución guardada 6018e0f3 (main@94a4e1d) con su geometría vial: no es un cálculo en vivo. Sin AWS en esta corrida. Consumo supuesto 0,2 kWh/km; gap energético 15,3 %.</div>
+  <aside class="notes">A5 · 1:50–2:25. Dejar correr la animación. «Así se ve el plan. El vehículo azul recorre 57 kilómetros y hace 17 entregas; miren cómo baja su batería en la tarjeta, igual que en nuestra aplicación. El morado hace tres entregas cerca del depósito. Los dos vuelven sin necesitar recargas.» Es una reproducción del resultado guardado, no un cálculo en vivo. Los 14,9 kWh redondean 14,863 y no son el benchmark de A7.</aside>
+</section>
+
+<!-- A6 · Lo que construimos (producto real) -->
+<section data-background-color="#f5f6f1">
+  <div class="abs k" style="left:80px;top:96px">Lo que construimos</div>
+  <h2 class="abs h2 rise" style="left:80px;top:140px;width:440px;font-size:50px">Un planificador que entrega un plan revisable.</h2>
+  <div class="abs" style="left:80px;top:420px;width:420px">
+    <div class="rise" data-d=".25" style="display:flex;gap:18px;margin-bottom:30px"><b class="green" style="font-size:20px">01</b><div><b style="font-size:23px">Carga el caso</b><div class="small">CSV o JSON: locales, cargadores, flota y supuestos.</div></div></div>
+    <div class="rise" data-d=".4" style="display:flex;gap:18px;margin-bottom:30px"><b class="green" style="font-size:20px">02</b><div><b style="font-size:23px">Calcula</b><div class="small">Asigna entregas, ordena y decide recargas.</div></div></div>
+    <div class="rise" data-d=".55" style="display:flex;gap:18px"><b class="green" style="font-size:20px">03</b><div><b style="font-size:23px">Explica</b><div class="small">Mapa, batería por vehículo y comprobación independiente.</div></div></div>
+  </div>
+  <div class="shot rise" data-d=".15" style="left:560px;top:90px;width:960px;height:600px"><img src="assets/product/ui-94a-mapa-20-20.png" alt="Captura real del planificador ZMD: mapa con dos rutas y 20 entregas"></div>
+  <div class="abs" style="left:560px;top:712px"><span class="tag real">Captura real · main@94a4e1d · run 6018e0f3</span></div>
+  <div class="src" style="left:560px;width:880px">Interfaz ZMD Mobility. Mapa © OpenStreetMap contributors, OpenMapTiles. Energía con consumo supuesto 0,2 kWh/km, distinta del benchmark de la slide siguiente.</div>
+  <aside class="notes">A6 · 2:25–2:50. «Esto es la aplicación real. Carga el caso desde CSV o JSON, calcula qué vehículo atiende cada entrega, en qué orden y si conviene recargar, y lo muestra en un mapa con la batería de cada vehículo. Un operador puede revisar el plan y ver qué se comprobó.» Si hay demo en vivo, cambiar aquí a la aplicación con el resultado 6018e0f3 ya cargado; no calcular en vivo.</aside>
+</section>
+
+<!-- A7 · Resultado oficial -->
+<section data-background-color="#f5f6f1">
+  <div class="abs k" style="left:80px;top:96px">Resultado en el caso oficial</div>
+  <div class="abs num green" style="left:72px;top:150px;font-size:210px"><span class="count" data-to="20">20</span>/20</div>
+  <div class="abs h3 rise" style="left:80px;top:345px">entregas, con retorno al depósito</div>
+  <div class="abs num" style="left:76px;top:440px;font-size:120px"><span class="count" data-to="24.7" data-dec="1">24,7</span> %</div>
+  <div class="abs lead rise" data-d=".3" style="left:80px;top:570px;width:560px;font-size:23px">menos energía que una referencia simple que va siempre al local más cercano, con los mismos 20 clientes.</div>
+  <div class="abs" data-part="energybars" style="left:740px;top:140px;width:780px"></div>
+  <div class="abs" style="left:740px;top:560px;width:780px;display:grid;grid-template-columns:repeat(3,1fr);gap:28px">
+    <div class="rise" data-d=".5" style="border-top:2px solid var(--ink);padding-top:12px"><div style="font-size:32px;font-weight:700">1 vehículo</div><div class="small">bastó; el segundo queda disponible</div></div>
+    <div class="rise" data-d=".6" style="border-top:2px solid var(--ink);padding-top:12px"><div style="font-size:32px;font-weight:700">0,23 %</div><div class="small">gap energético frente a la cota</div></div>
+    <div class="rise" data-d=".7" style="border-top:2px solid var(--ink);padding-top:12px"><div style="font-size:32px;font-weight:700">≈ 31 s</div><div class="small">desde los CSV hasta la ruta validada</div></div>
+  </div>
+  <div class="src">Campaña publicada 16-10 (main@5d8745e), modo estándar sin LLM. Energía modelada a 0,157 kWh/km por longitud de calle; referencia greedy con los mismos 20 clientes. *Evaluation supone un acceso de 192,9 m no verificado. Ejecución distinta de la recreación anterior.</div>
+  <div class="folio">ZMD Mobility · A · 07</div>
+  <aside class="notes">A7 · 2:50–3:20. «En la instancia oficial, el motor cumple las veinte entregas y vuelve al depósito. Frente a una referencia simple, que siempre va al local más cercano, usa 24,7 % menos energía modelada: 10,56 contra 14,03 kilowatt-hora. Bastó un vehículo, y el método exacto deja un margen de solo 0,23 % entre esta solución y la mejor cota.» Fuente: official-kpis.csv y resultados-presentacion.md (5d8745e). Alcance: estimador solo-distancia; la instancia cabe en un tour sin recarga, no es benchmark de recarga difícil. No decir «ahorramos 24,7 % en la operación real».</aside>
+</section>
+
+<!-- A8 · Cómo funciona -->
+<section data-background-color="#f5f6f1">
+  <div class="abs k" style="left:80px;top:96px">Cómo funciona</div>
+  <h2 class="abs h2 rise" style="left:80px;top:140px;width:1440px;font-size:52px">La IA propone cómo buscar. El motor decide qué es posible.</h2>
+  <div class="abs" data-part="roles" style="left:80px;top:330px;width:1440px"></div>
+  <div class="src">Amazon Bedrock (us.openai.gpt-5.6-luna, us-east-1), hasta dos consultas por corrida. Ejemplo: campaña 5d8745e, instancia sintética de 120 clientes elegida después del experimento; ilustra una decisión real, no una ganancia típica.</div>
+  <div class="folio">ZMD Mobility · A · 08</div>
+  <aside class="notes">A8 · 3:20–3:55. «¿Dónde entra la IA generativa? No dibuja rutas ni inventa la física. Un modelo en Amazon Bedrock mira el estado de la búsqueda y propone qué estrategia usar. Las heurísticas construyen y reparan rutas. El método exacto, Branch-Price-and-Cut sobre SCIP, calcula una cota: cuánto podría mejorar todavía el plan. Y un validador independiente revisa batería, retorno y recargas antes de mostrar nada.» Ejemplo: dispatch-n120-instance702, window_waves a los 4,07 s; luego electric_local. No decir «chatbot» ni «la IA calcula la ruta».</aside>
+</section>
+
+<!-- A9 · Escalera de evidencia -->
+<section data-background-color="#f5f6f1">
+  <div class="abs k" style="left:80px;top:96px">Impacto para CASE</div>
+  <h2 class="abs h2 rise" style="left:80px;top:140px;width:1400px">Lo que ya demostramos y lo que debe medir un piloto.</h2>
+  <div class="abs" data-part="ladder" style="left:80px;top:290px;width:1440px;height:500px"></div>
+  <div class="src">CO₂ y USD: aproximación operacional con factores de Michigan publicados en 5d8745e, por recorrido Competition frente a la referencia greedy. No es medición de campo, valor chileno ni ciclo de vida.</div>
+  <div class="folio">ZMD Mobility · A · 09</div>
+  <aside class="notes">A9 · 3:55–4:25. «Separamos tres niveles. Demostrado en el modelo: entregas completas, retorno sobre la reserva y menos energía en el caso oficial. Estimado con factores: cerca de 1,6 kilos de CO₂ y 60 centavos de dólar menos por recorrido, con factores de Michigan. Y lo que solo un piloto con CASE puede medir: tiempo de planificación, errores evitados y adopción.» Fuente: official-kpis.csv (1,6075 kg; USD 0,6010).</aside>
+</section>
+
+<!-- A10 · Réplica -->
+<section data-background-color="#f5f6f1">
+  <img class="bleed" src="assets/photos/01-santiago-skyline.jpg" alt="" style="left:860px;width:740px;object-position:60% 50%">
+  <div class="abs k" style="left:80px;top:96px">Escalabilidad y réplica</div>
+  <h2 class="abs h2 rise" style="left:80px;top:140px;width:700px">Otra ciudad cambia los datos, no el código.</h2>
+  <div class="abs" style="left:80px;top:370px;width:700px">
+    <div class="rise" data-d=".3" style="display:grid;grid-template-columns:300px 1fr;padding:18px 0;border-top:1px solid var(--line)"><b style="font-size:23px">Red vial</b><span class="body" style="font-size:20px">OpenStreetMap de la ciudad</span></div>
+    <div class="rise" data-d=".42" style="display:grid;grid-template-columns:300px 1fr;padding:18px 0;border-top:1px solid var(--line)"><b style="font-size:23px">Locales y cargadores</b><span class="body" style="font-size:20px">Los mismos CSV del desafío</span></div>
+    <div class="rise" data-d=".54" style="display:grid;grid-template-columns:300px 1fr;padding:18px 0;border-top:1px solid var(--line);border-bottom:1px solid var(--line)"><b style="font-size:23px">Flota y consumo</b><span class="body" style="font-size:20px">Capacidad, reserva y perfil por vehículo</span></div>
+  </div>
+  <div class="abs rise" data-d=".7" style="left:80px;top:650px;width:700px;font-size:24px;font-weight:700;color:var(--green)">Ensayado en instancias sintéticas de 40 a 200 clientes, con 45 s de presupuesto.</div>
+  <div class="src" style="width:720px">Foto: Santiago, Pablo García Saldaña, CC0; contexto de proyección. Los datos del caso son de Ann Arbor; no se ha ejecutado una ruta en Santiago. Cohorte C (5d8745e): la cobertura total depende de la política.</div>
+  <aside class="notes">A10 · 4:25–4:45. «El mismo código corre con otra entrada: red vial de OpenStreetMap, los CSV de locales y cargadores, y la flota con su consumo. Es lo que exige el desafío para la instancia reservada. Lo ensayamos en instancias sintéticas de 40 a 200 clientes. Llevarlo a Santiago requiere sus datos y calibrar el consumo.» No decir «ya funciona en Santiago».</aside>
+</section>
+
+<!-- A11 · Cierre -->
+<section data-background-color="#14251f" class="night">
+  <div class="zmap" data-map='{"routes":true,"draw":true,"drawMs":3200,"chargers":true,"r":9}' style="left:760px;top:60px;width:800px;height:760px"></div>
+  <img class="logo" src="assets/brand/logo-inverse.svg" alt="ZMD Mobility">
+  <div class="abs k" style="left:80px;top:230px">Propuesta para CASE</div>
+  <h2 class="abs h2 rise" style="left:80px;top:275px;width:640px;color:#fff;font-size:60px">Un piloto de medición con un operador real.</h2>
+  <div class="abs" style="left:80px;top:500px;width:640px;font-size:22px;line-height:2.0;color:#fff">
+    <div class="rise" data-d=".3"><span class="mint">●</span>&nbsp; Tiempo para preparar y revisar un plan</div>
+    <div class="rise" data-d=".42"><span class="mint">●</span>&nbsp; Energía frente a la planificación actual</div>
+    <div class="rise" data-d=".54"><span class="mint">●</span>&nbsp; Errores detectados antes de salir</div>
+  </div>
+  <div class="abs" data-part="team" style="left:80px;top:745px;color:#fff"></div>
+  <div class="src" style="left:780px;width:700px">Rutas del run 6018e0f3 (94a4e1d) sobre Ann Arbor. Propuesta de trabajo; no existe un piloto acordado con CASE.</div>
+  <aside class="notes">A11 · 4:45–5:00. «Proponemos el siguiente paso: un piloto de medición con un operador real, para medir tiempo de planificación, energía frente a cómo se planifica hoy y errores detectados antes de salir. Somos Diego, en producto y experiencia, y Daniel y Lucas, en el motor de optimización. Gracias.»</aside>
+</section>
+
+<section data-part="backups" data-deck="A"></section>
+
+</div></div>
+<script src="vendor/reveal/reveal.js"></script>
+<script src="vendor/reveal/plugin/notes/notes.js"></script>
+<script src="vendor/motion/motion-14.2.0.js"></script>
+<script src="shared/data.js?v=2"></script>
+<script src="shared/parts.js?v=2"></script>
+<script src="shared/deck.js?v=2"></script>
+<script>ZMD.init();</script>
+</body>
+</html>

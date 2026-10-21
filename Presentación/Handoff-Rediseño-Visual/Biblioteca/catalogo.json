@@ -1,0 +1,2000 @@
+{
+  "resources": [
+    {
+      "id": "fotografia-transporte-T01",
+      "title": "Leaf 2013 · tres cuartos frontal",
+      "category": "Fotografías",
+      "kind": "photograph_real",
+      "collection": "fotografia-transporte",
+      "source": "https://commons.wikimedia.org/wiki/File:2013_Nissan_Leaf_2012_LA_Show.jpg",
+      "author": "stevelyon",
+      "license": "CC BY-SA 2.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/2.0",
+      "use": "A / C: situar el vehículo oficial y la restricción de batería.",
+      "limits": "No es la flota de CASE ni el auto exacto de los datos. Mantener marcas solo como identificación editorial.",
+      "conditions": "Conservar autor, fuente y enlace a licencia; indicar recorte/cambios. Si se adapta la imagen CC BY-SA, mantener la licencia de la adaptación.",
+      "crop": "Recorte 16:9 centrado en el automóvil; título en bloque lateral separado. Evitar superponer texto sobre parabrisas.",
+      "alt": "Un Nissan Leaf azul de 2013 expuesto en un salón de automóviles.",
+      "version": "2012-11-28 09:38:34",
+      "run_id": null,
+      "credit": "Leaf 2013 · tres cuartos frontal — stevelyon. CC BY-SA 2.0. Fuente: https://commons.wikimedia.org/wiki/File:2013_Nissan_Leaf_2012_LA_Show.jpg Licencia: https://creativecommons.org/licenses/by-sa/2.0",
+      "status": "seleccionado",
+      "archived": false,
+      "original": "https://upload.wikimedia.org/wikipedia/commons/5/58/2013_Nissan_Leaf_2012_LA_Show.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "manifest": "fotografia-transporte/manifest.json",
+      "formats": [
+        {
+          "label": "JPG",
+          "href": "fotografia-transporte/assets/T01.jpg"
+        }
+      ],
+      "preview": "previews/fotografia-transporte-T01.jpg",
+      "dimensions": "1920 × 1275"
+    },
+    {
+      "id": "fotografia-transporte-T02",
+      "title": "Leaf 2013 · puerto de recarga",
+      "category": "Fotografías",
+      "kind": "photograph_real",
+      "collection": "fotografia-transporte",
+      "source": "https://commons.wikimedia.org/wiki/File:2013_Nissan_Leaf_charging_socket.JPG",
+      "author": "Kiwiev",
+      "license": "CC0",
+      "license_url": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+      "use": "B: detalle físico para introducir compatibilidad y oportunidad de recarga.",
+      "limits": "El puerto visible no prueba disponibilidad o potencia del cargador de una ruta.",
+      "conditions": "CC0: atribución no exigida por la dedicación; se recomienda conservar autor y fuente por trazabilidad.",
+      "crop": "Recorte 4:3 o cuadrado alrededor del puerto; usar una sola llamada editorial fuera de la foto.",
+      "alt": "Primer plano de los dos receptáculos de carga bajo la tapa frontal de un Nissan Leaf 2013 blanco.",
+      "version": "2013-11-17 10:45:00",
+      "run_id": null,
+      "credit": "Leaf 2013 · puerto de recarga — Kiwiev. CC0. Fuente: https://commons.wikimedia.org/wiki/File:2013_Nissan_Leaf_charging_socket.JPG Licencia: http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+      "status": "prioritario",
+      "archived": false,
+      "original": "https://upload.wikimedia.org/wikipedia/commons/c/c8/2013_Nissan_Leaf_charging_socket.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "manifest": "fotografia-transporte/manifest.json",
+      "formats": [
+        {
+          "label": "JPG",
+          "href": "fotografia-transporte/assets/T02.jpg"
+        }
+      ],
+      "preview": "previews/fotografia-transporte-T02.jpg",
+      "dimensions": "1920 × 1278"
+    },
+    {
+      "id": "fotografia-transporte-T03",
+      "title": "Leaf 2013 · corte de batería",
+      "category": "Fotografías",
+      "kind": "photograph_real",
+      "collection": "fotografia-transporte",
+      "source": "https://commons.wikimedia.org/wiki/File:2013_Nissan_Leaf_cutaway.jpg",
+      "author": "Norsk Elbilforening",
+      "license": "CC BY 2.0",
+      "license_url": "https://creativecommons.org/licenses/by/2.0",
+      "use": "B: apoyo de explicación de energía y batería, preferentemente respaldo técnico.",
+      "limits": "Foto de exhibición, no diagrama técnico. No extraer capacidad útil de esta imagen.",
+      "conditions": "Conservar autor, fuente y enlace a licencia; indicar recorte/cambios.",
+      "crop": "Recortar pared superior saturada y personas; conservar batería y relación con el habitáculo.",
+      "alt": "Corte expositivo del habitáculo y batería de un Nissan Leaf 2013.",
+      "version": "2013-04-08 10:29:28",
+      "run_id": null,
+      "credit": "Leaf 2013 · corte de batería — Norsk Elbilforening. CC BY 2.0. Fuente: https://commons.wikimedia.org/wiki/File:2013_Nissan_Leaf_cutaway.jpg Licencia: https://creativecommons.org/licenses/by/2.0",
+      "status": "respaldo",
+      "archived": false,
+      "original": "https://upload.wikimedia.org/wikipedia/commons/b/b8/2013_Nissan_Leaf_cutaway.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "manifest": "fotografia-transporte/manifest.json",
+      "formats": [
+        {
+          "label": "JPG",
+          "href": "fotografia-transporte/assets/T03.jpg"
+        }
+      ],
+      "preview": "previews/fotografia-transporte-T03.jpg",
+      "dimensions": "1920 × 1280"
+    },
+    {
+      "id": "fotografia-transporte-T04",
+      "title": "Leaf 2013 · tablero",
+      "category": "Fotografías",
+      "kind": "photograph_real",
+      "collection": "fotografia-transporte",
+      "source": "https://commons.wikimedia.org/wiki/File:2013_Nissan_Leaf_dashboard.JPG",
+      "author": "Kiwiev",
+      "license": "CC0",
+      "license_url": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+      "use": "A: recordar la incertidumbre operativa que enfrenta quien conduce; B: separar indicador de autonomía y factibilidad.",
+      "limits": "El archivo fuente declara batería llena. NO presentarlo como el escenario oficial de 60 %.",
+      "conditions": "CC0: atribución no exigida por la dedicación; se recomienda conservar autor y fuente por trazabilidad.",
+      "crop": "Recorte al tablero sin manos si conviene. Los números visibles pertenecen a la foto original; no usarlos como resultados ZMD.",
+      "alt": "Tablero iluminado del Nissan Leaf 2013, con indicadores de batería y autonomía.",
+      "version": "2013-11-17 09:46:03",
+      "run_id": null,
+      "credit": "Leaf 2013 · tablero — Kiwiev. CC0. Fuente: https://commons.wikimedia.org/wiki/File:2013_Nissan_Leaf_dashboard.JPG Licencia: http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+      "status": "seleccionado",
+      "archived": false,
+      "original": "https://upload.wikimedia.org/wikipedia/commons/7/7c/2013_Nissan_Leaf_dashboard.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "manifest": "fotografia-transporte/manifest.json",
+      "formats": [
+        {
+          "label": "JPG",
+          "href": "fotografia-transporte/assets/T04.jpg"
+        }
+      ],
+      "preview": "previews/fotografia-transporte-T04.jpg",
+      "dimensions": "1920 × 1278"
+    },
+    {
+      "id": "fotografia-transporte-T05",
+      "title": "Leaf 2013 rojo · referencia de vehículo",
+      "category": "Fotografías",
+      "kind": "photograph_real",
+      "collection": "fotografia-transporte",
+      "source": "https://commons.wikimedia.org/wiki/File:2013_Red_Nissan_Leaf_SL.JPG",
+      "author": "Daniel.Cardenas",
+      "license": "CC BY-SA 3.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/3.0",
+      "use": "Referencia de forma y color, no portada recomendada.",
+      "limits": "Licencia de fotografía verificada; autorización de la persona no consta. Mantener como referencia, no insertar automáticamente.",
+      "conditions": "Conservar autor, fuente y enlace a licencia; indicar recorte/cambios. Si se adapta la imagen CC BY-SA, mantener la licencia de la adaptación.",
+      "crop": "No convertir a la persona en Carla ni representante de CASE. Si se busca uso promocional, confirmar derechos de imagen antes.",
+      "alt": "Nissan Leaf rojo 2013 visto de costado, con una persona visible al volante.",
+      "version": "2013-04-07 17:39:12",
+      "run_id": null,
+      "credit": "Leaf 2013 rojo · referencia de vehículo — Daniel.Cardenas. CC BY-SA 3.0. Fuente: https://commons.wikimedia.org/wiki/File:2013_Red_Nissan_Leaf_SL.JPG Licencia: https://creativecommons.org/licenses/by-sa/3.0",
+      "status": "solo_referencia",
+      "archived": false,
+      "original": "https://upload.wikimedia.org/wikipedia/commons/2/22/2013_Red_Nissan_Leaf_SL.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "manifest": "fotografia-transporte/manifest.json",
+      "formats": [
+        {
+          "label": "JPG",
+          "href": "fotografia-transporte/assets/T05.jpg"
+        }
+      ],
+      "preview": "previews/fotografia-transporte-T05.jpg",
+      "dimensions": "1797 × 933"
+    },
+    {
+      "id": "fotografia-transporte-T06",
+      "title": "Leaf y estación · Brighton",
+      "category": "Fotografías",
+      "kind": "photograph_real",
+      "collection": "fotografia-transporte",
+      "source": "https://commons.wikimedia.org/wiki/File:Nissan_Leaf_at_an_Evie_Networks_charging_station,_Brighton,_Tasmania.jpg",
+      "author": "Chuq",
+      "license": "CC BY-SA 4.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+      "use": "A / C: contexto de una parada de recarga, ajeno a los resultados de la app.",
+      "limits": "Lugar real: Brighton, Tasmania. No decir Chile, CASE ni Ann Arbor. Año del vehículo no confirmado por la ficha.",
+      "conditions": "Conservar autor, fuente y enlace a licencia; indicar recorte/cambios. Si se adapta la imagen CC BY-SA, mantener la licencia de la adaptación.",
+      "crop": "4:3 o 3:2; conservar cable/estación y vehículo. Texto en panel separado.",
+      "alt": "Nissan Leaf azul frente a dos postes de recarga en una estación exterior de Tasmania.",
+      "version": "2021-03-06 15:12:56",
+      "run_id": null,
+      "credit": "Leaf y estación · Brighton — Chuq. CC BY-SA 4.0. Fuente: https://commons.wikimedia.org/wiki/File:Nissan_Leaf_at_an_Evie_Networks_charging_station,_Brighton,_Tasmania.jpg Licencia: https://creativecommons.org/licenses/by-sa/4.0",
+      "status": "seleccionado",
+      "archived": false,
+      "original": "https://upload.wikimedia.org/wikipedia/commons/a/a2/Nissan_Leaf_at_an_Evie_Networks_charging_station%2C_Brighton%2C_Tasmania.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "manifest": "fotografia-transporte/manifest.json",
+      "formats": [
+        {
+          "label": "JPG",
+          "href": "fotografia-transporte/assets/T06.jpg"
+        }
+      ],
+      "preview": "previews/fotografia-transporte-T06.jpg",
+      "dimensions": "1920 × 1440"
+    },
+    {
+      "id": "fotografia-transporte-T07",
+      "title": "Recarga nocturna · Campbell Town",
+      "category": "Fotografías",
+      "kind": "photograph_real",
+      "collection": "fotografia-transporte",
+      "source": "https://commons.wikimedia.org/wiki/File:Nissan_Leaf_at_an_Evie_Networks_charging_station_in_Campbell_Town,_Tasmania_at_night_01.jpg",
+      "author": "Chuq",
+      "license": "CC BY-SA 4.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+      "use": "A: transición visual sobria o portada alternativa sobre continuidad de operación.",
+      "limits": "No es Leaf 2013 del escenario oficial; usar solo como contexto genérico. No es un piloto ZMD.",
+      "conditions": "Conservar autor, fuente y enlace a licencia; indicar recorte/cambios. Si se adapta la imagen CC BY-SA, mantener la licencia de la adaptación.",
+      "crop": "16:9 con cielo para un título blanco breve; evitar cortar el vehículo o el cargador.",
+      "alt": "Vehículo eléctrico blanco y cargadores iluminados bajo un cielo nocturno en Tasmania.",
+      "version": "2021-03-21 20:05:13",
+      "run_id": null,
+      "credit": "Recarga nocturna · Campbell Town — Chuq. CC BY-SA 4.0. Fuente: https://commons.wikimedia.org/wiki/File:Nissan_Leaf_at_an_Evie_Networks_charging_station_in_Campbell_Town,_Tasmania_at_night_01.jpg Licencia: https://creativecommons.org/licenses/by-sa/4.0",
+      "status": "seleccionado_contextual",
+      "archived": false,
+      "original": "https://upload.wikimedia.org/wikipedia/commons/0/0c/Nissan_Leaf_at_an_Evie_Networks_charging_station_in_Campbell_Town%2C_Tasmania_at_night_01.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "manifest": "fotografia-transporte/manifest.json",
+      "formats": [
+        {
+          "label": "JPG",
+          "href": "fotografia-transporte/assets/T07.jpg"
+        }
+      ],
+      "preview": "previews/fotografia-transporte-T07.jpg",
+      "dimensions": "1920 × 1440"
+    },
+    {
+      "id": "fotografia-transporte-T08",
+      "title": "Recarga en estacionamiento · Somerville",
+      "category": "Fotografías",
+      "kind": "photograph_real",
+      "collection": "fotografia-transporte",
+      "source": "https://commons.wikimedia.org/wiki/File:Nissan_Leaf_charging_Assembly_Square_July_2025.jpg",
+      "author": "4300streetcar",
+      "license": "CC BY 4.0",
+      "license_url": "https://creativecommons.org/licenses/by/4.0",
+      "use": "C: contexto de infraestructura de carga; respaldo o ejemplo ilustrativo.",
+      "limits": "Vehículo de generación posterior; no ilustra el Leaf 2013 oficial. Somerville, Massachusetts; no localización de los datos.",
+      "conditions": "Conservar autor, fuente y enlace a licencia; indicar recorte/cambios.",
+      "crop": "3:2 manteniendo cargador y auto en la misma escena.",
+      "alt": "Nissan Leaf blanco conectado a un cargador en un estacionamiento cubierto.",
+      "version": "2025-07-05 18:12:02",
+      "run_id": null,
+      "credit": "Recarga en estacionamiento · Somerville — 4300streetcar. CC BY 4.0. Fuente: https://commons.wikimedia.org/wiki/File:Nissan_Leaf_charging_Assembly_Square_July_2025.jpg Licencia: https://creativecommons.org/licenses/by/4.0",
+      "status": "respaldo_contextual",
+      "archived": false,
+      "original": "https://upload.wikimedia.org/wikipedia/commons/7/79/Nissan_Leaf_charging_Assembly_Square_July_2025.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "manifest": "fotografia-transporte/manifest.json",
+      "formats": [
+        {
+          "label": "JPG",
+          "href": "fotografia-transporte/assets/T08.jpg"
+        }
+      ],
+      "preview": "previews/fotografia-transporte-T08.jpg",
+      "dimensions": "1920 × 1440"
+    },
+    {
+      "id": "fotografia-transporte-T09",
+      "title": "Última milla eléctrica · Rivian EDV-500",
+      "category": "Fotografías",
+      "kind": "photograph_real",
+      "collection": "fotografia-transporte",
+      "source": "https://commons.wikimedia.org/wiki/File:Rivian_EDV-500_front.jpg",
+      "author": "Jay8g",
+      "license": "CC BY-SA 4.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+      "use": "A: referencia de logística eléctrica, solo si la lámina distingue ampliación futura y escenario actual.",
+      "limits": "Marca Amazon visible; no implica cliente, alianza, patrocinio del producto o adopción de ZMD. No es Nissan Leaf.",
+      "conditions": "Conservar autor, fuente y enlace a licencia; indicar recorte/cambios. Si se adapta la imagen CC BY-SA, mantener la licencia de la adaptación.",
+      "crop": "Recorte 4:3 dejando aire alrededor; no convertirlo en vehículo operativo del concurso.",
+      "alt": "Furgón eléctrico Rivian con marca Amazon estacionado junto a vegetación.",
+      "version": "2023-06-15 12:38:42",
+      "run_id": null,
+      "credit": "Última milla eléctrica · Rivian EDV-500 — Jay8g. CC BY-SA 4.0. Fuente: https://commons.wikimedia.org/wiki/File:Rivian_EDV-500_front.jpg Licencia: https://creativecommons.org/licenses/by-sa/4.0",
+      "status": "respaldo_contextual",
+      "archived": false,
+      "original": "https://upload.wikimedia.org/wikipedia/commons/7/73/Rivian_EDV-500_front.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "manifest": "fotografia-transporte/manifest.json",
+      "formats": [
+        {
+          "label": "JPG",
+          "href": "fotografia-transporte/assets/T09.jpg"
+        }
+      ],
+      "preview": "previews/fotografia-transporte-T09.jpg",
+      "dimensions": "1920 × 1396"
+    },
+    {
+      "id": "fotografia-transporte-T10",
+      "title": "Última milla urbana · Omaha",
+      "category": "Fotografías",
+      "kind": "photograph_real",
+      "collection": "fotografia-transporte",
+      "source": "https://commons.wikimedia.org/wiki/File:Rivian_EDV-700_in_downtown_Omaha_2.jpg",
+      "author": "Mliu92",
+      "license": "CC BY-SA 4.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+      "use": "A: contexto editorial de reparto urbano fuera del escenario oficial; no portada principal.",
+      "limits": "No es Ann Arbor ni Santiago, no demuestra escala o piloto ZMD. Marca comercial visible sin atribuir afiliación.",
+      "conditions": "Conservar autor, fuente y enlace a licencia; indicar recorte/cambios. Si se adapta la imagen CC BY-SA, mantener la licencia de la adaptación.",
+      "crop": "Recorte vertical o 3:2 con entorno urbano; mantener un pie de contexto claro.",
+      "alt": "Furgón eléctrico Rivian con marca Amazon en una calle del centro de Omaha.",
+      "version": "9 May 2024 (according to Exif data)",
+      "run_id": null,
+      "credit": "Última milla urbana · Omaha — Mliu92. CC BY-SA 4.0. Fuente: https://commons.wikimedia.org/wiki/File:Rivian_EDV-700_in_downtown_Omaha_2.jpg Licencia: https://creativecommons.org/licenses/by-sa/4.0",
+      "status": "respaldo_contextual",
+      "archived": false,
+      "original": "https://upload.wikimedia.org/wikipedia/commons/a/a2/Rivian_EDV-700_in_downtown_Omaha_2.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "manifest": "fotografia-transporte/manifest.json",
+      "formats": [
+        {
+          "label": "JPG",
+          "href": "fotografia-transporte/assets/T10.jpg"
+        }
+      ],
+      "preview": "previews/fotografia-transporte-T10.jpg",
+      "dimensions": "1920 × 1446"
+    },
+    {
+      "id": "fotografia-transporte-T11",
+      "title": "Leaf 2013 · Oslo",
+      "category": "Fotografías",
+      "kind": "photograph_real",
+      "collection": "fotografia-transporte",
+      "source": "https://commons.wikimedia.org/wiki/File:2013_Nissan_Leaf_in_front_of_the_Royal_Palace_in_Oslo.jpg",
+      "author": "David Villarreal Fernández",
+      "license": "CC BY-SA 2.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/2.0",
+      "use": "A / C: vehículo oficial como contexto editorial; gran candidata real para portada.",
+      "limits": "Oslo, Noruega. No es Santiago, Ann Arbor, CASE ni una operación ZMD. No afirmar año por silueta: ficha identifica modelo2013.",
+      "conditions": "Conservar autor, fuente y enlace a licencia; indicar recortes/cambios. Mantener licencia compatible en adaptación CC BY-SA.",
+      "crop": "16:9 preservando vehículo a derecha, título a izquierda sobre zona de menor detalle.",
+      "alt": "Nissan Leaf blanco delante del Palacio Real de Oslo, con espacio libre junto a arquitectura.",
+      "version": "2013-04-16 10:51:09",
+      "run_id": null,
+      "credit": "Leaf 2013 · Oslo — David Villarreal Fernández. CC BY-SA 2.0. Fuente: https://commons.wikimedia.org/wiki/File:2013_Nissan_Leaf_in_front_of_the_Royal_Palace_in_Oslo.jpg Licencia: https://creativecommons.org/licenses/by-sa/2.0",
+      "status": "seleccionado_contextual",
+      "archived": false,
+      "original": "https://upload.wikimedia.org/wikipedia/commons/b/b3/2013_Nissan_Leaf_in_front_of_the_Royal_Palace_in_Oslo.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "manifest": "fotografia-transporte/manifest.json",
+      "formats": [
+        {
+          "label": "JPG",
+          "href": "fotografia-transporte/assets/T11.jpg"
+        }
+      ],
+      "preview": "previews/fotografia-transporte-T11.jpg",
+      "dimensions": "1920 × 1277"
+    },
+    {
+      "id": "fotografia-transporte-T12",
+      "title": "Flota eléctrica · Warwick",
+      "category": "Fotografías",
+      "kind": "photograph_real",
+      "collection": "fotografia-transporte",
+      "source": "https://commons.wikimedia.org/wiki/File:Electric_vans_owned_by_the_University_of_Warwick.jpg",
+      "author": "Peter J Dunn - on behalf of the University of Warwick ",
+      "license": "CC BY-SA 4.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+      "use": "A: coordinación de flota y réplica futura; B: contexto visual de asignación entre vehículos.",
+      "limits": "Flota ajena a ZMD y a CASE; no son dos Leaf2013. Solo contexto de aplicación potencial, no evidencia de escala probada.",
+      "conditions": "Conservar autor, fuente y enlace a licencia; indicar recortes/cambios. Mantener licencia compatible en adaptación CC BY-SA.",
+      "crop": "16:9 horizontal; conservar la repetición de vehículos para comunicar escala sin una tabla.",
+      "alt": "Furgonetas blancas eléctricas alineadas en la Universidad de Warwick.",
+      "version": "2011-03-16 14:26:05",
+      "run_id": null,
+      "credit": "Flota eléctrica · Warwick — Peter J Dunn - on behalf of the University of Warwick . CC BY-SA 4.0. Fuente: https://commons.wikimedia.org/wiki/File:Electric_vans_owned_by_the_University_of_Warwick.jpg Licencia: https://creativecommons.org/licenses/by-sa/4.0",
+      "status": "seleccionado_contextual",
+      "archived": false,
+      "original": "https://upload.wikimedia.org/wikipedia/commons/c/ca/Electric_vans_owned_by_the_University_of_Warwick.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "manifest": "fotografia-transporte/manifest.json",
+      "formats": [
+        {
+          "label": "JPG",
+          "href": "fotografia-transporte/assets/T12.jpg"
+        }
+      ],
+      "preview": "previews/fotografia-transporte-T12.jpg",
+      "dimensions": "1920 × 1278"
+    },
+    {
+      "id": "fotografia-transporte-T13",
+      "title": "Reparto eléctrico · TNT",
+      "category": "Fotografías",
+      "kind": "photograph_real",
+      "collection": "fotografia-transporte",
+      "source": "https://commons.wikimedia.org/wiki/File:TNT_electric_van_.jpg",
+      "author": "Oc2012",
+      "license": "CC BY-SA 4.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+      "use": "A: contexto de última milla y operación urbana; variante editorial cálida.",
+      "limits": "Marca comercial visible; no implica cliente, acuerdo ni uso de ZMD. Vehículo distinto del escenario oficial.",
+      "conditions": "Conservar autor, fuente y enlace a licencia; indicar recortes/cambios. Mantener licencia compatible en adaptación CC BY-SA.",
+      "crop": "16:9 o 3:2 preservando vehículo completo, evitar titular encima de marca.",
+      "alt": "Furgoneta eléctrica naranja de TNT junto a arquitectura moderna.",
+      "version": "2015-04-22 11:04",
+      "run_id": null,
+      "credit": "Reparto eléctrico · TNT — Oc2012. CC BY-SA 4.0. Fuente: https://commons.wikimedia.org/wiki/File:TNT_electric_van_.jpg Licencia: https://creativecommons.org/licenses/by-sa/4.0",
+      "status": "seleccionado_contextual",
+      "archived": false,
+      "original": "https://upload.wikimedia.org/wikipedia/commons/a/aa/TNT_electric_van_.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "manifest": "fotografia-transporte/manifest.json",
+      "formats": [
+        {
+          "label": "JPG",
+          "href": "fotografia-transporte/assets/T13.jpg"
+        }
+      ],
+      "preview": "previews/fotografia-transporte-T13.jpg",
+      "dimensions": "1920 × 1281"
+    },
+    {
+      "id": "fotografia-transporte-G01",
+      "title": "DESCARTADA para el deck · depósito con cargador",
+      "category": "Ilustraciones",
+      "kind": "generated_conceptual",
+      "collection": "fotografia-transporte",
+      "source": "https://chatgpt.com/c/6ad20ed5-47b8-83e9-88bc-f95392ffa8e2",
+      "author": "Generada mediante ChatGPT con dirección de arte de este agente para el usuario",
+      "license": "Salida de IA; no es licencia de fotografía documental ni garantía de exclusividad",
+      "license_url": "",
+      "use": "NO INSERTAR EN LOS PITCHES. Conservar solo como historial de dirección de arte. Usar G03, depósito sin recarga.",
+      "limits": "No es foto real, flota CASE, ubicación identificada ni prueba de ZMD. La estación junto al depósito es atmósfera conceptual; el modelo base no permite recargar en depósito. La silueta y conexión no acreditan detalles de un Leaf real. Si la lámina explica reglas, preferir T01/T02 o diagrama nativo.",
+      "conditions": "",
+      "crop": "Composición ya cercana a 16:9. Título nativo en el 45 % izquierdo; mantener autos en derecha y margen de seguridad.",
+      "alt": "Dos vehículos eléctricos compactos junto a un depósito al amanecer, con amplio pavimento vacío a la izquierda. Escena generada.",
+      "version": "",
+      "run_id": null,
+      "credit": "DESCARTADA para el deck · depósito con cargador — Generada mediante ChatGPT con dirección de arte de este agente para el usuario. Salida de IA; no es licencia de fotografía documental ni garantía de exclusividad. Fuente: https://chatgpt.com/c/6ad20ed5-47b8-83e9-88bc-f95392ffa8e2",
+      "status": "rejected_for_deck",
+      "archived": true,
+      "original": "",
+      "manifest": "fotografia-transporte/manifest.json",
+      "formats": [
+        {
+          "label": "PNG",
+          "href": "fotografia-transporte/assets/G01-flota-al-amanecer-conceptual.png"
+        }
+      ],
+      "preview": "previews/fotografia-transporte-G01.jpg",
+      "dimensions": "1672 × 941"
+    },
+    {
+      "id": "fotografia-transporte-G02",
+      "title": "Detalle de recarga · composición original",
+      "category": "Ilustraciones",
+      "kind": "generated_conceptual",
+      "collection": "fotografia-transporte",
+      "source": "https://chatgpt.com/c/6ad20ed5-47b8-83e9-88bc-f95392ffa8e2",
+      "author": "Generada mediante ChatGPT con dirección de arte de este agente para el usuario",
+      "license": "Salida de IA; no licencia documental ni garantía de exclusividad",
+      "license_url": "",
+      "use": "A / B: transición visual hacia oportunidad de recarga, con título nativo en izquierda.",
+      "limits": "No fotografía ni conector técnicamente validado. No representa Leaf2013, cliente, infraestructura real o piloto.",
+      "conditions": "",
+      "crop": "Composición cercana a16:9. Preservar contenido derecho y texto nativo a izquierda; no rasterizar títulos.",
+      "alt": "Cable de carga negro que entra en un vehículo blanco a la derecha; suelo claro libre a la izquierda. Escena generada.",
+      "version": "",
+      "run_id": null,
+      "credit": "Detalle de recarga · composición original — Generada mediante ChatGPT con dirección de arte de este agente para el usuario. Salida de IA; no licencia documental ni garantía de exclusividad. Fuente: https://chatgpt.com/c/6ad20ed5-47b8-83e9-88bc-f95392ffa8e2",
+      "status": "selected_with_limits",
+      "archived": false,
+      "original": "",
+      "manifest": "fotografia-transporte/manifest.json",
+      "formats": [
+        {
+          "label": "PNG",
+          "href": "fotografia-transporte/assets/G02-detalle-recarga-conceptual.png"
+        }
+      ],
+      "preview": "previews/fotografia-transporte-G02.jpg",
+      "dimensions": "1672 × 941"
+    },
+    {
+      "id": "fotografia-transporte-G03",
+      "title": "Dos vehículos listos para salir · depósito sin recarga",
+      "category": "Ilustraciones",
+      "kind": "generated_conceptual",
+      "collection": "fotografia-transporte",
+      "source": "https://chatgpt.com/c/6ad20ed5-47b8-83e9-88bc-f95392ffa8e2",
+      "author": "Generada mediante ChatGPT con dirección de arte de este agente para el usuario",
+      "license": "Salida de IA; no licencia documental ni garantía de exclusividad",
+      "license_url": "",
+      "use": "A: portada o cierre preferido. C: apertura contextual antes de la UI real.",
+      "limits": "Ilustración conceptual generada; no foto de la flota de CASE, ubicación real ni prueba de operaciones. No usar como evidencia técnica del modelo o diseño exacto del Leaf2013.",
+      "conditions": "",
+      "crop": "Composición cercana a16:9. Preservar contenido derecho y texto nativo a izquierda; no rasterizar títulos.",
+      "alt": "Dos vehículos eléctricos compactos estacionados frente a un depósito, sin infraestructura de recarga; espacio negativo a izquierda. Escena generada.",
+      "version": "",
+      "run_id": null,
+      "credit": "Dos vehículos listos para salir · depósito sin recarga — Generada mediante ChatGPT con dirección de arte de este agente para el usuario. Salida de IA; no licencia documental ni garantía de exclusividad. Fuente: https://chatgpt.com/c/6ad20ed5-47b8-83e9-88bc-f95392ffa8e2",
+      "status": "selected_with_limits",
+      "archived": false,
+      "original": "",
+      "manifest": "fotografia-transporte/manifest.json",
+      "formats": [
+        {
+          "label": "PNG",
+          "href": "fotografia-transporte/assets/G03-flota-deposito-sin-recarga-conceptual.png"
+        }
+      ],
+      "preview": "previews/fotografia-transporte-G03.jpg",
+      "dimensions": "1672 × 941"
+    },
+    {
+      "id": "chile-contexto-01-santiago-skyline",
+      "title": "Santiago y cordillera al atardecer",
+      "category": "Fotografías",
+      "kind": "photograph",
+      "collection": "chile-contexto",
+      "source": "https://commons.wikimedia.org/wiki/File:Skyline_of_Santiago,_Chile.jpg",
+      "author": "Pablo García Saldaña",
+      "license": "CC0",
+      "license_url": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+      "use": "A: apertura o cierre de impacto territorial. B: solo transición de contexto. C: cierre de eventual aplicación.",
+      "limits": "Contexto chileno de una aplicación posible; no piloto ni datos de la ejecución.",
+      "conditions": "CC0 no exige atribución; se recomienda conservar autor y fuente. No insinuar patrocinio ni aval de personas o marcas visibles.",
+      "crop": "La fotografía ofrece cielo superior tranquilo; mantener edificios y cordillera reconocibles. No usar como mapa de resultados.",
+      "alt": "Panorama de Santiago con cordillera nevada y torre visible, fotografiado en 2015.",
+      "version": "2015-09-06",
+      "run_id": null,
+      "credit": "Santiago y cordillera al atardecer — Pablo García Saldaña, CC0. Fuente: https://commons.wikimedia.org/wiki/File:Skyline_of_Santiago,_Chile.jpg. Licencia: http://creativecommons.org/publicdomain/zero/1.0/deed.en.",
+      "status": "downloaded",
+      "archived": false,
+      "original": "https://upload.wikimedia.org/wikipedia/commons/d/d7/Skyline_of_Santiago%2C_Chile.jpg",
+      "manifest": "chile-contexto/manifest.json",
+      "formats": [
+        {
+          "label": "JPG",
+          "href": "chile-contexto/assets/01-santiago-skyline.jpg"
+        }
+      ],
+      "preview": "previews/chile-contexto-01-santiago-skyline.jpg",
+      "dimensions": "3840 × 2560"
+    },
+    {
+      "id": "chile-contexto-02-santiago-noche",
+      "title": "Santiago nocturno en blanco y negro",
+      "category": "Fotografías",
+      "kind": "photograph",
+      "collection": "chile-contexto",
+      "source": "https://commons.wikimedia.org/wiki/File:Santiago_night_skyline.jpg",
+      "author": "Javier Vieras",
+      "license": "CC BY 2.0",
+      "license_url": "https://creativecommons.org/licenses/by/2.0",
+      "use": "A: problema de coordinación urbana. B: separador editorial. C: contexto antes de una captura real.",
+      "limits": "Imagen histórica de ciudad; no acredita congestión, contaminación, consumo ni operación nocturna del modelo.",
+      "conditions": "CC BY 2.0: atribuir autor, título, fuente y licencia; enlazar licencia e indicar cambios. No insinuar patrocinio ni aval.",
+      "crop": "Contraste alto: admite título corto sobre una banda oscura, sin apilar tarjetas y cifras encima de las calles.",
+      "alt": "Tejido urbano nocturno de Santiago, edificios y calles iluminadas, fotografía de 2011.",
+      "version": "Taken on 9 January 2011",
+      "run_id": null,
+      "credit": "Santiago nocturno en blanco y negro — Javier Vieras, CC BY 2.0. Fuente: https://commons.wikimedia.org/wiki/File:Santiago_night_skyline.jpg. Licencia: https://creativecommons.org/licenses/by/2.0.",
+      "status": "downloaded",
+      "archived": false,
+      "original": "https://upload.wikimedia.org/wikipedia/commons/2/2e/Santiago_night_skyline.jpg",
+      "manifest": "chile-contexto/manifest.json",
+      "formats": [
+        {
+          "label": "JPG",
+          "href": "chile-contexto/assets/02-santiago-noche.jpg"
+        }
+      ],
+      "preview": "previews/chile-contexto-02-santiago-noche.jpg",
+      "dimensions": "3840 × 2445"
+    },
+    {
+      "id": "chile-contexto-03-fcfm-fachada",
+      "title": "FCFM · Ingeniería Civil y Geofísica",
+      "category": "Fotografías",
+      "kind": "photograph",
+      "collection": "chile-contexto",
+      "source": "https://commons.wikimedia.org/wiki/File:FCFM_Universidad_de_Chile,_Ingenier%C3%ADa_Civil_y_Geof%C3%ADsica.jpg",
+      "author": "Ricardo Hurtubia",
+      "license": "CC BY 2.0",
+      "license_url": "https://creativecommons.org/licenses/by/2.0",
+      "use": "A/B/C: ficha del desafío y contexto institucional, en tamaño secundario.",
+      "limits": "Fotografía histórica del entorno FCFM; no es una fotografía identificada de las instalaciones de CASE.",
+      "conditions": "CC BY 2.0: atribuir autor, título, fuente y licencia; enlazar licencia e indicar cambios. No insinuar patrocinio ni aval.",
+      "crop": "Usar recorte ancho de fachada, sin falsear logotipos ni convertir la foto en sello de aval. La antigüedad debe quedar en crédito.",
+      "alt": "Fachada de la Facultad de Ciencias Físicas y Matemáticas de la Universidad de Chile, 2007.",
+      "version": "2007-08-10 10:36:32",
+      "run_id": null,
+      "credit": "FCFM · Ingeniería Civil y Geofísica — Ricardo Hurtubia, CC BY 2.0. Fuente: https://commons.wikimedia.org/wiki/File:FCFM_Universidad_de_Chile,_Ingenier%C3%ADa_Civil_y_Geof%C3%ADsica.jpg. Licencia: https://creativecommons.org/licenses/by/2.0.",
+      "status": "downloaded",
+      "archived": false,
+      "original": "https://upload.wikimedia.org/wikipedia/commons/8/8f/FCFM_Universidad_de_Chile%2C_Ingenier%C3%ADa_Civil_y_Geof%C3%ADsica.jpg",
+      "manifest": "chile-contexto/manifest.json",
+      "formats": [
+        {
+          "label": "JPG",
+          "href": "chile-contexto/assets/03-fcfm-fachada.jpg"
+        }
+      ],
+      "preview": "previews/chile-contexto-03-fcfm-fachada.jpg",
+      "dimensions": "2272 × 1704"
+    },
+    {
+      "id": "chile-contexto-04-ann-arbor-aerea",
+      "title": "Ann Arbor · Geografía de los datos",
+      "category": "Fotografías",
+      "kind": "photograph",
+      "collection": "chile-contexto",
+      "source": "https://commons.wikimedia.org/wiki/File:Ann_Arbor_Michigan_Aerial_-_July_2018_(28768431657).jpg",
+      "author": "formulanone",
+      "license": "CC BY-SA 2.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/2.0",
+      "use": "B: explicar procedencia geográfica de los datos. C: transición hacia el mapa real del software. A: apoyo opcional.",
+      "limits": "No convertir la ciudad en Santiago. Foto aérea contextual; no evidencia de los trayectos eVED ni de una ejecución particular.",
+      "conditions": "CC BY-SA 2.0: atribuir autor, título, fuente y licencia; enlazar licencia e indicar cambios. No insinuar patrocinio ni aval. Las adaptaciones de esta imagen deben conservar CC BY-SA 2.0 o licencia compatible; mantener esa condición identificable dentro de la presentación colectiva.",
+      "crop": "Contrastar esta foto de contexto con la captura auténtica de la ruta. Rotular Ann Arbor, Michigan. No dibujar una ruta inventada encima.",
+      "alt": "Vista aérea de Ann Arbor, Michigan, fotografiada en julio de 2018.",
+      "version": "2018-07-16 09:09",
+      "run_id": null,
+      "credit": "Ann Arbor · Geografía de los datos — formulanone, CC BY-SA 2.0. Fuente: https://commons.wikimedia.org/wiki/File:Ann_Arbor_Michigan_Aerial_-_July_2018_(28768431657).jpg. Licencia: https://creativecommons.org/licenses/by-sa/2.0.",
+      "status": "downloaded",
+      "archived": false,
+      "original": "https://upload.wikimedia.org/wikipedia/commons/9/9c/Ann_Arbor_Michigan_Aerial_-_July_2018_%2828768431657%29.jpg",
+      "manifest": "chile-contexto/manifest.json",
+      "formats": [
+        {
+          "label": "JPG",
+          "href": "chile-contexto/assets/04-ann-arbor-aerea.jpg"
+        }
+      ],
+      "preview": "previews/chile-contexto-04-ann-arbor-aerea.jpg",
+      "dimensions": "2400 × 1600"
+    },
+    {
+      "id": "chile-contexto-05-bus-santiago",
+      "title": "Movilidad eléctrica en Santiago",
+      "category": "Fotografías",
+      "kind": "photograph",
+      "collection": "chile-contexto",
+      "source": "https://commons.wikimedia.org/wiki/File:Bus_555.jpg",
+      "author": "TomasVial",
+      "license": "CC0",
+      "license_url": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+      "use": "A: pequeño apoyo sobre contexto de electromovilidad. B/C: no recomendado en la explicación del caso Leaf.",
+      "limits": "Bus real con marcas y personas reconocibles. Solo contexto editorial, sin insinuar relación comercial ni testimonio. No representa los dos Nissan Leaf 2013 del escenario.",
+      "conditions": "CC0 no exige atribución; se recomienda conservar autor y fuente. No insinuar patrocinio ni aval de personas o marcas visibles.",
+      "crop": "Uso secundario: el bus es visualmente fuerte, pero puede confundir la clase de vehículo del producto. Preferir una foto de Leaf de la otra colección al describir la flota oficial.",
+      "alt": "Bus eléctrico de dos pisos de la Red Metropolitana de Movilidad, servicio 555, fotografiado en 2024.",
+      "version": "2024-06-07 08:11:56",
+      "run_id": null,
+      "credit": "Movilidad eléctrica en Santiago — TomasVial, CC0. Fuente: https://commons.wikimedia.org/wiki/File:Bus_555.jpg. Licencia: http://creativecommons.org/publicdomain/zero/1.0/deed.en.",
+      "status": "downloaded",
+      "archived": false,
+      "original": "https://upload.wikimedia.org/wikipedia/commons/e/e2/Bus_555.jpg",
+      "manifest": "chile-contexto/manifest.json",
+      "formats": [
+        {
+          "label": "JPG",
+          "href": "chile-contexto/assets/05-bus-santiago.jpg"
+        }
+      ],
+      "preview": "previews/chile-contexto-05-bus-santiago.jpg",
+      "dimensions": "3840 × 2880"
+    },
+    {
+      "id": "chile-contexto-10-reparto-electrico-chile",
+      "title": "Reparto eléctrico · Chilexpress",
+      "category": "Fotografías",
+      "kind": "photograph",
+      "collection": "chile-contexto",
+      "source": "https://commons.wikimedia.org/wiki/File:Furg%C3%B3n_el%C3%A9ctrico_de_reparto_Chilexpress.jpg",
+      "author": "Igallards7",
+      "license": "CC BY 4.0",
+      "license_url": "https://creativecommons.org/licenses/by/4.0",
+      "use": "A: problema de última milla. C: contexto del operador antes de enseñar el producto. B: apoyo secundario.",
+      "limits": "Marca comercial visible. Contexto editorial: no es cliente, socio, piloto ni flota optimizada por ZMD. No representa un Nissan Leaf.",
+      "conditions": "CC BY 4.0: atribuir autor, título, fuente y licencia; enlazar licencia e indicar cambios. No insinuar patrocinio ni aval.",
+      "crop": "Formato 16:9, vehículo a la izquierda y aire a la derecha. No añadir un logo ZMD al vehículo.",
+      "alt": "Furgón eléctrico de Chilexpress en una calle de Santiago, fotografiado en diciembre de 2023.",
+      "version": "2023-12-04 15:43:54",
+      "run_id": null,
+      "credit": "Reparto eléctrico · Chilexpress — Igallards7, CC BY 4.0. Fuente: https://commons.wikimedia.org/wiki/File:Furg%C3%B3n_el%C3%A9ctrico_de_reparto_Chilexpress.jpg. Licencia: https://creativecommons.org/licenses/by/4.0.",
+      "status": "downloaded",
+      "archived": false,
+      "original": "https://upload.wikimedia.org/wikipedia/commons/2/2b/Furg%C3%B3n_el%C3%A9ctrico_de_reparto_Chilexpress.jpg",
+      "manifest": "chile-contexto/manifest.json",
+      "formats": [
+        {
+          "label": "JPG",
+          "href": "chile-contexto/assets/10-reparto-electrico-chile.jpg"
+        }
+      ],
+      "preview": "previews/chile-contexto-10-reparto-electrico-chile.jpg",
+      "dimensions": "1920 × 1080"
+    },
+    {
+      "id": "chile-contexto-11-carga-terminal-alameda",
+      "title": "Infraestructura de carga · Terminal Alameda",
+      "category": "Fotografías",
+      "kind": "photograph",
+      "collection": "chile-contexto",
+      "source": "https://commons.wikimedia.org/wiki/File:Estaci%C3%B3n_de_carga_el%C3%A9ctrica_Terminal_Alameda.jpg",
+      "author": "José Ignacio Gallardo",
+      "license": "CC BY-SA 4.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+      "use": "A/B: explicar por qué la energía y la recarga forman parte de planificar. C: separador de contexto, no mapa del caso.",
+      "limits": "Infraestructura real para buses: no acredita que las estaciones del dataset estén disponibles, sean compatibles con Leaf ni pertenezcan a CASE.",
+      "conditions": "CC BY-SA 4.0: atribuir autor, título, fuente y licencia; enlazar licencia e indicar cambios. No insinuar patrocinio ni aval. Las adaptaciones de esta imagen deben conservar CC BY-SA 4.0 o licencia compatible; mantener esa condición identificable dentro de la presentación colectiva.",
+      "crop": "Usar una fotografía ancha sin añadir rutas ni cifras de disponibilidad. La escala de patio de buses debe quedar clara.",
+      "alt": "Buses eléctricos y terminal de carga Voltex de Copec en Terminal Alameda, Estación Central, Chile, 2022.",
+      "version": "2022-12-12 15:06:36",
+      "run_id": null,
+      "credit": "Infraestructura de carga · Terminal Alameda — José Ignacio Gallardo, CC BY-SA 4.0. Fuente: https://commons.wikimedia.org/wiki/File:Estaci%C3%B3n_de_carga_el%C3%A9ctrica_Terminal_Alameda.jpg. Licencia: https://creativecommons.org/licenses/by-sa/4.0.",
+      "status": "downloaded",
+      "archived": false,
+      "original": "https://upload.wikimedia.org/wikipedia/commons/1/18/Estaci%C3%B3n_de_carga_el%C3%A9ctrica_Terminal_Alameda.jpg",
+      "manifest": "chile-contexto/manifest.json",
+      "formats": [
+        {
+          "label": "JPG",
+          "href": "chile-contexto/assets/11-carga-terminal-alameda.jpg"
+        }
+      ],
+      "preview": "previews/chile-contexto-11-carga-terminal-alameda.jpg",
+      "dimensions": "1920 × 1440"
+    },
+    {
+      "id": "chile-contexto-06-case-logo",
+      "title": "CASE · Logo institucional",
+      "category": "Referencias",
+      "kind": "institutional_reference",
+      "collection": "chile-contexto",
+      "source": "https://centroelectromovilidad.cl/portafolio-de-proyectos/",
+      "author": "CASE; diseñador individual no identificado en la página",
+      "license": "No se identificó licencia abierta",
+      "license_url": "",
+      "use": "A/B/C: identificación del beneficiario del desafío únicamente si el uso del logo está autorizado; alternativa segura de composición: nombre institucional en texto propio.",
+      "limits": "Institución del desafío/contexto académico, no cliente comercial ni usuario verificado del software.",
+      "conditions": "Referencia enlazada solamente. No redistribuir la imagen como recurso libre; permisos de marca/uso y autoría pendientes. No implicar adopción, alianza, patrocinio o validación de ZMD.",
+      "crop": "",
+      "alt": "Logotipo de CASE, Centro de Aceleración Sostenible de Electromovilidad.",
+      "version": "",
+      "run_id": null,
+      "credit": "CASE · Logo institucional — CASE; diseñador individual no identificado en la página. No se identificó licencia abierta. Fuente: https://centroelectromovilidad.cl/portafolio-de-proyectos/",
+      "status": "reference_only",
+      "archived": false,
+      "original": "https://centroelectromovilidad.cl/wp-content/uploads/2023/01/LOGO-CASE_sin_fondo_gris.png",
+      "manifest": "chile-contexto/manifest.json",
+      "formats": [],
+      "preview": "",
+      "dimensions": ""
+    },
+    {
+      "id": "chile-contexto-07-case-portafolio",
+      "title": "CASE · Portafolio de proyectos",
+      "category": "Referencias",
+      "kind": "institutional_reference",
+      "collection": "chile-contexto",
+      "source": "https://centroelectromovilidad.cl/portafolio-de-proyectos/",
+      "author": "CASE; autor gráfico individual no identificado en la página",
+      "license": "No se identificó licencia abierta",
+      "license_url": "",
+      "use": "Referencia para comprender áreas de trabajo de CASE. A/B: inspirar un esquema original de pertinencia con cita; no reproducir el gráfico completo sin permiso.",
+      "limits": "Institución del desafío/contexto académico, no cliente comercial ni usuario verificado del software.",
+      "conditions": "Referencia enlazada solamente. No redistribuir la imagen como recurso libre; permisos de marca/uso y autoría pendientes. No implicar adopción, alianza, patrocinio o validación de ZMD.",
+      "crop": "",
+      "alt": "Gráfico institucional titulado Estrategias Globales para la Movilidad, publicado en el portafolio CASE.",
+      "version": "",
+      "run_id": null,
+      "credit": "CASE · Portafolio de proyectos — CASE; autor gráfico individual no identificado en la página. No se identificó licencia abierta. Fuente: https://centroelectromovilidad.cl/portafolio-de-proyectos/",
+      "status": "reference_only",
+      "archived": false,
+      "original": "https://centroelectromovilidad.cl/wp-content/uploads/2024/11/portafolio_case_web.png",
+      "manifest": "chile-contexto/manifest.json",
+      "formats": [],
+      "preview": "",
+      "dimensions": ""
+    },
+    {
+      "id": "chile-contexto-08-uchile-identidad",
+      "title": "Universidad de Chile · Identidad oficial",
+      "category": "Referencias",
+      "kind": "institutional_reference",
+      "collection": "chile-contexto",
+      "source": "https://uchile.cl/",
+      "author": "Universidad de Chile; diseñador individual no identificado en la página",
+      "license": "No se identificó licencia abierta en la página consultada",
+      "license_url": "",
+      "use": "A/B/C: referencia del anfitrión y contexto académico. Verificar manual y autorización antes de incorporar la marca; no convertirla en respaldo comercial de ZMD.",
+      "limits": "Institución del desafío/contexto académico, no cliente comercial ni usuario verificado del software.",
+      "conditions": "Referencia enlazada solamente. No redistribuir la imagen como recurso libre; permisos de marca/uso y autoría pendientes. No implicar adopción, alianza, patrocinio o validación de ZMD.",
+      "crop": "",
+      "alt": "Escudo y nombre de la Universidad de Chile en la identidad usada por su portal oficial.",
+      "version": "",
+      "run_id": null,
+      "credit": "Universidad de Chile · Identidad oficial — Universidad de Chile; diseñador individual no identificado en la página. No se identificó licencia abierta en la página consultada. Fuente: https://uchile.cl/",
+      "status": "reference_only",
+      "archived": false,
+      "original": "https://uchile.cl/.resources/portal-uchile/images/logo-universidad-de-chile.svg",
+      "manifest": "chile-contexto/manifest.json",
+      "formats": [],
+      "preview": "",
+      "dimensions": ""
+    },
+    {
+      "id": "chile-contexto-09-concepto-logistica-ia",
+      "title": "Maqueta editorial · Logística eléctrica conceptual",
+      "category": "Ilustraciones",
+      "kind": "generated_concept",
+      "collection": "chile-contexto",
+      "source": "https://chatgpt.com/c/6ad20ee6-ae28-83e8-b5bd-88834e1afb00",
+      "author": "Imagen generada en ChatGPT, bajo encargo autorizado; prompt redactado por agente ZMD",
+      "license": "Salida generativa; no se le asigna licencia Creative Commons. Conservar procedencia y verificar condiciones aplicables a su distribución.",
+      "license_url": "",
+      "use": "A: portada o cierre aspiracional. B: separador editorial. C: apertura conceptual antes de mostrar la aplicación real.",
+      "limits": "Ilustración conceptual generada por IA. No es Santiago real, un cliente, una flota Leaf, una ruta calculada ni un resultado del software.",
+      "conditions": "Versión 2 revisada: el cargador se separó del depósito y quedó varias calles atrás. Continúa siendo una maqueta ficticia con furgonetas genéricas y un tercer vehículo lejano, no la flota oficial de dos Nissan Leaf. No usar como diagrama formal de restricciones, conectividad o resultados.",
+      "crop": "Proporción panorámica; dejar el campo vacío izquierdo para un título de 5–8 palabras y una frase. No añadir gráficos ni datos dentro de la maqueta.",
+      "alt": "Maqueta conceptual de una ciudad con cordillera, depósito, dos furgonetas blancas genéricas, pequeñas cajas y amplio espacio claro a la izquierda.",
+      "version": "",
+      "run_id": null,
+      "credit": "Ilustración conceptual generada con ChatGPT, 16-10-2026. No representa una ejecución ni una flota real.",
+      "status": "downloaded",
+      "archived": false,
+      "original": "",
+      "manifest": "chile-contexto/manifest.json",
+      "formats": [
+        {
+          "label": "PNG",
+          "href": "chile-contexto/assets/09-concepto-logistica-ia-v2.png"
+        }
+      ],
+      "preview": "previews/chile-contexto-09-concepto-logistica-ia.jpg",
+      "dimensions": "1672 × 941"
+    },
+    {
+      "id": "producto-ui-94a-mapa-20-20",
+      "title": "Mapa real con dos rutas,20 entregas y flota.",
+      "category": "Producto",
+      "kind": "product_screenshot",
+      "collection": "producto",
+      "source": "",
+      "author": "Proyecto ZMD",
+      "license": "Recurso del proyecto; conservar procedencia y atribución",
+      "license_url": "",
+      "use": "C: protagonista; prueba A; zoom sobre depósito y cierre de dos rutas.",
+      "limits": "Conservar atribución cartográfica y rótulo de resultado. Recorte del mapa requiere reponer crédito.",
+      "conditions": "",
+      "crop": "Conservar atribución cartográfica y rótulo de resultado. Recorte del mapa requiere reponer crédito.",
+      "alt": "Mapa real con dos rutas,20 entregas y flota.",
+      "version": "94a4e1d9fbaab94756b731661a30afb588a03061",
+      "run_id": "6018e0f3-7d95-4ceb-93f2-baa9ba977807",
+      "credit": "Mapa real con dos rutas,20 entregas y flota. — Proyecto ZMD. Recurso del proyecto; conservar procedencia y atribución.",
+      "status": "",
+      "archived": false,
+      "original": "/Users/caballero/Documents/AWS-Hackaton/.local/final-convergence-20261016/B/screenshots/road-competition-map.png",
+      "manifest": "producto/manifest.json",
+      "formats": [
+        {
+          "label": "PNG",
+          "href": "producto/assets/ui-94a-mapa-20-20.png"
+        }
+      ],
+      "preview": "previews/producto-ui-94a-mapa-20-20.jpg",
+      "dimensions": "1600 × 1000"
+    },
+    {
+      "id": "producto-ui-94a-inicio-resultados",
+      "title": "Inicio con indicadores y batería de retorno.",
+      "category": "Producto",
+      "kind": "product_screenshot",
+      "collection": "producto",
+      "source": "",
+      "author": "Proyecto ZMD",
+      "license": "Recurso del proyecto; conservar procedencia y atribución",
+      "license_url": "",
+      "use": "Captura de resultado para C; recortar un solo indicador legible.",
+      "limits": "No aislar energía de su alcance. Los valores de interfaz están redondeados.",
+      "conditions": "",
+      "crop": "No aislar energía de su alcance. Los valores de interfaz están redondeados.",
+      "alt": "Inicio con indicadores y batería de retorno.",
+      "version": "94a4e1d9fbaab94756b731661a30afb588a03061",
+      "run_id": "6018e0f3-7d95-4ceb-93f2-baa9ba977807",
+      "credit": "Inicio con indicadores y batería de retorno. — Proyecto ZMD. Recurso del proyecto; conservar procedencia y atribución.",
+      "status": "",
+      "archived": false,
+      "original": "/Users/caballero/Documents/AWS-Hackaton/.local/final-convergence-20261016/B/screenshots/road-home.png",
+      "manifest": "producto/manifest.json",
+      "formats": [
+        {
+          "label": "PNG",
+          "href": "producto/assets/ui-94a-inicio-resultados.png"
+        }
+      ],
+      "preview": "previews/producto-ui-94a-inicio-resultados.jpg",
+      "dimensions": "1600 × 1000"
+    },
+    {
+      "id": "producto-ui-94a-datos-y-limites",
+      "title": "Detalle real de datos, límites y fases de la ejecución.",
+      "category": "Producto",
+      "kind": "product_screenshot",
+      "collection": "producto",
+      "source": "",
+      "author": "Proyecto ZMD",
+      "license": "Recurso del proyecto; conservar procedencia y atribución",
+      "license_url": "",
+      "use": "Respaldo o zoom que diferencia cumplimiento de óptimo energético.",
+      "limits": "Densa para slide completa: elegir detalle y mantener la explicación de fase.",
+      "conditions": "",
+      "crop": "Densa para slide completa: elegir detalle y mantener la explicación de fase.",
+      "alt": "Detalle real de datos, límites y fases de la ejecución.",
+      "version": "94a4e1d9fbaab94756b731661a30afb588a03061",
+      "run_id": "6018e0f3-7d95-4ceb-93f2-baa9ba977807",
+      "credit": "Detalle real de datos, límites y fases de la ejecución. — Proyecto ZMD. Recurso del proyecto; conservar procedencia y atribución.",
+      "status": "",
+      "archived": false,
+      "original": "/Users/caballero/Documents/AWS-Hackaton/.local/final-convergence-20261016/B/screenshots/road-competition-results.png",
+      "manifest": "producto/manifest.json",
+      "formats": [
+        {
+          "label": "PNG",
+          "href": "producto/assets/ui-94a-datos-y-limites.png"
+        }
+      ],
+      "preview": "previews/producto-ui-94a-datos-y-limites.jpg",
+      "dimensions": "1600 × 1000"
+    },
+    {
+      "id": "producto-ui-94a-paradas-y-mapa",
+      "title": "Lista real de paradas vinculada a la ruta en Ann Arbor.",
+      "category": "Producto",
+      "kind": "product_screenshot",
+      "collection": "producto",
+      "source": "",
+      "author": "Proyecto ZMD",
+      "license": "Recurso del proyecto; conservar procedencia y atribución",
+      "license_url": "",
+      "use": "C: una parada ampliada junto al tramo del mapa correspondiente.",
+      "limits": "No tapar la batería de las filas que se usen como prueba.",
+      "conditions": "",
+      "crop": "No tapar la batería de las filas que se usen como prueba.",
+      "alt": "Lista real de paradas vinculada a la ruta en Ann Arbor.",
+      "version": "94a4e1d9fbaab94756b731661a30afb588a03061",
+      "run_id": "6018e0f3-7d95-4ceb-93f2-baa9ba977807",
+      "credit": "Lista real de paradas vinculada a la ruta en Ann Arbor. — Proyecto ZMD. Recurso del proyecto; conservar procedencia y atribución.",
+      "status": "",
+      "archived": false,
+      "original": "/Users/caballero/Documents/AWS-Hackaton/.local/final-convergence-20261016/B/screenshots/road-competition-stops.png",
+      "manifest": "producto/manifest.json",
+      "formats": [
+        {
+          "label": "PNG",
+          "href": "producto/assets/ui-94a-paradas-y-mapa.png"
+        }
+      ],
+      "preview": "previews/producto-ui-94a-paradas-y-mapa.jpg",
+      "dimensions": "1600 × 1000"
+    },
+    {
+      "id": "producto-ui-94a-configuracion",
+      "title": "Formulario de configuración y supuestos de la prueba vial.",
+      "category": "Producto",
+      "kind": "product_screenshot",
+      "collection": "producto",
+      "source": "",
+      "author": "Proyecto ZMD",
+      "license": "Recurso del proyecto; conservar procedencia y atribución",
+      "license_url": "",
+      "use": "C: preparación antes del resultado; recorte de flota.",
+      "limits": "Formulario de esa prueba, no especificación oficial completa.",
+      "conditions": "",
+      "crop": "Formulario de esa prueba, no especificación oficial completa.",
+      "alt": "Formulario de configuración y supuestos de la prueba vial.",
+      "version": "94a4e1d9fbaab94756b731661a30afb588a03061",
+      "run_id": "6018e0f3-7d95-4ceb-93f2-baa9ba977807",
+      "credit": "Formulario de configuración y supuestos de la prueba vial. — Proyecto ZMD. Recurso del proyecto; conservar procedencia y atribución.",
+      "status": "",
+      "archived": false,
+      "original": "/Users/caballero/Documents/AWS-Hackaton/.local/final-convergence-20261016/B/screenshots/road-configuration.png",
+      "manifest": "producto/manifest.json",
+      "formats": [
+        {
+          "label": "PNG",
+          "href": "producto/assets/ui-94a-configuracion.png"
+        }
+      ],
+      "preview": "previews/producto-ui-94a-configuracion.jpg",
+      "dimensions": "1600 × 1000"
+    },
+    {
+      "id": "producto-ui-94a-cargadores",
+      "title": "Cargadores disponibles en el caso público sobre el mapa.",
+      "category": "Producto",
+      "kind": "product_screenshot",
+      "collection": "producto",
+      "source": "",
+      "author": "Proyecto ZMD",
+      "license": "Recurso del proyecto; conservar procedencia y atribución",
+      "license_url": "",
+      "use": "A/B para explicar que hay oportunidades de carga.",
+      "limits": "Disponibilidad en instancia no equivale a telemetría, operación o compatibilidad garantizada. En este run no hubo recarga.",
+      "conditions": "",
+      "crop": "Disponibilidad en instancia no equivale a telemetría, operación o compatibilidad garantizada. En este run no hubo recarga.",
+      "alt": "Cargadores disponibles en el caso público sobre el mapa.",
+      "version": "94a4e1d9fbaab94756b731661a30afb588a03061",
+      "run_id": "6018e0f3-7d95-4ceb-93f2-baa9ba977807",
+      "credit": "Cargadores disponibles en el caso público sobre el mapa. — Proyecto ZMD. Recurso del proyecto; conservar procedencia y atribución.",
+      "status": "",
+      "archived": false,
+      "original": "/Users/caballero/Documents/AWS-Hackaton/.local/final-convergence-20261016/B/screenshots/road-competition-chargers.png",
+      "manifest": "producto/manifest.json",
+      "formats": [
+        {
+          "label": "PNG",
+          "href": "producto/assets/ui-94a-cargadores.png"
+        }
+      ],
+      "preview": "previews/producto-ui-94a-cargadores.jpg",
+      "dimensions": "1600 × 1000"
+    },
+    {
+      "id": "producto-ui-94a-historico-cargado",
+      "title": "Panel con caso histórico cargado y preparación configurada.",
+      "category": "Producto",
+      "kind": "product_screenshot",
+      "collection": "producto",
+      "source": "",
+      "author": "Proyecto ZMD",
+      "license": "Recurso del proyecto; conservar procedencia y atribución",
+      "license_url": "",
+      "use": "C: soporte existente de entrada de históricos.",
+      "limits": "El histórico se cargó pero la preparación posterior de este ensayo no respondió en900 s. No usar como prueba de cálculo histórico completado.",
+      "conditions": "",
+      "crop": "El histórico se cargó pero la preparación posterior de este ensayo no respondió en900 s. No usar como prueba de cálculo histórico completado.",
+      "alt": "Panel con caso histórico cargado y preparación configurada.",
+      "version": "94a4e1d9fbaab94756b731661a30afb588a03061",
+      "run_id": null,
+      "credit": "Panel con caso histórico cargado y preparación configurada. — Proyecto ZMD. Recurso del proyecto; conservar procedencia y atribución.",
+      "status": "",
+      "archived": false,
+      "original": "/Users/caballero/Documents/AWS-Hackaton/.local/final-convergence-20261016/B/screenshots/historical-loaded.png",
+      "manifest": "producto/manifest.json",
+      "formats": [
+        {
+          "label": "PNG",
+          "href": "producto/assets/ui-94a-historico-cargado.png"
+        }
+      ],
+      "preview": "previews/producto-ui-94a-historico-cargado.jpg",
+      "dimensions": "1600 × 1000"
+    },
+    {
+      "id": "producto-ui-be228a4-sintetico-resultados",
+      "title": "Resultados de caso sintético con8 clientes y5 recargas.",
+      "category": "Producto",
+      "kind": "product_screenshot",
+      "collection": "producto",
+      "source": "",
+      "author": "Proyecto ZMD",
+      "license": "Recurso del proyecto; conservar procedencia y atribución",
+      "license_url": "",
+      "use": "B/C: ejemplo adicional de recargas y restricciones temporales.",
+      "limits": "Sintético sin GPS; no combinar con mapa Ann Arbor. Energía 46,744611 kWh, gap 11,278 %, 8/8; no óptimo.",
+      "conditions": "",
+      "crop": "Sintético sin GPS; no combinar con mapa Ann Arbor. Energía 46,744611 kWh, gap 11,278 %, 8/8; no óptimo.",
+      "alt": "Resultados de caso sintético con8 clientes y5 recargas.",
+      "version": "be228a4a8c7df9e698f9f458255fc7f06fa6aee8",
+      "run_id": "dad7ee81-6fad-4636-8444-db226bed59cf",
+      "credit": "Resultados de caso sintético con8 clientes y5 recargas. — Proyecto ZMD. Recurso del proyecto; conservar procedencia y atribución.",
+      "status": "",
+      "archived": false,
+      "original": "/Users/caballero/Documents/AWS-Hackaton/.local/final-convergence-20261016/B/screenshots/repeat-complex-result.png",
+      "manifest": "producto/manifest.json",
+      "formats": [
+        {
+          "label": "PNG",
+          "href": "producto/assets/ui-be228a4-sintetico-resultados.png"
+        }
+      ],
+      "preview": "previews/producto-ui-be228a4-sintetico-resultados.jpg",
+      "dimensions": "1500 × 1000"
+    },
+    {
+      "id": "producto-recorte-94a-mapa",
+      "title": "Captura real recortada del mapa de rutas en Ann Arbor",
+      "category": "Producto",
+      "kind": "product_crop",
+      "collection": "producto",
+      "source": "",
+      "author": "Proyecto ZMD",
+      "license": "Recurso del proyecto; conservar procedencia y atribución",
+      "license_url": "",
+      "use": "Reutilizar sólo si el recorte mejora legibilidad frente al original completo.",
+      "limits": "Raster; no es UI editable. Restaurar atribución cartográfica visible si se usa el mapa sin el pie original.",
+      "conditions": "",
+      "crop": "Recorte previo: [424, 128, 1600, 1000]. Conservar geometría y etiquetas, sin alterar números.",
+      "alt": "Captura real recortada del mapa de rutas en Ann Arbor",
+      "version": "94a4e1d9fbaab94756b731661a30afb588a03061",
+      "run_id": "6018e0f3-7d95-4ceb-93f2-baa9ba977807",
+      "credit": "Captura real recortada del mapa de rutas en Ann Arbor — Proyecto ZMD. Recurso del proyecto; conservar procedencia y atribución.",
+      "status": "",
+      "archived": false,
+      "original": "/Users/caballero/Documents/AWS-Hackaton/.local/final-convergence-20261016/C/assets/map.png",
+      "manifest": "producto/manifest.json",
+      "formats": [
+        {
+          "label": "PNG",
+          "href": "producto/assets/recorte-94a-mapa.png"
+        }
+      ],
+      "preview": "previews/producto-recorte-94a-mapa.jpg",
+      "dimensions": "1176 × 872"
+    },
+    {
+      "id": "producto-recorte-94a-indicadores",
+      "title": "Captura real de entregas, flota, energía y batería de retorno",
+      "category": "Producto",
+      "kind": "product_crop",
+      "collection": "producto",
+      "source": "",
+      "author": "Proyecto ZMD",
+      "license": "Recurso del proyecto; conservar procedencia y atribución",
+      "license_url": "",
+      "use": "Reutilizar sólo si el recorte mejora legibilidad frente al original completo.",
+      "limits": "Raster; no es UI editable. Restaurar atribución cartográfica visible si se usa el mapa sin el pie original.",
+      "conditions": "",
+      "crop": "Recorte previo: [277, 255, 1400, 795]. Conservar geometría y etiquetas, sin alterar números.",
+      "alt": "Captura real de entregas, flota, energía y batería de retorno",
+      "version": "94a4e1d9fbaab94756b731661a30afb588a03061",
+      "run_id": "6018e0f3-7d95-4ceb-93f2-baa9ba977807",
+      "credit": "Captura real de entregas, flota, energía y batería de retorno — Proyecto ZMD. Recurso del proyecto; conservar procedencia y atribución.",
+      "status": "",
+      "archived": false,
+      "original": "/Users/caballero/Documents/AWS-Hackaton/.local/final-convergence-20261016/C/assets/result.png",
+      "manifest": "producto/manifest.json",
+      "formats": [
+        {
+          "label": "PNG",
+          "href": "producto/assets/recorte-94a-indicadores.png"
+        }
+      ],
+      "preview": "previews/producto-recorte-94a-indicadores.jpg",
+      "dimensions": "1123 × 540"
+    },
+    {
+      "id": "producto-recorte-94a-paradas",
+      "title": "Captura real de la lista de paradas y mapa vial",
+      "category": "Producto",
+      "kind": "product_crop",
+      "collection": "producto",
+      "source": "",
+      "author": "Proyecto ZMD",
+      "license": "Recurso del proyecto; conservar procedencia y atribución",
+      "license_url": "",
+      "use": "Reutilizar sólo si el recorte mejora legibilidad frente al original completo.",
+      "limits": "Raster; no es UI editable. Restaurar atribución cartográfica visible si se usa el mapa sin el pie original.",
+      "conditions": "",
+      "crop": "Recorte previo: None. Conservar geometría y etiquetas, sin alterar números.",
+      "alt": "Captura real de la lista de paradas y mapa vial",
+      "version": "94a4e1d9fbaab94756b731661a30afb588a03061",
+      "run_id": "6018e0f3-7d95-4ceb-93f2-baa9ba977807",
+      "credit": "Captura real de la lista de paradas y mapa vial — Proyecto ZMD. Recurso del proyecto; conservar procedencia y atribución.",
+      "status": "",
+      "archived": false,
+      "original": "/Users/caballero/Documents/AWS-Hackaton/.local/final-convergence-20261016/C/assets/route.png",
+      "manifest": "producto/manifest.json",
+      "formats": [
+        {
+          "label": "PNG",
+          "href": "producto/assets/recorte-94a-paradas.png"
+        }
+      ],
+      "preview": "previews/producto-recorte-94a-paradas.jpg",
+      "dimensions": "1600 × 1000"
+    },
+    {
+      "id": "producto-recorte-94a-supuestos",
+      "title": "Captura real recortada de los supuestos antes de calcular",
+      "category": "Producto",
+      "kind": "product_crop",
+      "collection": "producto",
+      "source": "",
+      "author": "Proyecto ZMD",
+      "license": "Recurso del proyecto; conservar procedencia y atribución",
+      "license_url": "",
+      "use": "Reutilizar sólo si el recorte mejora legibilidad frente al original completo.",
+      "limits": "Raster; no es UI editable. Restaurar atribución cartográfica visible si se usa el mapa sin el pie original.",
+      "conditions": "",
+      "crop": "Recorte previo: [480, 18, 1120, 527]. Conservar geometría y etiquetas, sin alterar números.",
+      "alt": "Captura real recortada de los supuestos antes de calcular",
+      "version": "94a4e1d9fbaab94756b731661a30afb588a03061",
+      "run_id": "6018e0f3-7d95-4ceb-93f2-baa9ba977807",
+      "credit": "Captura real recortada de los supuestos antes de calcular — Proyecto ZMD. Recurso del proyecto; conservar procedencia y atribución.",
+      "status": "",
+      "archived": false,
+      "original": "/Users/caballero/Documents/AWS-Hackaton/.local/final-convergence-20261016/C/assets/prepare.png",
+      "manifest": "producto/manifest.json",
+      "formats": [
+        {
+          "label": "PNG",
+          "href": "producto/assets/recorte-94a-supuestos.png"
+        }
+      ],
+      "preview": "previews/producto-recorte-94a-supuestos.jpg",
+      "dimensions": "640 × 509"
+    },
+    {
+      "id": "producto-marca-logo",
+      "title": "ZMD Mobility, concepto 44, Batería en marcha, variante logo",
+      "category": "Marca",
+      "kind": "approved_brand",
+      "collection": "producto",
+      "source": "",
+      "author": "Proyecto ZMD",
+      "license": "Recurso del proyecto; conservar procedencia y atribución",
+      "license_url": "",
+      "use": "Identidad de presentación conservando relación de aspecto y área de protección.",
+      "limits": "El logo no representa un nivel real de batería. Usar variante según fondo.",
+      "conditions": "",
+      "crop": "No recortar, estirar, rotar, sombrear ni redibujar el símbolo.",
+      "alt": "ZMD Mobility, concepto 44, Batería en marcha, variante logo",
+      "version": "",
+      "run_id": null,
+      "credit": "ZMD Mobility, concepto 44, Batería en marcha, variante logo — Proyecto ZMD. Recurso del proyecto; conservar procedencia y atribución.",
+      "status": "",
+      "archived": false,
+      "original": "/Users/caballero/Documents/AWS-Hackaton/.local/memoria-hackaton/11-identidad/zmd-mobility-v1/svg/logo.svg",
+      "manifest": "producto/manifest.json",
+      "formats": [
+        {
+          "label": "SVG",
+          "href": "producto/assets/marca-logo.svg"
+        }
+      ],
+      "preview": "producto/assets/marca-logo.svg",
+      "dimensions": "Vectorial"
+    },
+    {
+      "id": "producto-marca-logo-inverse",
+      "title": "ZMD Mobility, concepto 44, Batería en marcha, variante logo-inverse",
+      "category": "Marca",
+      "kind": "approved_brand",
+      "collection": "producto",
+      "source": "",
+      "author": "Proyecto ZMD",
+      "license": "Recurso del proyecto; conservar procedencia y atribución",
+      "license_url": "",
+      "use": "Identidad de presentación conservando relación de aspecto y área de protección.",
+      "limits": "El logo no representa un nivel real de batería. Usar variante según fondo.",
+      "conditions": "",
+      "crop": "No recortar, estirar, rotar, sombrear ni redibujar el símbolo.",
+      "alt": "ZMD Mobility, concepto 44, Batería en marcha, variante logo-inverse",
+      "version": "",
+      "run_id": null,
+      "credit": "ZMD Mobility, concepto 44, Batería en marcha, variante logo-inverse — Proyecto ZMD. Recurso del proyecto; conservar procedencia y atribución.",
+      "status": "",
+      "archived": false,
+      "original": "/Users/caballero/Documents/AWS-Hackaton/.local/memoria-hackaton/11-identidad/zmd-mobility-v1/svg/logo-inverse.svg",
+      "manifest": "producto/manifest.json",
+      "formats": [
+        {
+          "label": "SVG",
+          "href": "producto/assets/marca-logo-inverse.svg"
+        }
+      ],
+      "preview": "producto/assets/marca-logo-inverse.svg",
+      "dimensions": "Vectorial"
+    },
+    {
+      "id": "producto-marca-symbol",
+      "title": "ZMD Mobility, concepto 44, Batería en marcha, variante symbol",
+      "category": "Marca",
+      "kind": "approved_brand",
+      "collection": "producto",
+      "source": "",
+      "author": "Proyecto ZMD",
+      "license": "Recurso del proyecto; conservar procedencia y atribución",
+      "license_url": "",
+      "use": "Identidad de presentación conservando relación de aspecto y área de protección.",
+      "limits": "El logo no representa un nivel real de batería. Usar variante según fondo.",
+      "conditions": "",
+      "crop": "No recortar, estirar, rotar, sombrear ni redibujar el símbolo.",
+      "alt": "ZMD Mobility, concepto 44, Batería en marcha, variante symbol",
+      "version": "",
+      "run_id": null,
+      "credit": "ZMD Mobility, concepto 44, Batería en marcha, variante symbol — Proyecto ZMD. Recurso del proyecto; conservar procedencia y atribución.",
+      "status": "",
+      "archived": false,
+      "original": "/Users/caballero/Documents/AWS-Hackaton/.local/memoria-hackaton/11-identidad/zmd-mobility-v1/svg/symbol.svg",
+      "manifest": "producto/manifest.json",
+      "formats": [
+        {
+          "label": "SVG",
+          "href": "producto/assets/marca-symbol.svg"
+        }
+      ],
+      "preview": "producto/assets/marca-symbol.svg",
+      "dimensions": "Vectorial"
+    },
+    {
+      "id": "producto-marca-symbol-mint",
+      "title": "ZMD Mobility, concepto 44, Batería en marcha, variante symbol-mint",
+      "category": "Marca",
+      "kind": "approved_brand",
+      "collection": "producto",
+      "source": "",
+      "author": "Proyecto ZMD",
+      "license": "Recurso del proyecto; conservar procedencia y atribución",
+      "license_url": "",
+      "use": "Identidad de presentación conservando relación de aspecto y área de protección.",
+      "limits": "El logo no representa un nivel real de batería. Usar variante según fondo.",
+      "conditions": "",
+      "crop": "No recortar, estirar, rotar, sombrear ni redibujar el símbolo.",
+      "alt": "ZMD Mobility, concepto 44, Batería en marcha, variante symbol-mint",
+      "version": "",
+      "run_id": null,
+      "credit": "ZMD Mobility, concepto 44, Batería en marcha, variante symbol-mint — Proyecto ZMD. Recurso del proyecto; conservar procedencia y atribución.",
+      "status": "",
+      "archived": false,
+      "original": "/Users/caballero/Documents/AWS-Hackaton/.local/memoria-hackaton/11-identidad/zmd-mobility-v1/svg/symbol-mint.svg",
+      "manifest": "producto/manifest.json",
+      "formats": [
+        {
+          "label": "SVG",
+          "href": "producto/assets/marca-symbol-mint.svg"
+        }
+      ],
+      "preview": "producto/assets/marca-symbol-mint.svg",
+      "dimensions": "Vectorial"
+    },
+    {
+      "id": "producto-marca-signature",
+      "title": "ZMD Mobility, concepto 44, Batería en marcha, variante signature",
+      "category": "Marca",
+      "kind": "approved_brand",
+      "collection": "producto",
+      "source": "",
+      "author": "Proyecto ZMD",
+      "license": "Recurso del proyecto; conservar procedencia y atribución",
+      "license_url": "",
+      "use": "Identidad de presentación conservando relación de aspecto y área de protección.",
+      "limits": "El logo no representa un nivel real de batería. Usar variante según fondo.",
+      "conditions": "",
+      "crop": "No recortar, estirar, rotar, sombrear ni redibujar el símbolo.",
+      "alt": "ZMD Mobility, concepto 44, Batería en marcha, variante signature",
+      "version": "",
+      "run_id": null,
+      "credit": "ZMD Mobility, concepto 44, Batería en marcha, variante signature — Proyecto ZMD. Recurso del proyecto; conservar procedencia y atribución.",
+      "status": "",
+      "archived": false,
+      "original": "/Users/caballero/Documents/AWS-Hackaton/.local/memoria-hackaton/11-identidad/zmd-mobility-v1/svg/signature.svg",
+      "manifest": "producto/manifest.json",
+      "formats": [
+        {
+          "label": "SVG",
+          "href": "producto/assets/marca-signature.svg"
+        }
+      ],
+      "preview": "producto/assets/marca-signature.svg",
+      "dimensions": "Vectorial"
+    },
+    {
+      "id": "producto-marca-logo-2176",
+      "title": "ZMD Mobility, concepto 44, Batería en marcha, variante logo-2176",
+      "category": "Marca",
+      "kind": "approved_brand",
+      "collection": "producto",
+      "source": "",
+      "author": "Proyecto ZMD",
+      "license": "Recurso del proyecto; conservar procedencia y atribución",
+      "license_url": "",
+      "use": "Identidad de presentación conservando relación de aspecto y área de protección.",
+      "limits": "El logo no representa un nivel real de batería. Usar variante según fondo.",
+      "conditions": "",
+      "crop": "No recortar, estirar, rotar, sombrear ni redibujar el símbolo.",
+      "alt": "ZMD Mobility, concepto 44, Batería en marcha, variante logo-2176",
+      "version": "",
+      "run_id": null,
+      "credit": "ZMD Mobility, concepto 44, Batería en marcha, variante logo-2176 — Proyecto ZMD. Recurso del proyecto; conservar procedencia y atribución.",
+      "status": "",
+      "archived": false,
+      "original": "/Users/caballero/Documents/AWS-Hackaton/.local/memoria-hackaton/11-identidad/zmd-mobility-v1/png/logo-2176.png",
+      "manifest": "producto/manifest.json",
+      "formats": [
+        {
+          "label": "PNG",
+          "href": "producto/assets/marca-logo-2176.png"
+        }
+      ],
+      "preview": "previews/producto-marca-logo-2176.jpg",
+      "dimensions": "2176 × 512"
+    },
+    {
+      "id": "producto-marca-logo-inverse-2176",
+      "title": "ZMD Mobility, concepto 44, Batería en marcha, variante logo-inverse-2176",
+      "category": "Marca",
+      "kind": "approved_brand",
+      "collection": "producto",
+      "source": "",
+      "author": "Proyecto ZMD",
+      "license": "Recurso del proyecto; conservar procedencia y atribución",
+      "license_url": "",
+      "use": "Identidad de presentación conservando relación de aspecto y área de protección.",
+      "limits": "El logo no representa un nivel real de batería. Usar variante según fondo.",
+      "conditions": "",
+      "crop": "No recortar, estirar, rotar, sombrear ni redibujar el símbolo.",
+      "alt": "ZMD Mobility, concepto 44, Batería en marcha, variante logo-inverse-2176",
+      "version": "",
+      "run_id": null,
+      "credit": "ZMD Mobility, concepto 44, Batería en marcha, variante logo-inverse-2176 — Proyecto ZMD. Recurso del proyecto; conservar procedencia y atribución.",
+      "status": "",
+      "archived": false,
+      "original": "/Users/caballero/Documents/AWS-Hackaton/.local/memoria-hackaton/11-identidad/zmd-mobility-v1/png/logo-inverse-2176.png",
+      "manifest": "producto/manifest.json",
+      "formats": [
+        {
+          "label": "PNG",
+          "href": "producto/assets/marca-logo-inverse-2176.png"
+        }
+      ],
+      "preview": "previews/producto-marca-logo-inverse-2176.jpg",
+      "dimensions": "2176 × 512"
+    },
+    {
+      "id": "producto-competition-route-battery",
+      "title": "Ruta de Competition y SoC estimado en cada paso.",
+      "category": "Gráficos",
+      "kind": "published_benchmark_chart",
+      "collection": "producto",
+      "source": "",
+      "author": "Proyecto ZMD",
+      "license": "Recurso del proyecto; conservar procedencia y atribución",
+      "license_url": "",
+      "use": "Figura técnicaB, o mapa+perfil enA.",
+      "limits": "20/20;10.55774kWh;un vehículo activo,sinrecarga. No corresponde aUI 94a14.863kWh.",
+      "conditions": "",
+      "crop": "No eliminar ejes, unidades, comparadores, datos adversos ni notas de alcance. Rehacer desde CSV si la retícula cambia.",
+      "alt": "Ruta de Competition y SoC estimado en cada paso.",
+      "version": "5d8745e3faa90b9ae4aca541ad90f665c6974b3a",
+      "run_id": null,
+      "credit": "Ruta de Competition y SoC estimado en cada paso. — Proyecto ZMD. Recurso del proyecto; conservar procedencia y atribución.",
+      "status": "",
+      "archived": false,
+      "original": "git:5d8745e3faa90b9ae4aca541ad90f665c6974b3a:docs/benchmarks/2026-10-16/figures/competition-route-battery.svg",
+      "manifest": "producto/manifest.json",
+      "formats": [
+        {
+          "label": "SVG",
+          "href": "producto/benchmarks-5d8745e/competition-route-battery.svg"
+        },
+        {
+          "label": "PNG",
+          "href": "producto/benchmarks-5d8745e/competition-route-battery.png"
+        }
+      ],
+      "preview": "previews/producto-competition-route-battery.jpg",
+      "dimensions": "1865 × 842"
+    },
+    {
+      "id": "producto-llm-comparator-effect",
+      "title": "Cambio medio de energía y dinero según comparador.",
+      "category": "Gráficos",
+      "kind": "published_benchmark_chart",
+      "collection": "producto",
+      "source": "",
+      "author": "Proyecto ZMD",
+      "license": "Recurso del proyecto; conservar procedencia y atribución",
+      "license_url": "",
+      "use": "Evidencia centralB: resultados favorables y desfavorables juntos.",
+      "limits": "C, 45 s;pares exactamente mismos clientes;AWS mejora fija,no reglas medias. Mejor local a posteriori no es política ejecutable.",
+      "conditions": "",
+      "crop": "No eliminar ejes, unidades, comparadores, datos adversos ni notas de alcance. Rehacer desde CSV si la retícula cambia.",
+      "alt": "Cambio medio de energía y dinero según comparador.",
+      "version": "5d8745e3faa90b9ae4aca541ad90f665c6974b3a",
+      "run_id": null,
+      "credit": "Cambio medio de energía y dinero según comparador. — Proyecto ZMD. Recurso del proyecto; conservar procedencia y atribución.",
+      "status": "",
+      "archived": false,
+      "original": "git:5d8745e3faa90b9ae4aca541ad90f665c6974b3a:docs/benchmarks/2026-10-16/figures/llm-comparator-effect.svg",
+      "manifest": "producto/manifest.json",
+      "formats": [
+        {
+          "label": "SVG",
+          "href": "producto/benchmarks-5d8745e/llm-comparator-effect.svg"
+        },
+        {
+          "label": "PNG",
+          "href": "producto/benchmarks-5d8745e/llm-comparator-effect.png"
+        }
+      ],
+      "preview": "previews/producto-llm-comparator-effect.jpg",
+      "dimensions": "1888 × 839"
+    },
+    {
+      "id": "producto-llm-demo-200-customers",
+      "title": "Ejemplo de 200 clientes seleccionado después del experimento.",
+      "category": "Gráficos",
+      "kind": "published_benchmark_chart",
+      "collection": "producto",
+      "source": "",
+      "author": "Proyecto ZMD",
+      "license": "Recurso del proyecto; conservar procedencia y atribución",
+      "license_url": "",
+      "use": "Detalle narrativo de decisiónAWS con un caso concreto.",
+      "limits": "No promedio.11,04 % frente a fija, reglas igualan energía, gap 41,32 %. No óptimo.",
+      "conditions": "",
+      "crop": "No eliminar ejes, unidades, comparadores, datos adversos ni notas de alcance. Rehacer desde CSV si la retícula cambia.",
+      "alt": "Ejemplo de 200 clientes seleccionado después del experimento.",
+      "version": "5d8745e3faa90b9ae4aca541ad90f665c6974b3a",
+      "run_id": null,
+      "credit": "Ejemplo de 200 clientes seleccionado después del experimento. — Proyecto ZMD. Recurso del proyecto; conservar procedencia y atribución.",
+      "status": "",
+      "archived": false,
+      "original": "git:5d8745e3faa90b9ae4aca541ad90f665c6974b3a:docs/benchmarks/2026-10-16/figures/llm-demo-200-customers.svg",
+      "manifest": "producto/manifest.json",
+      "formats": [
+        {
+          "label": "SVG",
+          "href": "producto/benchmarks-5d8745e/llm-demo-200-customers.svg"
+        },
+        {
+          "label": "PNG",
+          "href": "producto/benchmarks-5d8745e/llm-demo-200-customers.png"
+        }
+      ],
+      "preview": "previews/producto-llm-demo-200-customers.jpg",
+      "dimensions": "1880 × 833"
+    },
+    {
+      "id": "producto-llm-net-savings",
+      "title": "USD netos por instancia frente al mejor control observado.",
+      "category": "Gráficos",
+      "kind": "published_benchmark_chart",
+      "collection": "producto",
+      "source": "",
+      "author": "Proyecto ZMD",
+      "license": "Recurso del proyecto; conservar procedencia y atribución",
+      "license_url": "",
+      "use": "Respaldo de dispersión y resultados negativos.",
+      "limits": "Referencia a posteriori. Costos dependen de factoresMichigan y tokens conocidos; no ahorro financiero real deCASE.",
+      "conditions": "",
+      "crop": "No eliminar ejes, unidades, comparadores, datos adversos ni notas de alcance. Rehacer desde CSV si la retícula cambia.",
+      "alt": "USD netos por instancia frente al mejor control observado.",
+      "version": "5d8745e3faa90b9ae4aca541ad90f665c6974b3a",
+      "run_id": null,
+      "credit": "USD netos por instancia frente al mejor control observado. — Proyecto ZMD. Recurso del proyecto; conservar procedencia y atribución.",
+      "status": "",
+      "archived": false,
+      "original": "git:5d8745e3faa90b9ae4aca541ad90f665c6974b3a:docs/benchmarks/2026-10-16/figures/llm-net-savings.svg",
+      "manifest": "producto/manifest.json",
+      "formats": [
+        {
+          "label": "SVG",
+          "href": "producto/benchmarks-5d8745e/llm-net-savings.svg"
+        },
+        {
+          "label": "PNG",
+          "href": "producto/benchmarks-5d8745e/llm-net-savings.png"
+        }
+      ],
+      "preview": "previews/producto-llm-net-savings.jpg",
+      "dimensions": "1194 × 458"
+    },
+    {
+      "id": "producto-official-energy",
+      "title": "Energía modelada de dos instancias frente a una referencia greedy.",
+      "category": "Gráficos",
+      "kind": "published_benchmark_chart",
+      "collection": "producto",
+      "source": "",
+      "author": "Proyecto ZMD",
+      "license": "Recurso del proyecto; conservar procedencia y atribución",
+      "license_url": "",
+      "use": "A: comparación simple de energía con igual demanda.",
+      "limits": "AWS no aplicó decisiones. Evaluation usa acceso supuesto de 192,9 m. Conservar nota de evaluación fuera de la figura, pues el asterisco solo no basta.",
+      "conditions": "",
+      "crop": "No eliminar ejes, unidades, comparadores, datos adversos ni notas de alcance. Rehacer desde CSV si la retícula cambia.",
+      "alt": "Energía modelada de dos instancias frente a una referencia greedy.",
+      "version": "5d8745e3faa90b9ae4aca541ad90f665c6974b3a",
+      "run_id": null,
+      "credit": "Energía modelada de dos instancias frente a una referencia greedy. — Proyecto ZMD. Recurso del proyecto; conservar procedencia y atribución.",
+      "status": "",
+      "archived": false,
+      "original": "git:5d8745e3faa90b9ae4aca541ad90f665c6974b3a:docs/benchmarks/2026-10-16/figures/official-energy.svg",
+      "manifest": "producto/manifest.json",
+      "formats": [
+        {
+          "label": "SVG",
+          "href": "producto/benchmarks-5d8745e/official-energy.svg"
+        },
+        {
+          "label": "PNG",
+          "href": "producto/benchmarks-5d8745e/official-energy.png"
+        }
+      ],
+      "preview": "previews/producto-official-energy.jpg",
+      "dimensions": "1248 × 449"
+    },
+    {
+      "id": "producto-official-time-breakdown",
+      "title": "Desglose desdeCSVhasta validación.",
+      "category": "Gráficos",
+      "kind": "published_benchmark_chart",
+      "collection": "producto",
+      "source": "",
+      "author": "Proyecto ZMD",
+      "license": "Recurso del proyecto; conservar procedencia y atribución",
+      "license_url": "",
+      "use": "B o respaldoApara precisar latencia completa.",
+      "limits": "UsaGraphML y resumen eVED existentes;no incluye adquisición/descarga. No es latencia medida del runUI 94a.",
+      "conditions": "",
+      "crop": "No eliminar ejes, unidades, comparadores, datos adversos ni notas de alcance. Rehacer desde CSV si la retícula cambia.",
+      "alt": "Desglose desdeCSVhasta validación.",
+      "version": "5d8745e3faa90b9ae4aca541ad90f665c6974b3a",
+      "run_id": null,
+      "credit": "Desglose desdeCSVhasta validación. — Proyecto ZMD. Recurso del proyecto; conservar procedencia y atribución.",
+      "status": "",
+      "archived": false,
+      "original": "git:5d8745e3faa90b9ae4aca541ad90f665c6974b3a:docs/benchmarks/2026-10-16/figures/official-time-breakdown.svg",
+      "manifest": "producto/manifest.json",
+      "formats": [
+        {
+          "label": "SVG",
+          "href": "producto/benchmarks-5d8745e/official-time-breakdown.svg"
+        },
+        {
+          "label": "PNG",
+          "href": "producto/benchmarks-5d8745e/official-time-breakdown.png"
+        }
+      ],
+      "preview": "previews/producto-official-time-breakdown.jpg",
+      "dimensions": "1591 × 616"
+    },
+    {
+      "id": "producto-scalability-coverage",
+      "title": "Cobertura según demanda y política en dos familias sintéticas.",
+      "category": "Gráficos",
+      "kind": "published_benchmark_chart",
+      "collection": "producto",
+      "source": "",
+      "author": "Proyecto ZMD",
+      "license": "Recurso del proyecto; conservar procedencia y atribución",
+      "license_url": "",
+      "use": "B: escala medida y políticas que pierden entregas.",
+      "limits": "C, 40–200 clientes;dos familias/semillas;no escala industrial. No borrar líneas superpuestas ni fracasos.",
+      "conditions": "",
+      "crop": "No eliminar ejes, unidades, comparadores, datos adversos ni notas de alcance. Rehacer desde CSV si la retícula cambia.",
+      "alt": "Cobertura según demanda y política en dos familias sintéticas.",
+      "version": "5d8745e3faa90b9ae4aca541ad90f665c6974b3a",
+      "run_id": null,
+      "credit": "Cobertura según demanda y política en dos familias sintéticas. — Proyecto ZMD. Recurso del proyecto; conservar procedencia y atribución.",
+      "status": "",
+      "archived": false,
+      "original": "git:5d8745e3faa90b9ae4aca541ad90f665c6974b3a:docs/benchmarks/2026-10-16/figures/scalability-coverage.svg",
+      "manifest": "producto/manifest.json",
+      "formats": [
+        {
+          "label": "SVG",
+          "href": "producto/benchmarks-5d8745e/scalability-coverage.svg"
+        },
+        {
+          "label": "PNG",
+          "href": "producto/benchmarks-5d8745e/scalability-coverage.png"
+        }
+      ],
+      "preview": "previews/producto-scalability-coverage.jpg",
+      "dimensions": "1181 × 529"
+    },
+    {
+      "id": "producto-scalability-fleet",
+      "title": "Cobertura yPAR2 con 200 clientes y 2/4/8 vehículos.",
+      "category": "Gráficos",
+      "kind": "published_benchmark_chart",
+      "collection": "producto",
+      "source": "",
+      "author": "Proyecto ZMD",
+      "license": "Recurso del proyecto; conservar procedencia y atribución",
+      "license_url": "",
+      "use": "RespaldoBde escalabilidad: más flota no prueba rendimiento universal.",
+      "limits": "30 s, código C. PAR2 penaliza fracaso con 60 s, no tiempo operacional. AWS pierde cobertura con 8 vehículos.",
+      "conditions": "",
+      "crop": "No eliminar ejes, unidades, comparadores, datos adversos ni notas de alcance. Rehacer desde CSV si la retícula cambia.",
+      "alt": "Cobertura yPAR2 con 200 clientes y 2/4/8 vehículos.",
+      "version": "5d8745e3faa90b9ae4aca541ad90f665c6974b3a",
+      "run_id": null,
+      "credit": "Cobertura yPAR2 con 200 clientes y 2/4/8 vehículos. — Proyecto ZMD. Recurso del proyecto; conservar procedencia y atribución.",
+      "status": "",
+      "archived": false,
+      "original": "git:5d8745e3faa90b9ae4aca541ad90f665c6974b3a:docs/benchmarks/2026-10-16/figures/scalability-fleet.svg",
+      "manifest": "producto/manifest.json",
+      "formats": [
+        {
+          "label": "SVG",
+          "href": "producto/benchmarks-5d8745e/scalability-fleet.svg"
+        },
+        {
+          "label": "PNG",
+          "href": "producto/benchmarks-5d8745e/scalability-fleet.png"
+        }
+      ],
+      "preview": "previews/producto-scalability-fleet.jpg",
+      "dimensions": "1879 × 735"
+    }
+  ],
+  "counts": {
+    "Fotografías": 20,
+    "Ilustraciones": 4,
+    "Referencias": 3,
+    "Producto": 12,
+    "Marca": 7,
+    "Gráficos": 8
+  },
+  "asset_files": [
+    {
+      "file": "fotografia-transporte/assets/T01.jpg",
+      "sha256": "e83e0bdbac8405dbfecdc2a6e11249b595347d82c87eb6f6b0fc94e282db197b",
+      "bytes": 484711
+    },
+    {
+      "file": "fotografia-transporte/assets/T02.jpg",
+      "sha256": "08803155b38f5700ec903150547fe55f052e208e27bc6d42bf7f376112605009",
+      "bytes": 231728
+    },
+    {
+      "file": "fotografia-transporte/assets/T03.jpg",
+      "sha256": "5d0dc36ecd1eddee19ddb3ce482d2bce5ca1b5747ed4932b45a52122ee2d6ce0",
+      "bytes": 393890
+    },
+    {
+      "file": "fotografia-transporte/assets/T04.jpg",
+      "sha256": "d1f01f95c253a79eddb37d1fce5026ffe43160669403e2b1868334c75f5a98d3",
+      "bytes": 381103
+    },
+    {
+      "file": "fotografia-transporte/assets/T05.jpg",
+      "sha256": "2d206a8cbb573b3d3c68d51330ef2f3aa7a0283259100e90de5f220c9a946427",
+      "bytes": 401956
+    },
+    {
+      "file": "fotografia-transporte/assets/T06.jpg",
+      "sha256": "438cd7476e782907643912ea521f2b7de23b2b3b68ad8a86c0665da4b1115160",
+      "bytes": 651128
+    },
+    {
+      "file": "fotografia-transporte/assets/T07.jpg",
+      "sha256": "7c7986bc7c9b0ab4f381fe1d34aa0a42ab02ee2777c3357732e6d30a43940b0d",
+      "bytes": 613890
+    },
+    {
+      "file": "fotografia-transporte/assets/T08.jpg",
+      "sha256": "f539e0fe2552abed6cf878f9fcce2e8a3e55b8126d57bfb13c4a15ebf6ddff5a",
+      "bytes": 800697
+    },
+    {
+      "file": "fotografia-transporte/assets/T09.jpg",
+      "sha256": "6641f2950d8672be2c50c6414dd324676c75561ff404f79ce58006e3cc095226",
+      "bytes": 990801
+    },
+    {
+      "file": "fotografia-transporte/assets/T10.jpg",
+      "sha256": "44a81e0eaeaf3320fed3dc44bfd9072d3044b6ff53975a0d33b1884d7701bd56",
+      "bytes": 898914
+    },
+    {
+      "file": "fotografia-transporte/assets/T11.jpg",
+      "sha256": "157c25136e6e7a54f95753661def683d43252842b08d0aafc53b19138f536cc8",
+      "bytes": 409854
+    },
+    {
+      "file": "fotografia-transporte/assets/T12.jpg",
+      "sha256": "0cbeaff78d4c2119fc26649d93e1317afd3da4be83255d0bbef4b83cf0f3d84e",
+      "bytes": 296824
+    },
+    {
+      "file": "fotografia-transporte/assets/T13.jpg",
+      "sha256": "dd8e54b7360e3fd6c8172753b3fe19e3b8c4b540eb7b531f1d676407cbaf874f",
+      "bytes": 513281
+    },
+    {
+      "file": "fotografia-transporte/assets/G01-flota-al-amanecer-conceptual.png",
+      "sha256": "b54b4e8a71febf9c0c3078b39a3f4f0b580297e52e46984f177f0002faecb2bb",
+      "bytes": 2165906
+    },
+    {
+      "file": "fotografia-transporte/assets/G02-detalle-recarga-conceptual.png",
+      "sha256": "0ed66dfc5ada25394f0a87d809ea4ff30e2546c29697ae1380482afa74f9cdd3",
+      "bytes": 1953003
+    },
+    {
+      "file": "fotografia-transporte/assets/G03-flota-deposito-sin-recarga-conceptual.png",
+      "sha256": "a4ca1a2bbc53e0e074cb3458d2d1f04cc543f5ed95ae1acc9145edaeaba8c057",
+      "bytes": 2146183
+    },
+    {
+      "file": "chile-contexto/assets/01-santiago-skyline.jpg",
+      "sha256": "c75aeaf4b023588ec2543f3dd03672014f39cb251ee3942966b8a24b6410ac24",
+      "bytes": 1395704
+    },
+    {
+      "file": "chile-contexto/assets/02-santiago-noche.jpg",
+      "sha256": "4bbd97bf3d340f008e427cef53b63d47768844d55ce62e1c9dc4ee5340e04959",
+      "bytes": 1644218
+    },
+    {
+      "file": "chile-contexto/assets/03-fcfm-fachada.jpg",
+      "sha256": "aa3df2e21ab98340df086fede6a6e5929f2572bced6f2f8661976cde65eca7f9",
+      "bytes": 1634847
+    },
+    {
+      "file": "chile-contexto/assets/04-ann-arbor-aerea.jpg",
+      "sha256": "02c4c4c58584c107ac8a53490e08e48499430ba135af612c43f120c8910759c4",
+      "bytes": 2356375
+    },
+    {
+      "file": "chile-contexto/assets/05-bus-santiago.jpg",
+      "sha256": "22cba9e4f33ee958aa9a207f4d6365d3565176acc9bd036103ed990f9dc1f8de",
+      "bytes": 2086466
+    },
+    {
+      "file": "chile-contexto/assets/10-reparto-electrico-chile.jpg",
+      "sha256": "0a0994a63211a6bcea0330fad00e85ac55747f9e4f9d2d54103c29b860f0d936",
+      "bytes": 489342
+    },
+    {
+      "file": "chile-contexto/assets/11-carga-terminal-alameda.jpg",
+      "sha256": "aabe7bf6e89ab1281ad9305f6fc31b03221e806544b87cc86779591921d34a5a",
+      "bytes": 726201
+    },
+    {
+      "file": "chile-contexto/assets/09-concepto-logistica-ia-v2.png",
+      "sha256": "f86f21d9676f4e39e968aea29ddcd626bbca937c1cafd80c7867df23bae91730",
+      "bytes": 2236545
+    },
+    {
+      "file": "producto/assets/ui-94a-mapa-20-20.png",
+      "sha256": "6474f89d6e7c9788f58d15ec676035249ec47e3b8132e574ee8b657fe9685415",
+      "bytes": 517056
+    },
+    {
+      "file": "producto/assets/ui-94a-inicio-resultados.png",
+      "sha256": "989c853a6c3990ddb3cd113e101d1b56ea1aac279fd36800cbab4f0b6bbd84ca",
+      "bytes": 113099
+    },
+    {
+      "file": "producto/assets/ui-94a-datos-y-limites.png",
+      "sha256": "9877f3ca5c4bfc32e50fdf817df6e136ec0cadca6d3c98ab9a3e386d17f4229c",
+      "bytes": 184703
+    },
+    {
+      "file": "producto/assets/ui-94a-paradas-y-mapa.png",
+      "sha256": "f71b5ae6d9ca4192e9c18a1c9700d4b5640b55b1951236f7ede0f924f3a8e4e1",
+      "bytes": 528568
+    },
+    {
+      "file": "producto/assets/ui-94a-configuracion.png",
+      "sha256": "c059933f34f025ecb42c6d90608b0e2b72f019c60e658b02520df5026ea5f7c1",
+      "bytes": 129381
+    },
+    {
+      "file": "producto/assets/ui-94a-cargadores.png",
+      "sha256": "361a9e0ec729b6244486761738ebe158888fc1dbcef5fa46fc0b458e850640c9",
+      "bytes": 532237
+    },
+    {
+      "file": "producto/assets/ui-94a-historico-cargado.png",
+      "sha256": "0454c415e5b00370447226046964629808d9b0656651f11d6e5d16b4bf45e8c5",
+      "bytes": 123088
+    },
+    {
+      "file": "producto/assets/ui-be228a4-sintetico-resultados.png",
+      "sha256": "669f5e2d800e708e227cd94a5e3a6c1fd1668dde09ff82509859418da81a6942",
+      "bytes": 186079
+    },
+    {
+      "file": "producto/assets/recorte-94a-mapa.png",
+      "sha256": "3347e5ff4514d20594f78a034685aabef972f5304af0d056d8a3d7f981c71a8e",
+      "bytes": 427098
+    },
+    {
+      "file": "producto/assets/recorte-94a-indicadores.png",
+      "sha256": "afd19e5e2a7866c209a63fe538244573c55bb1f899d828508bffa4bce11c62f7",
+      "bytes": 58949
+    },
+    {
+      "file": "producto/assets/recorte-94a-paradas.png",
+      "sha256": "d7de169a9c5fdfdb0e4b77991c61a35b354b28035b05d58a5e9b2f1064520e6f",
+      "bytes": 532209
+    },
+    {
+      "file": "producto/assets/recorte-94a-supuestos.png",
+      "sha256": "037691a464a73aabd8452b56ac0211f3bedd6ef5eb6ccb0c054452056e11e291",
+      "bytes": 50791
+    },
+    {
+      "file": "producto/assets/marca-logo.svg",
+      "sha256": "80159ef0dca840ab497b4df16b44f872d2f86e5333e58f19928b7d84c7fc00f8",
+      "bytes": 3774
+    },
+    {
+      "file": "producto/assets/marca-logo-inverse.svg",
+      "sha256": "b35b88bf9979aa67fe0cd9fe89cdbdf3a51e3260703a4cc967706c5250e663a7",
+      "bytes": 3774
+    },
+    {
+      "file": "producto/assets/marca-symbol.svg",
+      "sha256": "207003880319ae26d5f3386498ca59fc57b3591903aa765fce64444f77982151",
+      "bytes": 508
+    },
+    {
+      "file": "producto/assets/marca-symbol-mint.svg",
+      "sha256": "f7c4224a56662526572c6ce2c04f1f9c8414f078fa92dff0b096b877a94e9786",
+      "bytes": 508
+    },
+    {
+      "file": "producto/assets/marca-signature.svg",
+      "sha256": "87a1a904d6049eae802d794b9f85aa2d3d3db1fce9227650f2edf21bf697a7d1",
+      "bytes": 3727
+    },
+    {
+      "file": "producto/assets/marca-logo-2176.png",
+      "sha256": "a5848d1f254c557b3a76e3001fad541be50ef21457acf41719f196a099fc32d6",
+      "bytes": 55129
+    },
+    {
+      "file": "producto/assets/marca-logo-inverse-2176.png",
+      "sha256": "9c0fb3266bd018e26c5e20cb448b3063f7ea13ea0da2ef71b2a8ebebf9227095",
+      "bytes": 56892
+    },
+    {
+      "file": "producto/benchmarks-5d8745e/competition-route-battery.svg",
+      "sha256": "8de7e7c3fa95c3deade646e85132bda614a98065040c58b567e2066398926950",
+      "bytes": 130234
+    },
+    {
+      "file": "producto/benchmarks-5d8745e/competition-route-battery.png",
+      "sha256": "616f47b71752106ba4fe520dbaf71c010cfc194f30c37d181c4feded176e6aea",
+      "bytes": 160909
+    },
+    {
+      "file": "producto/benchmarks-5d8745e/llm-comparator-effect.svg",
+      "sha256": "b54320662ec4718387daa04f59014946b3d57866e70dec699f31ad3b2cd54c75",
+      "bytes": 82063
+    },
+    {
+      "file": "producto/benchmarks-5d8745e/llm-comparator-effect.png",
+      "sha256": "eb479e39c3b0ca9f025e712fc277d87a8f44155c48458594546388da4d6e3557",
+      "bytes": 101271
+    },
+    {
+      "file": "producto/benchmarks-5d8745e/llm-demo-200-customers.svg",
+      "sha256": "a6fcbaf640b84c8af4f5789a54b93f7437a1eaebe2e91c510cebae6d2264819f",
+      "bytes": 76626
+    },
+    {
+      "file": "producto/benchmarks-5d8745e/llm-demo-200-customers.png",
+      "sha256": "4d3d06d30d82dd8d668ca214b81365443d82306e177fec2c9b4b1d1d36716b3e",
+      "bytes": 105595
+    },
+    {
+      "file": "producto/benchmarks-5d8745e/llm-net-savings.svg",
+      "sha256": "0a56deef2debee4b1f5a0ff3b4b3b9bae19f274c871786ec253e58d5bd0ef380",
+      "bytes": 50008
+    },
+    {
+      "file": "producto/benchmarks-5d8745e/llm-net-savings.png",
+      "sha256": "408fe871d556a0abc4607fedce14126ef4c9ff5d6d049f864e997b37411349dc",
+      "bytes": 52965
+    },
+    {
+      "file": "producto/benchmarks-5d8745e/official-energy.svg",
+      "sha256": "c664a1c904a87af8a351864d2ae46b40187a118379218ca7098b7c51ba918b9f",
+      "bytes": 33694
+    },
+    {
+      "file": "producto/benchmarks-5d8745e/official-energy.png",
+      "sha256": "d8f4f449ba5f43c2380c1d9494a1d1e5be1b22384e9d72681adccaa03ea9a981",
+      "bytes": 36218
+    },
+    {
+      "file": "producto/benchmarks-5d8745e/official-time-breakdown.svg",
+      "sha256": "010866f529987c4bec8d28a2b8d19663a92d9276c4702951ef575202883581c4",
+      "bytes": 54602
+    },
+    {
+      "file": "producto/benchmarks-5d8745e/official-time-breakdown.png",
+      "sha256": "bddb3360e96c821a4017cc3aa26b6152ab84be475df8645aa6388081ac54e981",
+      "bytes": 51293
+    },
+    {
+      "file": "producto/benchmarks-5d8745e/scalability-coverage.svg",
+      "sha256": "c77c887bf9c89043ff07bf3ef39aee959704f51be28bf5805bfcd62d983104c9",
+      "bytes": 56216
+    },
+    {
+      "file": "producto/benchmarks-5d8745e/scalability-coverage.png",
+      "sha256": "bfb819c23f9067725bbc7f78e5b5504cb7b361e193b103036519bbc56b5b343f",
+      "bytes": 62228
+    },
+    {
+      "file": "producto/benchmarks-5d8745e/scalability-fleet.svg",
+      "sha256": "222f7e18323012f527d25e534bd07592afcfa696652017b414f3e392a039a180",
+      "bytes": 68901
+    },
+    {
+      "file": "producto/benchmarks-5d8745e/scalability-fleet.png",
+      "sha256": "a5f8245f57e139107817ac13b40c81af439cd2e62dad448900008b1b37a7953c",
+      "bytes": 97368
+    }
+  ]
+}

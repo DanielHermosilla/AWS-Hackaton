@@ -1,0 +1,101 @@
+{
+  "run_id": "6018e0f3-7d95-4ceb-93f2-baa9ba977807",
+  "status": "result_available",
+  "served_count": 20,
+  "total_visits": 20,
+  "total_energy_kwh": 14.862896927466371,
+  "phases": [
+    {
+      "name": "deliveries",
+      "sense": "maximize",
+      "status": "optimal",
+      "termination_condition": "witness_and_cardinality_bound",
+      "has_solution": true,
+      "proven_optimal": true,
+      "incumbent": 20,
+      "best_bound": 20,
+      "absolute_gap": 0,
+      "relative_gap": 0,
+      "runtime_seconds": 4.804367542001273,
+      "message": "",
+      "warm_start": "not_requested",
+      "incumbent_source": "provided_incumbent"
+    },
+    {
+      "name": "energy",
+      "sense": "minimize",
+      "status": "feasible",
+      "termination_condition": "timelimit",
+      "has_solution": true,
+      "proven_optimal": false,
+      "incumbent": 14.862896927466371,
+      "best_bound": 12.58485110246041,
+      "absolute_gap": 2.278045825005961,
+      "relative_gap": 0.15327064677385824,
+      "runtime_seconds": 5.2780944160003855,
+      "message": "",
+      "warm_start": "not_requested",
+      "incumbent_source": "solver"
+    }
+  ],
+  "runtime_seconds": {
+    "preparation": 0.19786725000085426,
+    "solver": 10.218811833001382,
+    "total": 136.04612270899815,
+    "validation": 69.90419562500028,
+    "initial_solution_validation": 9.209001291310415e-06,
+    "llm": 0,
+    "native_resolution_including_model": 10.218811833001382,
+    "native_total": 134.76036504199874,
+    "road_preprocessing": 272.55072116700103
+  },
+  "assumptions": [
+    "Los accesos rectos cortos son supuestos de acceso vehicular bidireccional, no calles OSM.",
+    "No se agregan rutas entre servicios: se preservan los arcos dirigidos de la red.",
+    "H cuenta calles, accesos y subdivisiones; una cota pequeña excluye recorridos.",
+    "El estimador distancia-only es determinista y no representa perfiles de regeneración.",
+    "La red representa el GraphML/descarga utilizado, sin verificar cierres viales actuales.",
+    "Primero se priorizan las entregas; después se reduce la energía con una tolerancia de 0.5 %.",
+    "El presupuesto de solver puede excederse por construcción, validación o sobrecostos de la biblioteca."
+  ],
+  "kpis": {
+    "feasible": true,
+    "total_deliveries": 20,
+    "served_deliveries": 20,
+    "net_battery_energy_kwh": 14.862896927466371,
+    "charged_to_battery_kwh": 0,
+    "distance_km": 74.31448463733186,
+    "charging_stops": 0,
+    "minimum_battery_kwh": 2.8800273554548754,
+    "grid_energy_kwh": null,
+    "operational_duration_seconds": null,
+    "time_saved_seconds": null,
+    "co2e_saved_kg": null,
+    "unavailable_reasons": {
+      "grid_energy_kwh": "El PDF no modela pérdidas ni energía del enchufe.",
+      "operational_duration_seconds": "H cuenta movimientos; no modela tiempo.",
+      "time_saved_seconds": "No se proporcionó una referencia comparable.",
+      "co2e_saved_kg": "Faltan referencia y factores de emisión documentados."
+    }
+  },
+  "validation": {
+    "feasible": true,
+    "violations": [],
+    "checks": {
+      "fleet": true,
+      "topology": true,
+      "deliveries": true,
+      "battery": true,
+      "charging": true,
+      "energy": true,
+      "expanded_roads": true
+    },
+    "scope": "Validación independiente sobre los arcos y la energía de la instancia; formulación por rutas completas sin H. No garantiza consumos reales ni una red vial no aportada."
+  },
+  "source": {
+    "path": "/Users/caballero/Documents/AWS-Hackaton/.local/final-convergence-20261016/B/results/road-competition-execution.json",
+    "sha256": "6e9617e61c1e3d55082c495d84ae16489aa898808e52f5bf480f806a76a82deb",
+    "commit": "94a4e1d9fbaab94756b731661a30afb588a03061"
+  },
+  "limits": "Ann Arbor; 20 clientes,60 cargadores,2 vehículos; capacidad útil supuesta24kWh,60% inicial,reserva2.4kWh,consumo supuesto0.2kWh/km;20/20,14.862896927466371kWh;sinAWS,energía no óptima,gap15.327%."
+}

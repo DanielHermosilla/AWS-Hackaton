@@ -1,0 +1,131 @@
+/* ZMD Mobility · sistema visual de los pitches HTML (reveal.js 5, lienzo 1600×900).
+   Marca aprobada (opción 44) + lenguaje del producto: rutas #1664ec/#8152d9, tarjetas de vehículo,
+   resumen tipo map-summary, radios 12–14 px y sombras suaves de webapp/plan.css. */
+:root {
+  --green:#08795f; --green-2:#0a8c6e; --ink:#19332c; --paper:#f5f6f1; --night:#14251f; --night-2:#1b3029;
+  --mint:#88e1bd; --white:#fff; --muted:#5b6b64; --muted-d:#9db3aa; --line:#d6ded8; --line-d:#2c4339;
+  --wash:#e7efe9; --amber:#d99a3d; --red:#c0504d;
+  --v1:#1664ec; --v2:#8152d9; --base:#263849; --charger:#62a58c;
+  --ui-ink:#192330; --ui-muted:#697581; --ui-line:#e0e5eb;
+  --font:-apple-system, BlinkMacSystemFont, "SF Pro Display", Inter, "Segoe UI", system-ui, sans-serif;
+  --ease:cubic-bezier(.22,1,.36,1);
+}
+* { -webkit-print-color-adjust:exact; print-color-adjust:exact; }
+.reveal-viewport { background:var(--paper); }
+.reveal { font-family:var(--font); color:var(--ink); font-size:24px; -webkit-font-smoothing:antialiased; }
+.reveal .slides { text-align:left; }
+.reveal .slides > section, .reveal .slides > section > section { padding:0; width:1600px; height:900px; box-sizing:border-box; }
+.reveal .progress { color:var(--green); height:3px; }
+.reveal section.night, .reveal section.night .ink { color:#fff; }
+.reveal :is(h1,h2,h3,p) { margin:0; font-family:var(--font); text-transform:none; text-shadow:none; }
+
+/* Posicionamiento editorial: coordenadas explícitas en el lienzo. */
+.abs { position:absolute; }
+.k { font-size:15px; font-weight:700; letter-spacing:.16em; text-transform:uppercase; color:var(--green); }
+.night .k { color:var(--mint); }
+.display { font-size:92px; line-height:.95; font-weight:700; letter-spacing:-.035em; }
+.h2 { font-size:58px; line-height:1.0; font-weight:700; letter-spacing:-.03em; }
+.h3 { font-size:30px; line-height:1.15; font-weight:650; letter-spacing:-.015em; }
+.lead { font-size:28px; line-height:1.35; color:var(--muted); letter-spacing:-.005em; }
+.night .lead { color:var(--muted-d); }
+.body { font-size:22px; line-height:1.45; color:var(--ink); }
+.night .body { color:#e5ece8; }
+.small { font-size:17px; line-height:1.45; color:var(--muted); }
+.night .small { color:var(--muted-d); }
+.mint { color:var(--mint); } .green { color:var(--green); } .muted { color:var(--muted); } .amber { color:#b97a1f; }
+.num { font-variant-numeric:tabular-nums; font-weight:700; letter-spacing:-.045em; line-height:.85; }
+.src { position:absolute; left:80px; top:830px; max-width:1180px; font-size:13px; line-height:1.4; color:var(--muted); }
+.night .src, .photo .src { color:var(--muted-d); }
+.folio { position:absolute; right:80px; top:848px; font-size:13px; color:var(--muted); letter-spacing:.02em; }
+.night .folio { color:var(--muted-d); }
+.logo { position:absolute; left:80px; top:64px; height:44px; }
+.rule { height:1px; background:var(--line); }
+.night .rule { background:var(--line-d); }
+
+/* Fotografía a sangre con velo para el texto. */
+.bleed { position:absolute; inset:0; background-size:cover; background-position:center; }
+img.bleed { inset:auto; top:0; left:0; width:1600px; height:900px; object-fit:cover; margin:0; max-width:none; max-height:none; border:0; }
+.veil-left { position:absolute; top:0; left:0; width:1600px; height:900px; background:linear-gradient(90deg, rgba(20,37,31,.94) 0%, rgba(20,37,31,.82) 38%, rgba(20,37,31,.2) 72%, rgba(20,37,31,.05) 100%); }
+.veil-bottom { position:absolute; top:0; left:0; width:1600px; height:900px; background:linear-gradient(0deg, rgba(20,37,31,.92) 0%, rgba(20,37,31,.35) 45%, rgba(20,37,31,0) 70%); }
+.credit { position:absolute; right:24px; top:860px; font-size:11px; color:rgba(255,255,255,.72); max-width:520px; text-align:right; }
+
+/* Componentes heredados del producto (plan.css). */
+.ui-card { background:#fff; border:1px solid var(--ui-line); border-radius:14px; box-shadow:0 8px 30px #172b4518; color:var(--ui-ink); font-family:var(--font); }
+.summary-pill { display:flex; gap:28px; padding:18px 26px; background:#fff; border:1px solid var(--ui-line); border-radius:14px; box-shadow:0 4px 24px #12314c14; white-space:nowrap; color:var(--ui-ink); }
+.summary-pill > div + div { border-left:1px solid #e8edf0; padding-left:28px; }
+.summary-pill strong { font-size:30px; letter-spacing:-.03em; font-weight:650; font-variant-numeric:tabular-nums; }
+.summary-pill strong span { font-size:17px; color:#7a8895; font-weight:450; letter-spacing:0; }
+.summary-pill small { display:block; font-size:13px; margin-top:3px; color:#6c7b88; }
+.vehicle-card { padding:20px 22px; width:330px; }
+.vehicle-card .vh { display:flex; align-items:center; gap:10px; font-size:18px; font-weight:650; }
+.vehicle-card .vdot { width:11px; height:11px; border-radius:50%; background:var(--route); }
+.vehicle-card .vm { font-size:13px; color:#75808d; margin-top:4px; }
+.battery-track { height:8px; border-radius:6px; background:#e9edf1; overflow:hidden; margin:12px 0 8px; }
+.battery-track span { display:block; height:100%; background:var(--route); border-radius:6px; width:60%; }
+.soc-row { display:flex; justify-content:space-between; font-size:14px; color:#677382; }
+.soc-row strong { color:#233346; font-weight:650; font-variant-numeric:tabular-nums; }
+.vehicle-stats { display:grid; grid-template-columns:repeat(3,1fr); margin-top:14px; }
+.vehicle-stats strong { display:block; font-size:20px; font-weight:650; letter-spacing:-.02em; font-variant-numeric:tabular-nums; }
+.vehicle-stats small { font-size:12px; color:#697989; }
+.vehicle-stats > div + div { border-left:1px solid #e4e9ee; padding-left:12px; }
+
+/* Capturas reales: marco del producto sin maqueta de portátil. */
+.shot { position:absolute; border-radius:14px; overflow:hidden; box-shadow:0 24px 70px #10241c33, 0 0 0 1px #0000000d; background:#fff; }
+.shot img { display:block; width:100%; height:100%; object-fit:cover; margin:0; max-width:none; max-height:none; border:0; }
+.zoom { position:absolute; border-radius:14px; overflow:hidden; box-shadow:0 30px 80px #10241c4d, 0 0 0 3px var(--green); background:#fff; }
+.zoom img { position:absolute; max-width:none; max-height:none; margin:0; }
+.tag { display:inline-flex; align-items:center; gap:8px; padding:6px 12px; border-radius:7px; font-size:14px; font-weight:600; background:#eef1f5; color:#5c6875; }
+.tag.real { background:#e3f2e9; color:#1d6846; }
+.tag.concept { background:#fff8e6; color:#73541b; }
+.callout { position:absolute; display:flex; gap:14px; align-items:flex-start; }
+.callout .n { flex:0 0 38px; height:38px; border-radius:50%; background:var(--green); color:#fff; font-weight:700; font-size:17px; display:grid; place-items:center; box-shadow:0 0 0 5px #08795f2a; }
+.callout .t { font-size:20px; line-height:1.35; }
+.callout .t b { display:block; font-size:22px; }
+
+/* Mapa SVG nativo. */
+.zmap { position:absolute; }
+.zmap svg { width:100%; height:100%; overflow:visible; }
+.zmap .map-bg { fill:#eef0ec; } .night .zmap .map-bg { fill:#18302a; }
+.zmap .street { fill:none; stroke-linecap:round; stroke-linejoin:round; }
+.zmap .street.s3 { stroke:#dde2dd; } .zmap .street.s2 { stroke:#d2d8d2; } .zmap .street.s1 { stroke:#fff; } .zmap .street.s0 { stroke:#fff; }
+.night .zmap .street.s3 { stroke:#22392f; } .night .zmap .street.s2 { stroke:#294236; } .night .zmap .street.s1, .night .zmap .street.s0 { stroke:#33503f; }
+.zmap .base-icon { fill:none; stroke:#fff; stroke-width:2.2; stroke-linejoin:round; } .night .zmap .base-icon { stroke:var(--night); }
+.zmap .junction { fill:#c9d3cd; } .night .zmap .junction { fill:#2a4038; }
+.zmap .charger { fill:#fff; stroke:var(--charger); stroke-width:1.6; } .night .zmap .charger { fill:#1b3029; stroke:#5e9c84; }
+.zmap .route { fill:none; stroke-width:4.5; stroke-linecap:round; stroke-linejoin:round; }
+.zmap .visit { stroke:#fff; stroke-width:2.5; } .night .zmap .visit { stroke:var(--night); }
+.zmap .visit-label { font:700 10px var(--font); fill:#fff; text-anchor:middle; dominant-baseline:central; }
+.zmap .base { fill:var(--base); stroke:#fff; stroke-width:3; } .night .zmap .base { fill:#fff; stroke:var(--night); }
+.zmap .car { fill:#fff; stroke-width:4; filter:drop-shadow(0 3px 6px #0005); }
+
+/* Gráficos dibujados en SVG/HTML a partir de los datos. */
+.chart text { font-family:var(--font); }
+.bars .row { display:grid; grid-template-columns:230px 1fr; align-items:center; gap:22px; margin-bottom:22px; }
+.bars .lbl { font-size:20px; font-weight:600; text-align:right; }
+.bars .track { position:relative; height:46px; }
+.bars .bar { position:absolute; left:0; top:0; height:100%; border-radius:0 8px 8px 0; display:flex; align-items:center; justify-content:flex-end; padding-right:14px; color:#fff; font-weight:700; font-size:20px; font-variant-numeric:tabular-nums; box-sizing:border-box; }
+.bars .bar.ref { background:#b9c6bf; color:var(--ink); }
+.bars .bar.zmd { background:var(--green); }
+
+/* Movimiento: estados iniciales solo cuando la animación está disponible. */
+html.motion .rise { opacity:0; transform:translateY(26px); }
+html.motion .fadein { opacity:0; }
+html.motion .reveal .slides section .fragment { transition:opacity .45s var(--ease), transform .45s var(--ease); }
+.reveal .slides section .fragment.up { transform:translateY(18px); }
+.reveal .slides section .fragment.up.visible { transform:none; }
+@media print { html.motion .rise, html.motion .fadein { opacity:1 !important; transform:none !important; } }
+
+.reveal b, .reveal strong { font-weight:700; }
+.reveal i, .reveal em { font-style:italic; }
+
+/* Lista de paradas (estilo de webapp/plan.css, escalado para proyectar). */
+.st-card { background:#f7f9fc; border:2px solid var(--green); border-radius:18px; box-shadow:0 24px 60px #10241c26; padding:22px 26px 0; height:100%; box-sizing:border-box; display:flex; flex-direction:column; color:#192330; overflow:hidden; }
+.st-head { display:flex; align-items:center; gap:12px; font-size:26px; font-weight:700; letter-spacing:-.02em; }
+.st-dot { width:11px; height:11px; border-radius:50%; background:#1664ec; }
+.st-meta { font-size:16px; color:#788593; margin:6px 0 10px; }
+.st-view { flex:1; overflow:hidden; -webkit-mask-image:linear-gradient(180deg,#000 78%,transparent); mask-image:linear-gradient(180deg,#000 78%,transparent); }
+.st-row { display:flex; align-items:center; gap:16px; padding:14px 4px; border-bottom:1px solid #e6ebf0; }
+.st-badge { flex:0 0 40px; height:40px; border-radius:10px; background:#edf1f6; color:#1664ec; font-size:16px; font-weight:650; display:grid; place-items:center; }
+.st-name { flex:1; font-size:19px; line-height:1.25; }
+.st-name small { display:block; font-size:14px; color:#788593; margin-top:3px; }
+.st-row > strong { font-size:19px; font-weight:650; font-variant-numeric:tabular-nums; color:#233346; }

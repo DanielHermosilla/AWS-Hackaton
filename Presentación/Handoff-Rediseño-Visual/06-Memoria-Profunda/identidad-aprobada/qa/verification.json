@@ -1,0 +1,35 @@
+{
+  "date": "2026-10-15",
+  "status": "passed",
+  "approvedConcept": 44,
+  "assetChecks": 161,
+  "browserChecks": 26,
+  "visualReview": {
+    "reviewer": "Codex",
+    "status": "passed",
+    "imagesOpened": [
+      {
+        "path": "qa/pdf-contact-sheet.png",
+        "sha256": "ed9775ce8be95b33a9d586a12af5aca75a1dba878595cc5fec3b3261403c792f"
+      },
+      {
+        "path": "qa/logo-uses.png",
+        "sha256": "e1bed7314f7bb78f95a1f968edada56e7a25ad14400469c1cd2b884c2d9c0488"
+      },
+      {
+        "path": "qa/preview-1440.png",
+        "sha256": "3dac9dbe776e1f79b346b7506a27ec8362c5d75e97f12af428229284ddc29ddf"
+      },
+      {
+        "path": "qa/preview-319.png",
+        "sha256": "d06063ee4577e2223cca001188e20cd93bd720ba9bda5d962acdcb0149c52a7f"
+      }
+    ],
+    "findings": "Firma, composición compacta y símbolo legibles en claro/oscuro y tamaños documentados; cuatro páginas del PDF sin cortes ni solapamientos; vista de escritorio y móvil sin desbordes."
+  },
+  "scope": "Preparación y ejemplos del paquete. La integración en el código de ZMD UI se encarga por separado.",
+  "sourceReports": [
+    "qa/asset-checks.json",
+    "qa/browser-checks.json"
+  ]
+}

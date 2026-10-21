@@ -1,0 +1,14 @@
+{
+  "presentations": "/Users/caballero/.codex/plugins/cache/openai-primary-runtime/presentations/26.1013.11914/skills/presentations",
+  "pptx": "/Users/caballero/.agents/skills/synced/pptx",
+  "apple-design": "/Users/caballero/.agents/skills/apple-design",
+  "zmd-apple-design": "/Users/caballero/Documents/AWS-Hackaton/.agents/skills/zmd-apple-design",
+  "zmd-project-context": "/Users/caballero/Documents/AWS-Hackaton/.agents/skills/zmd-project-context",
+  "zmd-map-ui": "/Users/caballero/Documents/AWS-Hackaton/.agents/skills/zmd-map-ui",
+  "zmd-logo-creator": "/Users/caballero/Documents/AWS-Hackaton/.agents/skills/zmd-logo-creator",
+  "impeccable": "/Users/caballero/.agents/skills/impeccable",
+  "imagegen": "/Users/caballero/.codex/skills/.system/imagegen",
+  "literature-review": "/Users/caballero/.codex/skills/literature-review",
+  "pdf": "/Users/caballero/.codex/plugins/cache/openai-primary-runtime/pdf/26.1013.11914/skills/pdf",
+  "copywriting": "/Users/caballero/.agents/skills/copywriting"
+}

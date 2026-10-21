@@ -1,0 +1,299 @@
+{
+  "files": [
+    {
+      "id": "T01",
+      "exists": true,
+      "sha_matches": true,
+      "format": "JPEG",
+      "size": [
+        1920,
+        1275
+      ],
+      "bytes": 484711
+    },
+    {
+      "id": "T02",
+      "exists": true,
+      "sha_matches": true,
+      "format": "JPEG",
+      "size": [
+        1920,
+        1278
+      ],
+      "bytes": 231728
+    },
+    {
+      "id": "T03",
+      "exists": true,
+      "sha_matches": true,
+      "format": "JPEG",
+      "size": [
+        1920,
+        1280
+      ],
+      "bytes": 393890
+    },
+    {
+      "id": "T04",
+      "exists": true,
+      "sha_matches": true,
+      "format": "JPEG",
+      "size": [
+        1920,
+        1278
+      ],
+      "bytes": 381103
+    },
+    {
+      "id": "T05",
+      "exists": true,
+      "sha_matches": true,
+      "format": "JPEG",
+      "size": [
+        1797,
+        933
+      ],
+      "bytes": 401956
+    },
+    {
+      "id": "T06",
+      "exists": true,
+      "sha_matches": true,
+      "format": "JPEG",
+      "size": [
+        1920,
+        1440
+      ],
+      "bytes": 651128
+    },
+    {
+      "id": "T07",
+      "exists": true,
+      "sha_matches": true,
+      "format": "JPEG",
+      "size": [
+        1920,
+        1440
+      ],
+      "bytes": 613890
+    },
+    {
+      "id": "T08",
+      "exists": true,
+      "sha_matches": true,
+      "format": "JPEG",
+      "size": [
+        1920,
+        1440
+      ],
+      "bytes": 800697
+    },
+    {
+      "id": "T09",
+      "exists": true,
+      "sha_matches": true,
+      "format": "JPEG",
+      "size": [
+        1920,
+        1396
+      ],
+      "bytes": 990801
+    },
+    {
+      "id": "T10",
+      "exists": true,
+      "sha_matches": true,
+      "format": "JPEG",
+      "size": [
+        1920,
+        1446
+      ],
+      "bytes": 898914
+    },
+    {
+      "id": "T11",
+      "exists": true,
+      "sha_matches": true,
+      "format": "JPEG",
+      "size": [
+        1920,
+        1277
+      ],
+      "bytes": 409854
+    },
+    {
+      "id": "T12",
+      "exists": true,
+      "sha_matches": true,
+      "format": "JPEG",
+      "size": [
+        1920,
+        1278
+      ],
+      "bytes": 296824
+    },
+    {
+      "id": "T13",
+      "exists": true,
+      "sha_matches": true,
+      "format": "JPEG",
+      "size": [
+        1920,
+        1281
+      ],
+      "bytes": 513281
+    },
+    {
+      "id": "G01",
+      "exists": true,
+      "sha_matches": true,
+      "format": "PNG",
+      "size": [
+        1672,
+        941
+      ],
+      "bytes": 2165906
+    },
+    {
+      "id": "G02",
+      "exists": true,
+      "sha_matches": true,
+      "format": "PNG",
+      "size": [
+        1672,
+        941
+      ],
+      "bytes": 1953003
+    },
+    {
+      "id": "G03",
+      "exists": true,
+      "sha_matches": true,
+      "format": "PNG",
+      "size": [
+        1672,
+        941
+      ],
+      "bytes": 2146183
+    }
+  ],
+  "asset_count": 16,
+  "real_photographs": 13,
+  "generated_selected": 2,
+  "generated_limited_variant": 1,
+  "all_file_checks_passed": true,
+  "local_readme_links": [
+    {
+      "target": "contacto-transporte.jpg",
+      "exists": true
+    },
+    {
+      "target": "contacto-generadas.jpg",
+      "exists": true
+    },
+    {
+      "target": "manifest.json",
+      "exists": true
+    },
+    {
+      "target": "PROMPTS-GENERACION.md",
+      "exists": true
+    },
+    {
+      "target": "assets/T01.jpg",
+      "exists": true
+    },
+    {
+      "target": "assets/T02.jpg",
+      "exists": true
+    },
+    {
+      "target": "assets/T03.jpg",
+      "exists": true
+    },
+    {
+      "target": "assets/T04.jpg",
+      "exists": true
+    },
+    {
+      "target": "assets/T05.jpg",
+      "exists": true
+    },
+    {
+      "target": "assets/T06.jpg",
+      "exists": true
+    },
+    {
+      "target": "assets/T07.jpg",
+      "exists": true
+    },
+    {
+      "target": "assets/T08.jpg",
+      "exists": true
+    },
+    {
+      "target": "assets/T09.jpg",
+      "exists": true
+    },
+    {
+      "target": "assets/T10.jpg",
+      "exists": true
+    },
+    {
+      "target": "assets/T11.jpg",
+      "exists": true
+    },
+    {
+      "target": "assets/T12.jpg",
+      "exists": true
+    },
+    {
+      "target": "assets/T13.jpg",
+      "exists": true
+    },
+    {
+      "target": "assets/G01-flota-al-amanecer-conceptual.png",
+      "exists": true
+    },
+    {
+      "target": "assets/G02-detalle-recarga-conceptual.png",
+      "exists": true
+    },
+    {
+      "target": "assets/G03-flota-deposito-sin-recarga-conceptual.png",
+      "exists": true
+    },
+    {
+      "target": "evidencia/chatgpt-investigacion.txt",
+      "exists": true
+    },
+    {
+      "target": "evidencia/commons-metadata.json",
+      "exists": true
+    },
+    {
+      "target": "evidencia/commons-metadata-gpt-selected.json",
+      "exists": true
+    },
+    {
+      "target": "evidencia/download-log.json",
+      "exists": true
+    },
+    {
+      "target": "evidencia/download-log-gpt-selected.json",
+      "exists": true
+    },
+    {
+      "target": "evidencia/chatgpt-generacion-completada.png",
+      "exists": true
+    },
+    {
+      "target": "evidencia/chatgpt-G03-deposito-sin-recarga.png",
+      "exists": true
+    }
+  ],
+  "all_local_links_exist": true,
+  "total_folder_bytes": 14385419,
+  "date": "2026-10-16",
+  "visual_review": "Contact sheets inspected; G01, G02, G03 inspected in ChatGPT image viewer. G03 has exactly2compact cars, depot and no charger/cable visible. G01 retained as superseded because depot charger conflicts with base model. T05 person means reference-only."
+}

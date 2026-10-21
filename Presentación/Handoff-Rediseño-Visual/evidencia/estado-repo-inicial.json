@@ -1,0 +1,28 @@
+{
+  "date": "2026-10-16T11:46:50.190467+00:00",
+  "checkout_status": {
+    "exit": 0,
+    "stdout": "## codex/webapp...origin/codex/webapp\n?? \"Presentaci\\303\\263n/\"",
+    "stderr": ""
+  },
+  "checkout_head": {
+    "exit": 0,
+    "stdout": "a372d03efc270b0ac23769e5d4334c2d3f4144ff",
+    "stderr": ""
+  },
+  "worktrees": {
+    "exit": 0,
+    "stdout": "worktree /Users/caballero/Documents/AWS-Hackaton\nHEAD a372d03efc270b0ac23769e5d4334c2d3f4144ff\nbranch refs/heads/codex/webapp\n\nworktree /Users/caballero/.codex/worktrees/5dcc/AWS-Hackaton\nHEAD be228a4a8c7df9e698f9f458255fc7f06fa6aee8\nbranch refs/heads/codex/final-integration-20261016\n\nworktree /Users/caballero/.codex/worktrees/7090/AWS-Hackaton\nHEAD 15ce5b701709841fccac551599bdd4a1e6620b9c\nbranch refs/heads/codex/final-qa-20261016\n\nworktree /Users/caballero/.codex/worktrees/features-review/AWS-Hackaton\nHEAD bc4609ea68c259ad5591aa9ab04bc915fc2da655\nbranch refs/heads/codex/features-implementation\n\nworktree /Users/caballero/.codex/worktrees/zmd-bedrock-history/AWS-Hackaton\nHEAD 51672fd6a06b316f27ec762193947da41b211efc\nbranch refs/heads/codex/bedrock-history\n\nworktree /Users/caballero/.codex/worktrees/zmd-feature-chargers/AWS-Hackaton\nHEAD e604f45ba2a1ad2d8844458297f0520e8b234c09\nbranch refs/heads/codex/feature-chargers\n\nworktree /Users/caballero/.codex/worktrees/zmd-feature-editor/AWS-Hackaton\nHEAD d7dca4835d9e97f44ce6e81b20188aa6f2bc6379\nbranch refs/heads/codex/feature-editor\n\nworktree /Users/caballero/.codex/worktrees/zmd-feature-summary/AWS-Hackaton\nHEAD 260e01a499f2afd1a980470566c3a8e326974099\nbranch refs/heads/codex/feature-summary\n\nworktree /Users/caballero/.codex/worktrees/zmd-historical-energy/AWS-Hackaton\nHEAD 2cef4c5a71d61fc8951b5310f08cac5299587069\nbranch refs/heads/codex/historical-energy\n\nworktree /Users/caballero/.codex/worktrees/zmd-history-panel/AWS-Hackaton\nHEAD b68805757a762d42cda3a6bdb0f9b9f0fa845b6b\nbranch refs/heads/codex/history-panel\n\nworktree /Users/caballero/.codex/worktrees/zmd-refine-engine/AWS-Hackaton\nHEAD b7da66243f659676b972d5d8f2496bd0ae2ff647\nbranch refs/heads/codex/refine-engine\n\nworktree /Users/caballero/.codex/worktrees/zmd-refine-experience/AWS-Hackaton\nHEAD 24107acc9c81c9131de181a48af76970d46ece66\nbranch refs/heads/codex/refine-experience\n\nworktree /Users/caballero/.codex/worktrees/zmd-refine-panel/AWS-Hackaton\nHEAD 59ec9f24e8ea383197cc0153a35bc20809923194\nbranch refs/heads/codex/refine-panel",
+    "stderr": ""
+  },
+  "remote_refs": {
+    "exit": 0,
+    "stdout": "5d8745e3faa90b9ae4aca541ad90f665c6974b3a\trefs/heads/main",
+    "stderr": ""
+  },
+  "local_main": {
+    "exit": 0,
+    "stdout": "94a4e1d9fbaab94756b731661a30afb588a03061",
+    "stderr": ""
+  }
+}

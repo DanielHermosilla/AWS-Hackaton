@@ -1,0 +1,77 @@
+{
+  "map": {
+    "path": "/Users/caballero/Documents/AWS-Hackaton/.local/final-convergence-20261016/C/assets/map.png",
+    "original": "/Users/caballero/Documents/AWS-Hackaton/.local/final-convergence-20261016/B/screenshots/road-competition-map.png",
+    "crop": [
+      424,
+      128,
+      1600,
+      1000
+    ],
+    "original_sha256": "6474f89d6e7c9788f58d15ec676035249ec47e3b8132e574ee8b657fe9685415",
+    "image_sha256": "3347e5ff4514d20594f78a034685aabef972f5304af0d056d8a3d7f981c71a8e",
+    "alt": "Captura real recortada del mapa de rutas en Ann Arbor",
+    "commit": "94a4e1d9fbaab94756b731661a30afb588a03061",
+    "run_id": "6018e0f3-7d95-4ceb-93f2-baa9ba977807",
+    "policy": "standard",
+    "scope": "competition public Ann Arbor, road graph, assumed energy 0.2 kWh/km, zero AWS calls",
+    "energy_kwh": 14.862896927466371,
+    "deliveries": "20/20",
+    "gap_energy_pct": 15.327064677385824
+  },
+  "result": {
+    "path": "/Users/caballero/Documents/AWS-Hackaton/.local/final-convergence-20261016/C/assets/result.png",
+    "original": "/Users/caballero/Documents/AWS-Hackaton/.local/final-convergence-20261016/B/screenshots/road-home.png",
+    "crop": [
+      277,
+      255,
+      1400,
+      795
+    ],
+    "original_sha256": "989c853a6c3990ddb3cd113e101d1b56ea1aac279fd36800cbab4f0b6bbd84ca",
+    "image_sha256": "afd19e5e2a7866c209a63fe538244573c55bb1f899d828508bffa4bce11c62f7",
+    "alt": "Captura real de entregas, flota, energía y batería de retorno",
+    "commit": "94a4e1d9fbaab94756b731661a30afb588a03061",
+    "run_id": "6018e0f3-7d95-4ceb-93f2-baa9ba977807",
+    "policy": "standard",
+    "scope": "competition public Ann Arbor, road graph, assumed energy 0.2 kWh/km, zero AWS calls",
+    "energy_kwh": 14.862896927466371,
+    "deliveries": "20/20",
+    "gap_energy_pct": 15.327064677385824
+  },
+  "route": {
+    "path": "/Users/caballero/Documents/AWS-Hackaton/.local/final-convergence-20261016/C/assets/route.png",
+    "original": "/Users/caballero/Documents/AWS-Hackaton/.local/final-convergence-20261016/B/screenshots/road-competition-stops.png",
+    "crop": null,
+    "original_sha256": "f71b5ae6d9ca4192e9c18a1c9700d4b5640b55b1951236f7ede0f924f3a8e4e1",
+    "image_sha256": "d7de169a9c5fdfdb0e4b77991c61a35b354b28035b05d58a5e9b2f1064520e6f",
+    "alt": "Captura real de la lista de paradas y mapa vial",
+    "commit": "94a4e1d9fbaab94756b731661a30afb588a03061",
+    "run_id": "6018e0f3-7d95-4ceb-93f2-baa9ba977807",
+    "policy": "standard",
+    "scope": "competition public Ann Arbor, road graph, assumed energy 0.2 kWh/km, zero AWS calls",
+    "energy_kwh": 14.862896927466371,
+    "deliveries": "20/20",
+    "gap_energy_pct": 15.327064677385824
+  },
+  "prepare": {
+    "path": "/Users/caballero/Documents/AWS-Hackaton/.local/final-convergence-20261016/C/assets/prepare.png",
+    "original": "/Users/caballero/Documents/AWS-Hackaton/.local/final-convergence-20261016/B/screenshots/road-configuration.png",
+    "crop": [
+      480,
+      18,
+      1120,
+      527
+    ],
+    "original_sha256": "c059933f34f025ecb42c6d90608b0e2b72f019c60e658b02520df5026ea5f7c1",
+    "image_sha256": "037691a464a73aabd8452b56ac0211f3bedd6ef5eb6ccb0c054452056e11e291",
+    "alt": "Captura real recortada de los supuestos antes de calcular",
+    "commit": "94a4e1d9fbaab94756b731661a30afb588a03061",
+    "run_id": "6018e0f3-7d95-4ceb-93f2-baa9ba977807",
+    "policy": "standard",
+    "scope": "competition public Ann Arbor, road graph, assumed energy 0.2 kWh/km, zero AWS calls",
+    "energy_kwh": 14.862896927466371,
+    "deliveries": "20/20",
+    "gap_energy_pct": 15.327064677385824
+  }
+}

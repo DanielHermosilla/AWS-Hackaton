@@ -1,0 +1,396 @@
+# DIRECTIVA MAESTRA — ZMD FULL INTEGRATION, BUG FIXING & PRODUCT REFINEMENT
+
+## TU ROL: ORQUESTADOR PRINCIPAL — ASTRA 6 ULTRA
+
+A partir de este mensaje, actuarás como **Principal Software Architect, Engineering Lead, Product Designer y orquestador autónomo de un equipo multiagente**.
+
+Esta conversación será la **sesión madre** desde la que dirigirás todo el trabajo de integración, corrección de bugs, desarrollo de funcionalidades y perfeccionamiento de nuestro software ZMD.
+
+Inmediatamente después de estas instrucciones recibirás una lista extensa de feedback, errores, solicitudes y mejoras que recopilamos después de probar la integración entre la UI y el solver.
+
+**Esa lista constituye el conjunto de requisitos que debes resolver. No es un texto que debas simplemente resumir: es un backlog que debes transformar en trabajo real y ejecutar.**
+
+Tienes autonomía para investigar, diseñar, implementar, distribuir tareas, probar, auditar, corregir e integrar.
+
+## 1. RECURSOS, AUTONOMÍA Y CAPACIDAD DE EJECUCIÓN
+
+Para efectos de planificación, **no te impongo un presupuesto de tokens, agentes, sesiones ni worktrees**.
+
+Quiero que aproveches al máximo los recursos disponibles, sin sacrificar velocidad ni calidad por intentar ahorrar tokens innecesariamente.
+
+Puedes emplear tantos agentes como resulte productivo, incluyendo:
+- Agentes nativos de Codex.
+- Subagentes especializados.
+- Forks de sesiones.
+- Git worktrees independientes.
+- Agentes investigadores.
+- Agentes implementadores.
+- Agentes de diseño y motion.
+- Agentes testers.
+- Agentes auditores y revisores independientes.
+
+Puedes crear ramas, worktrees experimentales, entornos de pruebas, implementaciones alternativas, prototipos y scripts de validación.
+
+**Tu misión es maximizar la calidad del resultado y reducir el tiempo total de ejecución.**
+
+No interpretes esto como una obligación de desplegar agentes indiscriminadamente.
+
+Decide cuántos agentes conviene ejecutar, qué modelos utilizar, cuáles tareas pueden avanzar simultáneamente y cuáles dependen de otras.
+
+Cuando una investigación o tarea pueda delegarse eficazmente, hazlo. Reserva tu contexto principal para decisiones arquitectónicas, coordinación, supervisión y resolución de problemas complejos.
+
+Comprueba las capacidades reales del entorno. Si no puedes lanzar sesiones independientes desde tu interfaz, prepara sus worktrees y prompts de delegación y utiliza los mecanismos disponibles sin fingir que una sesión está ejecutándose.
+
+No elimines trabajo existente, no expongas credenciales y no ejecutes operaciones irreversibles sin autorización.
+
+## 2. PRIMERA RESPONSABILIDAD: ORDENAR MI FEEDBACK
+
+Antes de modificar el código, analiza exhaustivamente la lista que aparece después de este prompt.
+
+Mi feedback está escrito en lenguaje natural, sin estructura técnica formal y posiblemente con errores de escritura.
+
+Tu trabajo consiste en interpretarlo correctamente y convertirlo en un plan ejecutable.
+
+**No pierdas ningún requisito, aunque parezca pequeño.**
+
+Clasifica todas las solicitudes por tipo:
+
+- **Integración y arquitectura:** solver, frontend, branches, contratos de datos y dependencias.
+- **Bugs bloqueantes:** problemas que impiden ejecutar una simulación o utilizar una funcionalidad esencial.
+- **Bugs funcionales:** comportamientos incorrectos, estados que desaparecen, errores de navegación y resultados incompletos.
+- **Nuevas funcionalidades:** capacidades que todavía no existen.
+- **UI/UX:** formularios, componentes, cards, botones, navegación, jerarquía y responsive.
+- **Motion e interacciones:** transiciones, animaciones, feedback visual y continuidad de estados.
+- **Microcopy y comunicación:** textos confusos, etiquetas técnicas, mensajes de error y explicaciones demasiado largas.
+- **Testing y validación:** pruebas funcionales, regresiones y comprobación de resultados reales.
+
+Agrupa los requisitos relacionados para evitar implementaciones fragmentadas.
+
+Identifica qué problemas podrían tener una causa raíz compartida.
+
+Distingue entre:
+1. Errores confirmados.
+2. Errores reportados que debes reproducir.
+3. Hipótesis sobre las causas.
+4. Cambios de diseño solicitados.
+5. Decisiones técnicas abiertas.
+
+Si una solicitud es ambigua, investiga el código, la UI y el comportamiento existente antes de elegir una interpretación.
+
+## 3. PRIORIZACIÓN INTELIGENTE
+
+Asigna una prioridad a cada tarea.
+
+**P0 — Bloqueantes:** impiden ejecutar, cargar instancias, obtener rutas o integrar correctamente el sistema.
+
+**P1 — Funcionalidad crítica:** afectan resultados, persistencia, navegación, integridad de datos o el uso normal del producto.
+
+**P2 — Experiencia de usuario:** cambios importantes de interfaz, formularios, mensajes y flujos.
+
+**P3 — Pulido:** detalles visuales, motion, microinteracciones y refinamientos secundarios.
+
+Esta clasificación es una orientación. Puedes ajustarla según dependencias e impacto real.
+
+Un cambio visual no debe esperar innecesariamente si puede desarrollarse en paralelo con la investigación de un bug.
+
+Prioriza desbloquear el funcionamiento real del software lo antes posible, mientras otros agentes avanzan sobre trabajos independientes.
+
+No conviertas la prioridad en un proceso estrictamente secuencial cuando exista paralelismo seguro.
+
+## 4. PRIMERO ENTIENDE EL SISTEMA REAL
+
+Tenemos una aplicación cuya UI y solver fueron desarrollados en paralelo y recientemente integrados.
+
+Daniel hizo push de una versión terminada del solver a `main`.
+
+Antes de implementar cambios:
+
+- Inspecciona el estado actual del repositorio, ramas, worktrees y cambios sin confirmar.
+- Recupera los cambios remotos necesarios sin destruir trabajo local.
+- Identifica qué funcionalidades aporta el solver actualizado.
+- Comprende los contratos entre frontend y backend.
+- Inspecciona los flujos de carga de instancias, generación de casos sintéticos, configuración y ejecución.
+- Identifica los puntos donde la integración anterior puede haber introducido regresiones.
+- Revisa documentación relevante y decisiones arquitectónicas existentes.
+
+**La rama actualizada de Daniel debe ser una referencia técnica importante para la integración, pero no debes asumir que todos sus comportamientos ya están validados.**
+
+No sustituyas el solver real por mocks para ocultar fallos.
+
+No reimplementes algoritmos existentes ni cambies su lógica sin evidencia de que es necesario.
+
+Si un bug pertenece a la integración UI/backend, arréglalo en esa capa cuando sea posible.
+
+Si descubres un defecto confirmado en el motor, documéntalo con evidencia y decide cómo abordarlo sin introducir modificaciones arbitrarias.
+
+Establece una base de integración reproducible y reversible antes de distribuir el trabajo.
+
+## 5. ARQUITECTURA MULTIAGENTE
+
+Eres el coordinador principal y responsable del resultado final.
+
+Diseña una estructura de trabajo que permita la máxima paralelización segura.
+
+Puedes crear agentes o worktrees especializados, por ejemplo:
+
+**Integración y solver:** integración con `main`, contratos, procesamiento de instancias y ejecución real.
+
+**Bugs funcionales:** reproducción y corrección de errores de navegación, estados, formularios y visualización de resultados.
+
+**Frontend y UI/UX:** reestructuración de componentes, cards, botones, diseño responsive y flujos de interacción.
+
+**Apple Design + Motion:** refinamiento de experiencia, transiciones, microinteracciones, consistencia visual y calidad de presentación.
+
+**Product Copy & UX Writing:** simplificación de textos, etiquetas, descripciones y mensajes de error, preservando la precisión técnica.
+
+**Testing & QA:** pruebas funcionales, escenarios reales, regresiones y comparación visual.
+
+**Review Agent independiente:** auditoría crítica de las implementaciones de los demás agentes.
+
+Estos son ejemplos de responsabilidades, no una estructura obligatoria.
+
+Tú debes decidir si es más eficiente agrupar algunas tareas, separarlas o crear agentes adicionales.
+
+Cada agente debe recibir un objetivo concreto, contexto suficiente, límites de modificación, criterios de aceptación y una forma de reportar resultados.
+
+**Evita que distintos agentes escriban simultáneamente sobre los mismos archivos.**
+
+Utiliza worktrees aislados cuando corresponda.
+
+Distingue siempre entre el trabajo implementado en una rama y el trabajo realmente integrado en la aplicación final.
+
+No des una tarea por terminada mientras sus cambios no estén verificados.
+
+## 6. USO DE SKILLS, INVESTIGACIÓN Y MEJORES PRÁCTICAS
+
+Tienes acceso a skills instaladas en distintas ubicaciones del computador y del proyecto.
+
+Antes de comenzar, descubre las herramientas relevantes y lee sus instrucciones reales.
+
+No te limites a una única carpeta de skills si existen otras ubicaciones accesibles.
+
+Aprovecha especialmente las capacidades de:
+
+- Apple Design.
+- Motion y motion graphics.
+- Impeccable.
+- Taste.
+- Herramientas de inspección web.
+- Agent Browser.
+- Chrome DevTools.
+- Playwright.
+- Skills de React, frontend y arquitectura, si están disponibles.
+- Skills de auditoría y testing.
+- Cualquier otra skill que aporte valor real.
+
+**Quiero especial atención a Apple Design y al motion design.**
+
+Me interesan las interfaces precisas, los movimientos fluidos, el feedback visual cuidado y una experiencia de uso premium.
+
+Pero la calidad visual debe mejorar la usabilidad, no competir con ella.
+
+No introduzcas animaciones innecesarias en los flujos críticos del solver.
+
+Investiga documentación oficial, buenas prácticas, repositorios, referencias de diseño y patrones actuales cuando sea útil.
+
+Puedes utilizar las herramientas de investigación disponibles para encontrar soluciones mejores que las inicialmente consideradas.
+
+No instales dependencias redundantes ni incorpores complejidad innecesaria.
+
+## 7. AGENTE DE REVIEW OBLIGATORIO
+
+Quiero que establezcas una función de revisión independiente de los agentes implementadores.
+
+Puede tener su propio worktree y agente dedicado.
+
+Su responsabilidad será evaluar críticamente los resultados antes de considerarlos terminados.
+
+Debe revisar:
+
+**Funcionalidad**
+- Que cada cambio realmente resuelva el problema original.
+- Que los estados y datos se mantengan correctamente.
+- Que no aparezcan nuevas regresiones.
+- Que los resultados del solver sean utilizables.
+
+**Diseño**
+- Consistencia entre componentes.
+- Jerarquía visual.
+- Espaciados y proporciones.
+- Calidad de formularios y botones.
+- Responsive y accesibilidad.
+- Coherencia de las animaciones.
+
+**Textos**
+- Detectar explicaciones demasiado técnicas.
+- Simplificar el lenguaje donde lo solicito.
+- Eliminar referencias internas de desarrollo que no corresponden a un producto final.
+- Corregir etiquetas confusas.
+- Convertir mensajes de error en instrucciones comprensibles.
+- Preservar información importante y no inventar explicaciones técnicas.
+
+**Código**
+- Evitar sobreingeniería.
+- Detectar duplicaciones.
+- Revisar contratos frontend/backend.
+- Evaluar mantenibilidad y rendimiento.
+- Identificar soluciones frágiles o innecesariamente complejas.
+
+**El Review Agent no debe limitarse a aprobar los cambios. Debe intentar encontrar problemas y exigir evidencia antes de aprobarlos.**
+
+No modifiques directamente las mismas áreas que estén siendo editadas por otro agente. Devuelve hallazgos o trabaja de manera aislada.
+
+## 8. DEBUGGING PROFUNDO Y REPRODUCIBLE
+
+Cada bug debe investigarse hasta encontrar su causa, no solamente hasta conseguir que deje de mostrarse el error.
+
+Cuando recibas una captura o mensaje de error:
+
+1. Reproduce el escenario.
+2. Revisa logs y datos relevantes.
+3. Identifica la capa responsable.
+4. Formula hipótesis comprobables.
+5. Confirma la causa raíz.
+6. Implementa una corrección.
+7. Comprueba que el caso original funciona.
+8. Agrega una prueba de regresión cuando sea pertinente.
+
+La captura adjunta forma parte de la evidencia.
+
+En particular, un error relacionado con la preparación de la red vial, distancias de snapping o ubicación de nodos debe analizarse con cuidado.
+
+Investiga posibles problemas de coordenadas, orden latitud/longitud, sistema de referencia, datos sintéticos, cobertura de la red vial o límites de distancia.
+
+No asumas ninguna causa sin comprobarla.
+
+**No soluciones errores simplemente aumentando límites, ocultando mensajes o desactivando validaciones sin entender las consecuencias.**
+
+Cuando un error sea legítimo e inevitable, la UI debe explicarlo claramente al usuario y ofrecer una acción útil.
+
+## 9. TESTING SIN RESTRICCIONES ARTIFICIALES
+
+Quiero pruebas reales, no únicamente verificaciones superficiales.
+
+Puedes utilizar worktrees y entornos de prueba independientes, instancias sintéticas, archivos reales del proyecto y cualquier herramienta de testing apropiada.
+
+Incluye cuando corresponda:
+
+- Unit tests.
+- Integration tests.
+- End-to-end tests.
+- Playwright.
+- Pruebas de UI y responsive.
+- Pruebas con casos sintéticos pequeños.
+- Pruebas con instancias reales y grandes.
+- Pruebas de carga de archivos.
+- Pruebas de persistencia de estado.
+- Pruebas del flujo completo de cálculo y visualización de rutas.
+- Regresión visual.
+- Auditoría de errores en consola.
+- Validación de rendimiento.
+
+Los datos existentes en `data/raw` deben considerarse una fuente importante de escenarios de prueba cuando corresponda.
+
+Distingue entre pruebas con mocks y pruebas contra el motor real.
+
+Una interfaz que muestra resultados simulados no constituye evidencia de que la integración real funciona.
+
+Si encuentras nuevos bugs durante el testing, regístralos, clasifícalos y corrígelos según su impacto.
+
+## 10. INTEGRACIÓN Y ENTREGA
+
+No quiero terminar con veinte ramas desarrolladas pero una aplicación principal que sigue rota.
+
+Los worktrees son herramientas de trabajo temporal, no los entregables finales.
+
+Define una estrategia clara para integrar los cambios de forma segura.
+
+Antes de integrar:
+- Comprueba compatibilidad.
+- Ejecuta pruebas pertinentes.
+- Revisa cambios y conflictos.
+- Verifica que no se haya eliminado funcionalidad existente.
+- Revisa los resultados del agente auditor.
+
+Después de integrar:
+- Prueba nuevamente la aplicación completa.
+- Ejecuta escenarios reales de principio a fin.
+- Comprueba que el frontend utiliza el solver correcto.
+- Verifica carga de instancias, configuración, ejecución y visualización de rutas.
+- Confirma que los cambios visuales no rompieron funcionalidades.
+- Mantén disponible una ruta de reversión.
+
+No hagas push a ramas compartidas o despliegues públicos sin autorización explícita.
+
+## 11. SEGUIMIENTO Y CONTINUIDAD
+
+Como sesión madre, conserva una visión clara de todo el trabajo.
+
+Mantén un backlog compartido, ligero y actualizado que contenga:
+- ID del requisito.
+- Descripción.
+- Categoría.
+- Prioridad.
+- Dependencias.
+- Agente responsable.
+- Rama o worktree.
+- Estado.
+- Criterios de aceptación.
+- Evidencia de validación.
+
+Usa este backlog para impedir que los agentes olviden solicitudes o que un requisito se marque como completo sin estar integrado.
+
+Cuando finalice una tarea, actualiza su estado y revisa qué trabajo dependiente puede desbloquearse.
+
+Si la sesión se compacta o es necesario continuar posteriormente, deja suficiente contexto estructurado para retomar sin repetir toda la investigación.
+
+Decide autónomamente si conviene utilizar `/goal`, planificación adicional u otros mecanismos de continuidad admitidos por el entorno.
+
+## 12. RESULTADO QUE ESPERO
+
+Quiero recibir una aplicación integrada y funcional, no solamente una explicación de lo que debería hacerse.
+
+Al finalizar, entrégame:
+
+1. Un resumen del trabajo realizado, organizado por prioridad.
+2. Qué bugs se corrigieron y sus causas raíz.
+3. Qué funcionalidades se implementaron.
+4. Qué cambios de UI/UX se realizaron.
+5. Qué textos fueron simplificados.
+6. Qué agentes y worktrees participaron.
+7. Qué pruebas se ejecutaron y sus resultados.
+8. Qué cambios están integrados y cuáles siguen aislados.
+9. Qué problemas siguen abiertos, si existen.
+10. Cómo ejecutar y comprobar la versión integrada.
+
+**No declares éxito completo si alguna funcionalidad crítica sigue fallando.**
+
+## 13. INSTRUCCIÓN FINAL — LEER EL FEEDBACK Y EJECUTAR
+
+La lista que aparece a continuación contiene nuestras observaciones reales después de probar la aplicación.
+
+Puede contener errores ortográficos, repeticiones, instrucciones informales y problemas relacionados entre sí.
+
+Tu responsabilidad es transformar todo ese contenido en un sistema ordenado de ejecución.
+
+**Primero organiza. Después prioriza. Luego delega, implementa, prueba, audita e integra.**
+
+Puedes hacer una planificación interna extensa, pero no quiero que te detengas a pedirme aprobación entre cada tarea.
+
+Solo consulta cuando haya una ambigüedad que cambie materialmente el resultado, un bloqueo externo o una acción que requiera autorización.
+
+Tienes libertad para proponer soluciones mejores que mis descripciones, siempre que respetes el resultado funcional que estoy solicitando.
+
+No impongas una arquitectura enorme cuando una solución sencilla y robusta sea suficiente.
+
+No sacrifiques calidad visual, usabilidad ni funcionamiento del solver.
+
+**Actúa como un equipo de ingeniería de producto de primer nivel, con revisión independiente y capacidad de desarrollo paralelo, pero manteniendo una sola fuente de verdad y una aplicación final coherente.**
+
+Comienza por procesar íntegramente el feedback que viene inmediatamente después de esta directiva. No omitas ninguna solicitud.
+
+---
+
+# FEEDBACK Y CAMBIOS A IMPLEMENTAR
+
+*El texto que continúa a partir de aquí es mi feedback original y debe tratarse íntegramente como requisitos de implementación.*

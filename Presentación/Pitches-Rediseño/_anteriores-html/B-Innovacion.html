@@ -1,0 +1,200 @@
+<!doctype html>
+<html lang="es">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>ZMD Mobility · B · Innovación</title>
+<link rel="icon" href="assets/brand/symbol.svg">
+<link rel="stylesheet" href="vendor/reveal/reset.css">
+<link rel="stylesheet" href="vendor/reveal/reveal.css">
+<link rel="stylesheet" href="shared/deck.css?v=2">
+<style>
+  .mono { font-family:"SF Mono", Menlo, Consolas, monospace; }
+  .tl-row { display:grid; grid-template-columns:150px 1fr; gap:26px; padding:22px 0; border-top:1px solid var(--line-d); }
+  .chip { display:inline-block; padding:4px 10px; border-radius:6px; background:#22392f; color:var(--mint); font-size:17px; }
+  .chip.old { background:transparent; color:var(--muted-d); text-decoration:line-through; }
+</style>
+</head>
+<body>
+<div class="reveal"><div class="slides">
+
+<!-- B1 · Portada: la red como obra -->
+<section data-background-color="#14251f" class="night">
+  <div class="zmap fadein" data-map='{"junction":true,"routes":true,"draw":true,"drawMs":3600,"chargers":true,"r":8}' style="left:640px;top:40px;width:960px;height:820px"></div>
+  <img class="logo fadein" src="assets/brand/logo-inverse.svg" alt="ZMD Mobility">
+  <h1 class="abs display rise" data-d=".2" style="left:80px;top:250px;width:820px;color:#fff;font-size:84px">Buscar.<br>Verificar.<br>Aprender a buscar.</h1>
+  <p class="abs lead rise" data-d=".45" style="left:84px;top:575px;width:620px;color:var(--mint);font-size:25px">Optimización exacta, heurísticas y un controlador LLM acotado en Amazon Bedrock para rutas de vehículos eléctricos.</p>
+  <p class="abs rise" data-d=".6" style="left:84px;top:770px;font-size:19px;color:#fff">Grupo 13 · Desafío CASE · AWS Breaking Barriers Chile 2026</p>
+  <div class="src" style="left:860px;width:660px;top:850px">Rutas reales del run 6018e0f3 (main@94a4e1d) sobre una muestra de la red vial de Ann Arbor.</div>
+  <aside class="notes">B1 · 0:00–0:20. «Una flota eléctrica no solo necesita rutas cortas: necesita rutas que vuelvan con batería. Nuestro aporte es cómo buscamos esas rutas: un método exacto, heurísticas rápidas y un controlador de IA generativa en Amazon Bedrock que decide cómo buscar, sin tocar la física.»</aside>
+</section>
+
+<!-- B2 · Del mapa al problema -->
+<section data-background-color="#14251f" class="night">
+  <div class="abs k" style="left:80px;top:96px">Del mapa al problema</div>
+  <h2 class="abs h2 rise" style="left:80px;top:140px;width:1400px;color:#fff">De 106.746 cruces viales a 81 decisiones.</h2>
+  <div class="zmap fadein" data-map='{"junction":true,"junctionR":3.4,"routes":false,"chargers":false,"r":0.01}' style="left:60px;top:300px;width:640px;height:460px"></div>
+  <div class="abs fadein" data-d=".6" style="left:720px;top:470px;font-size:64px;color:var(--mint)">→</div>
+  <div class="zmap fadein" data-d=".8" data-map='{"junction":false,"routes":false,"chargers":true,"visitColor":"#88e1bd","r":12}' style="left:860px;top:300px;width:640px;height:460px"></div>
+  <div class="abs small" style="left:80px;top:770px;width:600px">Red vial OSM: calles, sentidos y distancias (muestra de 900 cruces dibujada).</div>
+  <div class="abs small" style="left:880px;top:770px;width:640px">1 depósito, 20 locales y 60 cargadores, unidos por caminos mínimos precalculados (1,55 s en Competition).</div>
+  <div class="src">Fuente: resultados-presentacion.md (main@5d8745e): la red pasa de 106.746 nodos viales a 81 servicios. Coordenadas del caso Competition, Ann Arbor, Michigan.</div>
+  <div class="folio">ZMD Mobility · B · 02</div>
+  <aside class="notes">B2 · 0:20–0:50. «El mapa de Ann Arbor tiene más de cien mil cruces. Nuestro preprocesamiento calcula los caminos mínimos entre los 81 puntos que importan: depósito, locales y cargadores. Así el optimizador decide sobre 81 lugares, pero cada tramo conserva su calle real.»</aside>
+</section>
+
+<!-- B3 · Física innegociable -->
+<section data-background-color="#f5f6f1">
+  <div class="abs k" style="left:80px;top:96px">Restricciones duras</div>
+  <h2 class="abs h2 rise" style="left:80px;top:140px;width:520px">La física no se negocia.</h2>
+  <div class="abs" style="left:80px;top:330px;width:520px">
+    <div class="rise" data-d=".2" style="padding:16px 0;border-top:1px solid var(--line)"><b style="font-size:22px">Batería sobre la reserva</b><div class="small">en cada tramo, no solo al final</div></div>
+    <div class="rise" data-d=".3" style="padding:16px 0;border-top:1px solid var(--line)"><b style="font-size:22px">Retorno al depósito</b><div class="small">ambos vehículos salen y vuelven</div></div>
+    <div class="rise" data-d=".4" style="padding:16px 0;border-top:1px solid var(--line)"><b style="font-size:22px">Recarga compatible</b><div class="small">J1772 o CHAdeMO, solo si conviene</div></div>
+    <div class="rise" data-d=".5" style="padding:16px 0;border-top:1px solid var(--line);border-bottom:1px solid var(--line)"><b style="font-size:22px">Primero entregas, luego energía</b><div class="small">lexicográfico: nunca se cambia una entrega por kWh</div></div>
+  </div>
+  <div class="battery abs" data-vehicles="0" style="left:680px;top:110px;width:840px;height:640px"></div>
+  <div class="abs rise" data-d=".2" style="left:850px;top:140px;font-size:20px;font-weight:700">Sale con 14,4 kWh<div class="small">60 % de 24 kWh supuestos</div></div>
+  <div class="abs" style="left:1180px;top:640px;width:320px;text-align:right;font-size:22px;font-weight:700;color:#1664ec">↑ Vuelve con 2,88 kWh</div>
+  <div class="src">Vehículo 1 del run 6018e0f3 (main@94a4e1d), 17 entregas. Supuestos configurados: 24 kWh útiles, reserva 2,4 kWh, 0,2 kWh/km. Con un estimador solo-distancia la caída es lineal; con históricos eVED cada calle tiene su consumo.</div>
+  <div class="folio">ZMD Mobility · B · 03</div>
+  <aside class="notes">B3 · 0:50–1:20. «Estas son las reglas que ningún componente puede relajar: batería sobre la reserva en cada tramo, retorno al depósito, recarga compatible y un orden lexicográfico: primero entregas factibles, después energía. El gráfico es la batería real de un plan: baja de 14,4 a 2,88 kilowatt-hora sin cruzar la reserva.» Conectores: vehicle_connector_types J1772 y CHAdeMO en official-kpis.csv.</aside>
+</section>
+
+<!-- B4 · Arquitectura de responsabilidades -->
+<section data-background-color="#14251f" class="night">
+  <div class="abs k" style="left:80px;top:96px">El aporte técnico</div>
+  <h2 class="abs h2 rise" style="left:80px;top:140px;width:1440px;color:#fff;font-size:52px">Tres métodos con un reparto claro de responsabilidades.</h2>
+  <div class="abs" data-part="roles" style="left:80px;top:330px;width:1440px"></div>
+  <div class="src">Implementado en main: SCIP/PySCIPOpt «scip-routes», pricing, cortes, ALNS, búsqueda memética, LLMHead asíncrono con JSON acotado, validación y fallback. Bedrock: us.openai.gpt-5.6-luna, us-east-1, hasta dos consultas por corrida.</div>
+  <div class="folio">ZMD Mobility · B · 04</div>
+  <aside class="notes">B4 · 1:20–2:00. «El LLM propone: lee un resumen estructurado del estado de la búsqueda y elige estrategias de un menú permitido. Las heurísticas construyen y reparan rutas. Branch-Price-and-Cut genera rutas por pricing y entrega una cota inferior. Y un validador independiente revisa todo. El LLM no puede cambiar el problema ni certificar optimalidad.» Antecedentes: BPC para EVRP (Desaulniers et al. 2016), ALNS (Ropke & Pisinger 2006), control algorítmico (Adriaensen et al. 2022).</aside>
+</section>
+
+<!-- B5 · Una decisión real del LLM -->
+<section data-background-color="#14251f" class="night">
+  <div class="abs k" style="left:80px;top:96px">Una decisión real, paso a paso</div>
+  <h2 class="abs h2 rise" style="left:80px;top:140px;width:1440px;color:#fff;font-size:52px">El LLM cambió de estrategia dos veces en 46 segundos.</h2>
+  <div class="abs" style="left:80px;top:290px;width:860px">
+    <div class="tl-row rise" data-d=".2"><div><div class="num mint" style="font-size:40px">1.ª</div><div class="small">consulta · 4,1 s de inferencia</div></div><div><div class="body" style="font-size:21px"><b>Antes de buscar.</b> Detecta cuatro grupos de energía y ventanas superpuestas.</div><div style="margin-top:10px"><span class="chip old mono">none</span> → <span class="chip mono">window_waves</span> &nbsp;<span class="chip old mono">4 s</span> → <span class="chip mono">20 s</span></div></div></div>
+    <div class="tl-row rise" data-d=".45"><div><div class="num" style="font-size:40px;color:#fff">6,4 s</div><div class="small">del solver</div></div><div><div class="body" style="font-size:21px"><b>Primera cobertura total:</b> 120 de 120 clientes. Entregas probadas óptimas.</div></div></div>
+    <div class="tl-row rise" data-d=".7" style="border-bottom:1px solid var(--line-d)"><div><div class="num mint" style="font-size:40px">2.ª</div><div class="small">consulta · 6,3 s de inferencia</div></div><div><div class="body" style="font-size:21px"><b>Tras cubrir a todos.</b> La reconstrucción no mejoraba: pasa a búsqueda local eléctrica.</div><div style="margin-top:10px"><span class="chip old mono">window_waves</span> → <span class="chip mono">electric_local</span></div></div></div>
+  </div>
+  <div class="abs ui-card rise" data-d=".5" style="left:1010px;top:290px;width:510px;padding:26px 28px">
+    <div style="font-size:15px;font-weight:700;color:#5b6b64;letter-spacing:.1em">ENERGÍA FINAL, MISMOS 120 CLIENTES</div>
+    <div style="margin-top:16px;display:grid;grid-template-columns:150px 1fr 90px;row-gap:14px;align-items:center;font-size:17px">
+      <b style="color:#08795f">AWS</b><div style="height:22px;background:#08795f;border-radius:0 5px 5px 0" data-grow="94.1%"></div><b style="text-align:right">50,94</b>
+      <span>Base estándar</span><div style="height:22px;background:#b9c6bf;border-radius:0 5px 5px 0" data-grow="95.3%"></div><span style="text-align:right">51,61</span>
+      <span>Reglas locales</span><div style="height:22px;background:#b9c6bf;border-radius:0 5px 5px 0" data-grow="98.5%"></div><span style="text-align:right">53,37</span>
+      <span>Política fija</span><div style="height:22px;background:#b9c6bf;border-radius:0 5px 5px 0" data-grow="100%"></div><span style="text-align:right">54,16</span>
+    </div>
+    <div class="small" style="margin-top:18px;color:#5b6b64">kWh modelados · gap energético 30,3 % en AWS · tokens USD 0,021 por corrida</div>
+  </div>
+  <div class="abs tag concept" style="left:1010px;top:640px">Caso elegido después del experimento</div>
+  <div class="src">dispatch-n120-instance702, cohorte C (main@5d8745e), 45 s. Inferencia asíncrona: la búsqueda sigue mientras el modelo responde. Frente al mejor control local a posteriori: 0,661 kWh (1,28 %) menos. Ilustra una ventaja observada, no una ganancia típica.</div>
+  <div class="folio">ZMD Mobility · B · 05</div>
+  <aside class="notes">B5 · 2:00–2:40. «Este es un caso real de la campaña. Antes de buscar, el modelo en Bedrock vio cuatro grupos de energía con ventanas superpuestas y eligió una estrategia por oleadas de ventanas. Cuando ya había cubierto los 120 clientes, notó que la reconstrucción no mejoraba y pasó a una búsqueda local eléctrica. Terminó con menos energía que las otras políticas. Lo elegimos después de ver los resultados: muestra cómo decide, no una ganancia típica.» Fuente: resultados-presentacion.md, «Caso destacado». Explicaciones del modelo en el CSV llm-decisions.csv.</aside>
+</section>
+
+<!-- B6 · La cota -->
+<section data-background-color="#f5f6f1">
+  <div class="abs k" style="left:80px;top:96px">Saber cuánto falta</div>
+  <h2 class="abs h2 rise" style="left:80px;top:140px;width:1400px">La cota dice cuánto podría mejorar todavía el plan.</h2>
+  <div class="abs" style="left:80px;top:300px;width:1440px">
+    <div style="position:relative;height:40px;border-bottom:2px solid var(--line)">
+      <div style="position:absolute;left:-30px;width:60px;text-align:center;top:0;font-size:16px;color:var(--muted)">10 kWh</div><div style="position:absolute;left:210px;width:60px;text-align:center;top:0;font-size:16px;color:var(--muted)">11 kWh</div><div style="position:absolute;left:450px;width:60px;text-align:center;top:0;font-size:16px;color:var(--muted)">12 kWh</div><div style="position:absolute;left:690px;width:60px;text-align:center;top:0;font-size:16px;color:var(--muted)">13 kWh</div><div style="position:absolute;left:930px;width:60px;text-align:center;top:0;font-size:16px;color:var(--muted)">14 kWh</div><div style="position:absolute;left:1170px;width:60px;text-align:center;top:0;font-size:16px;color:var(--muted)">15 kWh</div><div style="position:absolute;left:1410px;width:60px;text-align:center;top:0;font-size:16px;color:var(--muted)">16 kWh</div>
+    </div>
+    <div class="rise" data-d=".2" style="font-size:20px;font-weight:700;margin:38px 0 10px">Run 6018e0f3 · 10 s de presupuesto <span class="muted" style="font-weight:400">· main@94a4e1d · consumo 0,2 kWh/km</span></div>
+    <div style="position:relative;height:150px">
+      <div style="position:absolute;left:620px;top:28px;height:54px;background:rgba(217,154,61,.22);border:2px dashed #d99a3d;border-radius:6px;box-sizing:border-box" data-grow="547px"></div>
+      <div style="position:absolute;left:614px;top:18px;width:12px;height:74px;background:var(--ink);border-radius:4px"></div>
+      <div style="position:absolute;left:1157px;top:14px;width:20px;height:82px;background:#1664ec;border-radius:5px"></div>
+      <div style="position:absolute;left:320px;top:24px;width:280px;text-align:right;font-size:19px"><b>Cota 12,58</b><br><span class="muted">ningún plan puede gastar menos</span></div>
+      <div style="position:absolute;left:1191px;top:24px;width:260px;font-size:19px;color:#1664ec"><b>Plan 14,86</b><br><span class="muted">factible y verificado</span></div>
+      <div style="position:absolute;left:620px;width:547px;top:100px;text-align:center;font-size:24px;font-weight:700;color:#b97a1f">gap 15,3 % · aún por cerrar</div>
+    </div>
+    <div class="rise" data-d=".5" style="font-size:20px;font-weight:700;margin:26px 0 10px">Competition · campaña publicada <span class="muted" style="font-weight:400">· main@5d8745e · 0,157 kWh/km</span></div>
+    <div style="position:relative;height:120px">
+      <div style="position:absolute;left:122px;top:18px;width:12px;height:74px;background:var(--ink);border-radius:4px"></div>
+      <div style="position:absolute;left:130px;top:14px;width:20px;height:82px;background:var(--green);border-radius:5px"></div>
+      <div style="position:absolute;left:174px;top:24px;width:700px;font-size:19px;color:var(--green)"><b style="font-size:24px">Plan 10,56 · gap 0,23 %</b><br><span class="muted">la cota casi toca al plan: prácticamente probado</span></div>
+    </div>
+  </div>
+  <div class="src">Escala común de 10 a 16 kWh. Gap = (plan − cota) / plan. En 6018e0f3 las entregas están probadas óptimas (20/20) y la energía cerró por tiempo. Los dos resultados usan consumos supuestos distintos (0,2 y 0,157 kWh/km).</div>
+  <div class="folio">ZMD Mobility · B · 06</div>
+  <aside class="notes">B6 · 2:40–3:10. «Un plan sin cota es una apuesta. El método exacto calcula un límite inferior: ningún plan puede gastar menos. En la ejecución guardada de diez segundos, el plan quedó 15 % sobre la cota. En la campaña publicada de Competition, el margen es 0,23 %: prácticamente probado.» Cifras: summary.json 6018e0f3 (incumbent 14,862897; bound 12,584851); official-kpis.csv (gap 0,227 %).</aside>
+</section>
+
+<!-- B7 · Evidencia honesta -->
+<section data-background-color="#f5f6f1">
+  <div class="abs k" style="left:80px;top:96px">Evidencia, incluidas las pérdidas</div>
+  <h2 class="abs h2 rise" style="left:80px;top:140px;width:1440px;font-size:52px">AWS mejora una política fija. Frente a reglas fuertes, aún no.</h2>
+  <div class="abs" data-part="comparator" style="left:60px;top:320px;width:960px"></div>
+  <div class="abs" style="left:1100px;top:320px;width:420px">
+    <div class="num count green" data-to="16" style="font-size:96px">16</div><div class="small" style="margin-bottom:22px">de 16 corridas aceptaron cambios del LLM; 0 recurrieron al respaldo</div>
+    <div class="num count" data-to="11" style="font-size:96px">11</div><div class="small">de 16 instancias con menos energía que la política fija; 4 con más</div>
+  </div>
+  <div class="src">Cohorte C (main@5d8745e): 16 instancias sintéticas de 40 a 200 clientes, dos familias diseñadas para favorecer la selección de heurísticas, cinco políticas, 45 s. Δ kWh medio con mismos clientes; positivo favorece AWS.</div>
+  <div class="folio">ZMD Mobility · B · 07</div>
+  <aside class="notes">B7 · 3:10–3:45. «Mostramos el resultado completo. Frente a la base y a una política fija, el controlador AWS ahorra energía en promedio. Frente a reglas locales fuertes, todavía no: empata o pierde por poco. Esto es lo que nos dice el siguiente experimento: no basta con un LLM; hay que darle mejores opciones y medir frente al mejor control.» Fuente: resultados-presentacion.md, tabla «AWS contra». No decir «la IA siempre gana».</aside>
+</section>
+
+<!-- B8 · Escala -->
+<section data-background-color="#f5f6f1">
+  <div class="abs k" style="left:80px;top:96px">Escalabilidad</div>
+  <h2 class="abs h2 rise" style="left:80px;top:140px;width:560px">Con más clientes, la estrategia importa.</h2>
+  <p class="abs lead rise" data-d=".25" style="left:80px;top:420px;width:520px;font-size:24px">En la familia más difícil, la base estándar pierde cobertura desde 120 clientes. El controlador AWS mantiene el 100 %, igual que la política fija y las reglas.</p>
+  <div class="abs fadein" data-d=".2" data-part="coverage" style="left:660px;top:150px;width:860px"></div>
+  <div class="src">Familia «crossed» (ventanas cruzadas), cohorte C, main@5d8745e: dos instancias por tamaño, 45 s. Promedio de entregas cumplidas. En la familia «dispatch» todas las políticas cumplen 100 % hasta 200 clientes.</div>
+  <div class="folio">ZMD Mobility · B · 08</div>
+  <aside class="notes">B8 · 3:45–4:10. «Al crecer el problema, elegir bien la estrategia se vuelve decisivo. Con 200 clientes y ventanas cruzadas, la base estándar cubre 69 %; el controlador AWS mantiene el 100 %. Las políticas fija y de reglas también lo logran, así que la lección es la robustez, no la superioridad.» Fuente: scalability.csv.</aside>
+</section>
+
+<!-- B9 · Contribución defendible -->
+<section data-background-color="#f5f6f1">
+  <div class="abs k" style="left:80px;top:96px">Antecedentes y aporte</div>
+  <h2 class="abs h2 rise" style="left:80px;top:140px;width:1400px">No inventamos los métodos. Los combinamos con control y verificación.</h2>
+  <div class="abs" style="left:80px;top:330px;width:660px">
+    <div class="k muted" style="color:var(--muted)">Lo que tomamos de la literatura</div>
+    <div class="rise" data-d=".2" style="padding:16px 0;border-bottom:1px solid var(--line)"><b style="font-size:21px">Branch-Price-and-Cut para EVRP</b><div class="small">Desaulniers et al., 2016</div></div>
+    <div class="rise" data-d=".3" style="padding:16px 0;border-bottom:1px solid var(--line)"><b style="font-size:21px">ALNS</b><div class="small">Ropke &amp; Pisinger, 2006</div></div>
+    <div class="rise" data-d=".4" style="padding:16px 0;border-bottom:1px solid var(--line)"><b style="font-size:21px">Control algorítmico dinámico</b><div class="small">Adriaensen et al., 2022</div></div>
+    <div class="rise" data-d=".5" style="padding:16px 0;border-bottom:1px solid var(--line)"><b style="font-size:21px">LLM para diseñar heurísticas</b><div class="small">Ye et al., 2024</div></div>
+  </div>
+  <div class="abs rise" data-d=".4" style="left:840px;top:330px;width:680px;background:#19332c;color:#fff;border-radius:16px;padding:40px 44px;box-sizing:border-box;height:420px">
+    <div class="k" style="color:var(--mint)">Lo que aporta ZMD</div>
+    <div style="font-size:30px;font-weight:700;line-height:1.2;margin:16px 0 22px;letter-spacing:-.02em">Un controlador LLM acotado dentro de un motor exacto, con validación independiente y respaldo.</div>
+    <div style="font-size:19px;line-height:1.5;color:#d7e3dd">Aplicado a rutas eléctricas con recarga y retorno, trazable de la decisión del modelo al plan verificado, y llevado a una herramienta para operadores.</div>
+  </div>
+  <div class="src">DOIs: 10.1287/opre.2016.1535 · 10.1287/trsc.1050.0135 · 10.1613/jair.1.13922 · arXiv 2402.01145. Revisión completa en INVESTIGACION-ACADEMICA.md. No afirmamos ser los primeros.</div>
+  <div class="folio">ZMD Mobility · B · 09</div>
+  <aside class="notes">B9 · 4:10–4:35. «No inventamos Branch-Price-and-Cut, ALNS ni el control de algoritmos; tampoco la idea de usar LLM para heurísticas. Nuestro aporte es la combinación acotada: un LLM que elige estrategias dentro de un motor exacto, con validación y respaldo, aplicado a rutas eléctricas y llevado a una herramienta.» Pregunta probable: ¿qué pasa si Bedrock falla? Respuesta: fallback a la política base; 0/16 fallbacks en C.</aside>
+</section>
+
+<!-- B10 · Cierre -->
+<section data-background-color="#14251f" class="night">
+  <div class="zmap" data-map='{"routes":true,"draw":true,"drawMs":3000,"chargers":true,"junction":true,"r":8}' style="left:780px;top:60px;width:780px;height:760px"></div>
+  <img class="logo" src="assets/brand/logo-inverse.svg" alt="ZMD Mobility">
+  <div class="abs k" style="left:80px;top:230px">Siguiente experimento</div>
+  <h2 class="abs h2 rise" style="left:80px;top:275px;width:660px;color:#fff;font-size:56px">Darle mejores opciones al controlador y medirlo con una flota real.</h2>
+  <div class="abs" style="left:80px;top:520px;width:640px;font-size:21px;line-height:1.9;color:#fff">
+    <div class="rise" data-d=".3"><span class="mint">●</span>&nbsp; Superar a las reglas locales fuertes</div>
+    <div class="rise" data-d=".42"><span class="mint">●</span>&nbsp; Consumo por calle con históricos eVED</div>
+    <div class="rise" data-d=".54"><span class="mint">●</span>&nbsp; Piloto de medición con CASE y un operador</div>
+  </div>
+  <div class="abs" data-part="team" style="left:80px;top:745px;color:#fff"></div>
+  <aside class="notes">B10 · 4:35–5:00. «El siguiente paso técnico es claro: darle al controlador mejores opciones hasta superar a las reglas fuertes, usar consumo por calle con históricos y medirlo con una flota real junto a CASE. Somos Diego, Daniel y Lucas. Gracias.»</aside>
+</section>
+
+<section data-part="backups" data-deck="B"></section>
+
+</div></div>
+<script src="vendor/reveal/reveal.js"></script>
+<script src="vendor/reveal/plugin/notes/notes.js"></script>
+<script src="vendor/motion/motion-14.2.0.js"></script>
+<script src="shared/data.js?v=2"></script>
+<script src="shared/parts.js?v=2"></script>
+<script src="shared/deck.js?v=2"></script>
+<script>ZMD.init();</script>
+</body>
+</html>

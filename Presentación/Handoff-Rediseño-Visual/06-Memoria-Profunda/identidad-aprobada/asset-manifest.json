@@ -1,0 +1,496 @@
+{
+  "brand": "ZMD Mobility",
+  "version": "1.0.0",
+  "approvedConcept": 44,
+  "approvedBy": "Diego Caballero",
+  "date": "2026-10-15",
+  "symbolBodySha256": "184c5494d1e240deb30838464edd1a65523cf2cf60a7ca6d060646f881669833",
+  "fileCount": 97,
+  "files": [
+    {
+      "path": "README.md",
+      "bytes": 7147,
+      "sha256": "0b8e4ef07d028fc27bdf620f2948a94cd53853b7b3cb19076513e34388d98743"
+    },
+    {
+      "path": "brand-tokens.json",
+      "bytes": 1321,
+      "sha256": "94b05b13e5bbe475c2034ed2df5cbec2c970b91b4481789a8cbc4f993c2b4ee9"
+    },
+    {
+      "path": "icons/apple-touch-icon.png",
+      "bytes": 2585,
+      "sha256": "cc4f99e431e5a091494930b339a81be1971405da6b17458c76441cd77b8458ee"
+    },
+    {
+      "path": "icons/favicon-16.png",
+      "bytes": 573,
+      "sha256": "f2456ecbde1b135d33dbb473bdc1d1099adff4fd54caaf0952fac829fb19c077"
+    },
+    {
+      "path": "icons/favicon-32.png",
+      "bytes": 755,
+      "sha256": "5177d3f154d19f068e2eec5dc8b54f006b530e2b8b836f051802cc8764c4fe85"
+    },
+    {
+      "path": "icons/favicon-48.png",
+      "bytes": 803,
+      "sha256": "0cadc56a563c9c78b9d9cff5d818ed54608ea3e76761cfa4afc454b1384c7b3c"
+    },
+    {
+      "path": "icons/favicon.ico",
+      "bytes": 2185,
+      "sha256": "1bf067aedf7c80f692447e29e1fcc8db47a8e42221b533fb218c15df5540adff"
+    },
+    {
+      "path": "icons/favicon.svg",
+      "bytes": 609,
+      "sha256": "fd9570d4fb6de00d1cd835bba1ca5e97f2990d3c23b5b31e31b41ef271db951e"
+    },
+    {
+      "path": "icons/icon-192.png",
+      "bytes": 2881,
+      "sha256": "0d0a728dbdc569a7ecf08f0999a641a0fabd2f608d7815bdefc4be12373e5ab3"
+    },
+    {
+      "path": "icons/icon-512.png",
+      "bytes": 11475,
+      "sha256": "cfab0c220e32f814df0d8f6ee7809da77a4a09321abb88c5bbb80a13988e0423"
+    },
+    {
+      "path": "icons/icon-maskable-192.png",
+      "bytes": 2630,
+      "sha256": "f777f58686fe06c1e8176e2b37dc402a511befec48e4932ceef74881db3acd9f"
+    },
+    {
+      "path": "icons/icon-maskable-512.png",
+      "bytes": 10599,
+      "sha256": "63812558c4feb55616631f9c216320239d20da4b04293946ffd340132c777003"
+    },
+    {
+      "path": "index.html",
+      "bytes": 6650,
+      "sha256": "ba408d93bc861962501c475bad0a5a99ff12f93daeec0e24b1a3177d2b581191"
+    },
+    {
+      "path": "integration/HTML.md",
+      "bytes": 3163,
+      "sha256": "d4c6da37d33f30f93be290b33eb9646c12a21691cd4858f34308b930d2ed255b"
+    },
+    {
+      "path": "integration/brand-assets.js",
+      "bytes": 491,
+      "sha256": "4a443bd6d8e7fbd06728e1e5935fad3ec87c075b3114079b18f8d6bd908db574"
+    },
+    {
+      "path": "integration/brand.css",
+      "bytes": 757,
+      "sha256": "9f07a04f1f69a34c03693126291f28582a64d8ec5619cc95252473976c177c93"
+    },
+    {
+      "path": "integration/manifest-icons.json",
+      "bytes": 644,
+      "sha256": "e9f36636e77baa6bf63c89702b6ffcb2fdc2b5cf8c5fef4713cefa7c7ee2edb8"
+    },
+    {
+      "path": "pdf/zmd-mobility-artwork.pdf",
+      "bytes": 66083,
+      "sha256": "94d0b21a299700dae7c1e39b0e86ae2df786a4c71c7abd156ad43ac3746ba651"
+    },
+    {
+      "path": "png/app-icon-1024.png",
+      "bytes": 35119,
+      "sha256": "4042cf0a263d9fe3c5f038153b9eb86de269ab7dd639885492c9d518a5f75554"
+    },
+    {
+      "path": "png/logo-1088.png",
+      "bytes": 15642,
+      "sha256": "c831bae3e023a9d18bc3f632d8df1558061464a216a0d796cc7e6e17218e474b"
+    },
+    {
+      "path": "png/logo-2176.png",
+      "bytes": 55129,
+      "sha256": "a5848d1f254c557b3a76e3001fad541be50ef21457acf41719f196a099fc32d6"
+    },
+    {
+      "path": "png/logo-544.png",
+      "bytes": 7264,
+      "sha256": "0027263c6a07470508b12d01874d97e43f602a1983f0cd676b36f64352cbe869"
+    },
+    {
+      "path": "png/logo-black-1088.png",
+      "bytes": 12241,
+      "sha256": "7eaa46c579fef0dcb55c9ce006d59e6279d46058958a55481b7341feb09f5c48"
+    },
+    {
+      "path": "png/logo-black-2176.png",
+      "bytes": 36025,
+      "sha256": "424e6f6317266cf4959689f2e56df4eb938ee3f1ff954850a21692acc8ece2b2"
+    },
+    {
+      "path": "png/logo-black-544.png",
+      "bytes": 5725,
+      "sha256": "b80e78636383799df65ee81422ec6e1bc974cbff7750db7917c61e3c3995d16f"
+    },
+    {
+      "path": "png/logo-inverse-1088.png",
+      "bytes": 15520,
+      "sha256": "ac4a28eada8ab5f605d6bf79d2ef554422fadd55925046a5bd7129eddd5d0a68"
+    },
+    {
+      "path": "png/logo-inverse-2176.png",
+      "bytes": 56892,
+      "sha256": "9c0fb3266bd018e26c5e20cb448b3063f7ea13ea0da2ef71b2a8ebebf9227095"
+    },
+    {
+      "path": "png/logo-inverse-544.png",
+      "bytes": 7196,
+      "sha256": "39d4212d4386eddae137aa757b2f165bfd67b83241338d8575eb53b72214b506"
+    },
+    {
+      "path": "png/logo-white-1088.png",
+      "bytes": 12744,
+      "sha256": "c1ea6a57495ce2c7ec4c275696138b7b8124ec99c96f1a1a5f506135d5e5ecbb"
+    },
+    {
+      "path": "png/logo-white-2176.png",
+      "bytes": 36937,
+      "sha256": "8f68f6be09cc3f1c00847ecd0dabae7e206156f8ac73f61f7a7d563c0a1f91bc"
+    },
+    {
+      "path": "png/logo-white-544.png",
+      "bytes": 5909,
+      "sha256": "505f3299c1c5425d6bbf759ed0a8d9031f047fc79228749b1dd2720acb109102"
+    },
+    {
+      "path": "png/signature-1536.png",
+      "bytes": 39676,
+      "sha256": "3bcf7194ee816312e12e4f75ba0f33d08f491c90c9d8df48128f581a8d68ad48"
+    },
+    {
+      "path": "png/signature-768.png",
+      "bytes": 16302,
+      "sha256": "8dddca1207ea932f546d8a0dec7fa92b5852bd3ee3b38c28f7fe40d0942da548"
+    },
+    {
+      "path": "png/signature-black-1536.png",
+      "bytes": 30975,
+      "sha256": "e631be516e54bc8b8a9551442757c70718806a12617664906e91a23c2278b57e"
+    },
+    {
+      "path": "png/signature-black-768.png",
+      "bytes": 12595,
+      "sha256": "90a37bdfe914bb3227775be567bc209325871dc6e5ed311874256e5bce93ceba"
+    },
+    {
+      "path": "png/signature-inverse-1536.png",
+      "bytes": 39078,
+      "sha256": "4f12c0036e314015a7c35fb859976f48641e717bb000d722719c3f5f461abc71"
+    },
+    {
+      "path": "png/signature-inverse-768.png",
+      "bytes": 16029,
+      "sha256": "b6a0dac60ebd4d91dcaabc966388601459964de1c7b8fa334b1aa6a7c5aa91d2"
+    },
+    {
+      "path": "png/signature-white-1536.png",
+      "bytes": 29715,
+      "sha256": "5049e89259cf487c0cc274b9e849f436df5fccf8f6cfdfcd60e0ab5321c52aa2"
+    },
+    {
+      "path": "png/signature-white-768.png",
+      "bytes": 12902,
+      "sha256": "1af3e3138800843757261e88948998855eac9a29e1e30c89786a67df1b8295c0"
+    },
+    {
+      "path": "png/social-card-1200x630.png",
+      "bytes": 27854,
+      "sha256": "25d1960b35a3bc04687b5fd2febc3fcf092cbdbe28eda4a7ba714e9f4653da63"
+    },
+    {
+      "path": "png/symbol-1024.png",
+      "bytes": 20716,
+      "sha256": "b62ba039deb3a1f273bd7bd64c12d956c943d797a255585f278dd2c1bb7e3d31"
+    },
+    {
+      "path": "png/symbol-256.png",
+      "bytes": 3312,
+      "sha256": "3bb249fdea2fc2e841eb6bf04cea42cd2570719539be34ce3f78c7d4e338b4b4"
+    },
+    {
+      "path": "png/symbol-512.png",
+      "bytes": 8091,
+      "sha256": "157713d4e89383eeeb20c24279128888ac783384d08581f23e7a144bfc26ab49"
+    },
+    {
+      "path": "png/symbol-ink-1024.png",
+      "bytes": 20496,
+      "sha256": "d74843b07c051755bc4f1c6efa8396d1372de1058a5a0308f6dd8f340404094d"
+    },
+    {
+      "path": "png/symbol-ink-256.png",
+      "bytes": 3304,
+      "sha256": "d9f2d3f57d3a455257523843ea80fc822231b151fb9158e9df05f92571b806c5"
+    },
+    {
+      "path": "png/symbol-ink-512.png",
+      "bytes": 8109,
+      "sha256": "debec238efa199a2a5d94720c25cee45dad90cff5670c7798c93814b5f1b99fe"
+    },
+    {
+      "path": "png/symbol-mint-1024.png",
+      "bytes": 20823,
+      "sha256": "b85afd44b316762f3659e55b29c5af6a755b068e6ff7baf4dc4b2cac2a176d5f"
+    },
+    {
+      "path": "png/symbol-mint-256.png",
+      "bytes": 3347,
+      "sha256": "9dda4b21343898f7cc8e01a8865ab71d89d000b310b695982f2c0cfdd54d1d3a"
+    },
+    {
+      "path": "png/symbol-mint-512.png",
+      "bytes": 8229,
+      "sha256": "7a2f334fafe0b7eea7bcba591bf651258cd2f22d1db07e5e08b1455237c54138"
+    },
+    {
+      "path": "png/symbol-white-1024.png",
+      "bytes": 14526,
+      "sha256": "14607a23b1f57aa781b71dece6ca2620f53c658b98b695a83c5d0f5c2173b9d0"
+    },
+    {
+      "path": "png/symbol-white-256.png",
+      "bytes": 2753,
+      "sha256": "8bea8ec6671fbc64b6c8395263e086967dc600405e7ff53901f4524e3b71e4f5"
+    },
+    {
+      "path": "png/symbol-white-512.png",
+      "bytes": 6154,
+      "sha256": "011fe3f3c4a8a9d2c872dbfe253607c45156c3ddba66c3a187450f02b077000c"
+    },
+    {
+      "path": "preview.css",
+      "bytes": 5357,
+      "sha256": "19c8f7db3f62f01e4ffe3f2ad4cd80a166919da250274b7b909ac8adfb9437b6"
+    },
+    {
+      "path": "preview.js",
+      "bytes": 480,
+      "sha256": "0468e0e3fa6a97e4a821f0cba8210fc650b93b8f8004d1bfb8b073b6d0a7ea14"
+    },
+    {
+      "path": "qa/app-example-dark.png",
+      "bytes": 19151,
+      "sha256": "9beff3fb43eb629552dd98103361a49e6dc56e71468191b8d51b5ec395ff4fba"
+    },
+    {
+      "path": "qa/asset-checks.json",
+      "bytes": 21971,
+      "sha256": "19474a2231b07c00ff3a9b47d06d4f80fbe51d05944d29b58a250d5069e46cd4"
+    },
+    {
+      "path": "qa/browser-checks.json",
+      "bytes": 6449,
+      "sha256": "afc2d1dc9ea7ee1d15cd678fc04c28e03dcd557a5b0644c88a9fb53b1d47d30b"
+    },
+    {
+      "path": "qa/logo-uses.html",
+      "bytes": 55126,
+      "sha256": "ae975e55ad36a9322ced24086dec26bf7c73ec4163d20faf5a2b349b29876911"
+    },
+    {
+      "path": "qa/logo-uses.png",
+      "bytes": 65550,
+      "sha256": "e1bed7314f7bb78f95a1f968edada56e7a25ad14400469c1cd2b884c2d9c0488"
+    },
+    {
+      "path": "qa/pdf-contact-sheet.png",
+      "bytes": 90033,
+      "sha256": "ed9775ce8be95b33a9d586a12af5aca75a1dba878595cc5fec3b3261403c792f"
+    },
+    {
+      "path": "qa/pdf-page-1.png",
+      "bytes": 18234,
+      "sha256": "b7f8f59f33ea9908590d0eb1166f704130ee83af4a73307e80c9ad171c95331c"
+    },
+    {
+      "path": "qa/pdf-page-2.png",
+      "bytes": 17072,
+      "sha256": "3f26ca40ba36f65db3ca8c3e54969941e63a1caec4d1d4c449883a6e929e0db9"
+    },
+    {
+      "path": "qa/pdf-page-3.png",
+      "bytes": 19223,
+      "sha256": "e1fb8a18d155c449468a5628cb58b2e37d6e5c1e70d94b5fcf834758de4e05cc"
+    },
+    {
+      "path": "qa/pdf-page-4.png",
+      "bytes": 19612,
+      "sha256": "200f27491b7398dd31ffe0ef549e043e10d1a9cb9271535d07adbf9c540db3ed"
+    },
+    {
+      "path": "qa/preview-1440.png",
+      "bytes": 261021,
+      "sha256": "3dac9dbe776e1f79b346b7506a27ec8362c5d75e97f12af428229284ddc29ddf"
+    },
+    {
+      "path": "qa/preview-319.png",
+      "bytes": 218133,
+      "sha256": "d06063ee4577e2223cca001188e20cd93bd720ba9bda5d962acdcb0149c52a7f"
+    },
+    {
+      "path": "qa/preview-390.png",
+      "bytes": 213347,
+      "sha256": "fe9f923ce77f92ca779af493d1bd3c91c4b8748ecdd12122f28fcf86ab627cdf"
+    },
+    {
+      "path": "qa/preview-800.png",
+      "bytes": 227926,
+      "sha256": "5d2fe6247202ab5a609cbb0cccb4a917e84ab343759adc23f38c8816821a125e"
+    },
+    {
+      "path": "qa/verification.json",
+      "bytes": 1190,
+      "sha256": "50679cb65b72bb8c79f4926bcff3be9541205f7c9eefa521a213120475e142d7"
+    },
+    {
+      "path": "source/app-icon-maskable.svg",
+      "bytes": 605,
+      "sha256": "cbeb0c8c89f2fdbbc1a5e10a7213bcbe0b5662d4c3412e9948d04c882fa8185e"
+    },
+    {
+      "path": "source/app-icon.svg",
+      "bytes": 604,
+      "sha256": "a7a56cb3f58166e48f8469782af255ff7c407551211b43213f4029ac8f2a50a6"
+    },
+    {
+      "path": "source/approved-concept.json",
+      "bytes": 5459,
+      "sha256": "1c4db966d4ddc4d235e31a86c1401587b1ab4af73e3905a3b265f2ff8382f167"
+    },
+    {
+      "path": "source/artwork-print.html",
+      "bytes": 17508,
+      "sha256": "5a2dfd5370ef612bef6aab0c12ba1d9e3e8a5d1e835b8309b839e9e9e5d54986"
+    },
+    {
+      "path": "source/attribution.json",
+      "bytes": 1293,
+      "sha256": "301581014aa2912fb26bf01f2df0171320b8aeb398beb174f7a2bb2bc5b40ac2"
+    },
+    {
+      "path": "source/fonts/Manrope-variable.ttf",
+      "bytes": 164700,
+      "sha256": "3ae11c49db0455a3cc33e37d380f20fdb8c7f8b41dc07625c177e3d87a9d6ae6"
+    },
+    {
+      "path": "source/fonts/OFL.txt",
+      "bytes": 4387,
+      "sha256": "58172e0c0fac2cda8a37b348164bb55e44b0e69051e557e92b1d3f6910141f7b"
+    },
+    {
+      "path": "source/logo-text-editable.svg",
+      "bytes": 1008,
+      "sha256": "159600553c82a19c06478f8017f5f577ad5ebd1e6a72d8436cebdf679dd9feaa"
+    },
+    {
+      "path": "source/original/logo-dark.svg",
+      "bytes": 3741,
+      "sha256": "59ae2cb0c2985da3bb099fa722d310f7450da4505db948eb4eea9ce87639f7e9"
+    },
+    {
+      "path": "source/original/logo-light.svg",
+      "bytes": 3741,
+      "sha256": "e47510e1f44bd32134e5acd07db43bcf2f2c51ebc104f66ed6445f04437eecd6"
+    },
+    {
+      "path": "source/original/symbol.svg",
+      "bytes": 551,
+      "sha256": "45a1f803243520e752a9cfa0ab9645f8f8f08461c57394a31555440ab2253478"
+    },
+    {
+      "path": "source/signature-text-editable.svg",
+      "bytes": 993,
+      "sha256": "9bb0e20da2f98fb5e94a56b2dca6ec57a7f1e4792446339145194926a7434748"
+    },
+    {
+      "path": "source/social-card.svg",
+      "bytes": 3873,
+      "sha256": "485e63b80229c17cb22b8a4ee27aa666958e032097624e0808247003ec4adafc"
+    },
+    {
+      "path": "source/symbol-master.svg",
+      "bytes": 565,
+      "sha256": "68fedb8c3b33ff48f8c464287ce5d7870c544311d78e2a88906b2d9be1dea574"
+    },
+    {
+      "path": "svg/logo-black.svg",
+      "bytes": 3774,
+      "sha256": "d696c2b39148e05739477c8ff7493ccc21df981d1fccb7b8ebd548c571e144b3"
+    },
+    {
+      "path": "svg/logo-inverse.svg",
+      "bytes": 3774,
+      "sha256": "b35b88bf9979aa67fe0cd9fe89cdbdf3a51e3260703a4cc967706c5250e663a7"
+    },
+    {
+      "path": "svg/logo-white.svg",
+      "bytes": 3774,
+      "sha256": "3418878cd081262fb80e04a62668295dbaf7ad0c91b91bce98410d0000065f05"
+    },
+    {
+      "path": "svg/logo.svg",
+      "bytes": 3774,
+      "sha256": "80159ef0dca840ab497b4df16b44f872d2f86e5333e58f19928b7d84c7fc00f8"
+    },
+    {
+      "path": "svg/signature-black.svg",
+      "bytes": 3727,
+      "sha256": "0362d2b6b2b88956b1445134fe4c96dbdd71aeae2f7bd2e8133deb4ada2f58d5"
+    },
+    {
+      "path": "svg/signature-inverse.svg",
+      "bytes": 3727,
+      "sha256": "bce2012517225e0dbb3a59b8a19a3e7264000a6dfa1f0032e784ae2a6c410186"
+    },
+    {
+      "path": "svg/signature-white.svg",
+      "bytes": 3727,
+      "sha256": "df1fd46664133f68fa6bf2d428b57fae03131c1823b5533e2fe60c30739f14bf"
+    },
+    {
+      "path": "svg/signature.svg",
+      "bytes": 3727,
+      "sha256": "87a1a904d6049eae802d794b9f85aa2d3d3db1fce9227650f2edf21bf697a7d1"
+    },
+    {
+      "path": "svg/symbol-black.svg",
+      "bytes": 508,
+      "sha256": "3f6f33af72870bd25921f6741d201a6191323dc104e1ab118264d5b515f0c182"
+    },
+    {
+      "path": "svg/symbol-currentcolor.svg",
+      "bytes": 523,
+      "sha256": "0b2ef7a97f56515cd941fdb403281ce4c60f5efaaca6985d28a9b7ed4b832404"
+    },
+    {
+      "path": "svg/symbol-ink.svg",
+      "bytes": 508,
+      "sha256": "b70403a3b107aed044a2f7b96555487f42b0805cbbd55bc1ae4681ed40d6117c"
+    },
+    {
+      "path": "svg/symbol-mint.svg",
+      "bytes": 508,
+      "sha256": "f7c4224a56662526572c6ce2c04f1f9c8414f078fa92dff0b096b877a94e9786"
+    },
+    {
+      "path": "svg/symbol-white.svg",
+      "bytes": 508,
+      "sha256": "dec88ecf6da3ea83f5542d0adf3b2493ebdde85d35a3a15b6675ae8ca08976ec"
+    },
+    {
+      "path": "svg/symbol.svg",
+      "bytes": 508,
+      "sha256": "207003880319ae26d5f3386498ca59fc57b3591903aa765fce64444f77982151"
+    }
+  ]
+}

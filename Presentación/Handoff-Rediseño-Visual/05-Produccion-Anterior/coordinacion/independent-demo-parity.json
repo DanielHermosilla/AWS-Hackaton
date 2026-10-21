@@ -1,0 +1,18 @@
+{
+  "checked_at_utc": "2026-10-16T05:39:18.281794+00:00",
+  "base_commit": "94a4e1d9fbaab94756b731661a30afb588a03061",
+  "source": "/Users/caballero/Documents/AWS-Hackaton/.local/final-convergence-20261016/B/results/road-competition-execution.json",
+  "sha256": "6e9617e61c1e3d55082c495d84ae16489aa898808e52f5bf480f806a76a82deb",
+  "run_id": "6018e0f3-7d95-4ceb-93f2-baa9ba977807",
+  "checks": {
+    "kpis_projected_equal_native": true,
+    "phases_projected_equal_native": true,
+    "energy_projected_equal_native": true,
+    "route_energy_sum_equal_total": true,
+    "route_distance_sum_equal_native": true,
+    "delivery_ids_unique_and_counted": true,
+    "unknown_impacts_remain_null": true,
+    "energy_not_claimed_optimal": true
+  },
+  "scope": "Independent read-only arithmetic and projection review of a saved fresh run; no solver, AWS, or new physical validation executed. Native validator reports feasible; demo screenshot review is separate."
+}

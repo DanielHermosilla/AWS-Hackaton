@@ -1,0 +1,76 @@
+{
+  "scope": "Una instancia sintética por tamaño. A/B pareado. Sin prueba general de escalabilidad.",
+  "sources": [
+    {
+      "path": "/Users/daniel/AWS-Amazon/artifacts/benchmark-standard-vs-llm-n200/comparison/summary.json",
+      "sha256": "c0b6562a1830c0a00db6d6e5a92e7b6ba04435d5eae16f0f9042788286836492"
+    },
+    {
+      "path": "/Users/daniel/AWS-Amazon/artifacts/benchmark-standard-vs-llm/comparison/summary.json",
+      "sha256": "46a63f3330d2a362d3900ee1d72bb6e70e16cc6fa2d27e5ac5090224c2747e66"
+    },
+    {
+      "path": "/Users/daniel/AWS-Amazon/artifacts/benchmark-standard-vs-llm-n800/comparison/summary.json",
+      "sha256": "ac473aa23c4447909d7c16df190cdbef004a204dd529bdc917b7b2bec06f46cc"
+    }
+  ],
+  "results": [
+    {
+      "customers": 200,
+      "budget_seconds": 600,
+      "standard_deliveries": 200,
+      "llm_deliveries": 200,
+      "standard_coverage_percent": 100.0,
+      "llm_coverage_percent": 100.0,
+      "extra_deliveries": 0,
+      "extra_deliveries_percent": 0.0,
+      "unserved_reduction_percent": null,
+      "same_served_customers": true,
+      "energy_saved_percent_at_same_customers": 2.3304508972653903,
+      "standard_first_full_seconds": 16.318049708002945,
+      "llm_first_full_seconds": 21.33622558299976,
+      "llm_calls": 4,
+      "llm_applied": 4,
+      "generator_version": 3,
+      "code_sha256": "7c95330cffdf4708e67e06db73cfaff30c694acf91180fe6c0ce1c9f6ecd1f24"
+    },
+    {
+      "customers": 400,
+      "budget_seconds": 600,
+      "standard_deliveries": 400,
+      "llm_deliveries": 400,
+      "standard_coverage_percent": 100.0,
+      "llm_coverage_percent": 100.0,
+      "extra_deliveries": 0,
+      "extra_deliveries_percent": 0.0,
+      "unserved_reduction_percent": null,
+      "same_served_customers": true,
+      "energy_saved_percent_at_same_customers": 2.2686520661600262,
+      "standard_first_full_seconds": 184.54445483301242,
+      "llm_first_full_seconds": 98.53715691699472,
+      "llm_calls": 4,
+      "llm_applied": 4,
+      "generator_version": 2,
+      "code_sha256": "76cedf9ad0f62f1623e41f8888817cb67167e91e3e9ff6fcbd0e84b32e243ab5"
+    },
+    {
+      "customers": 800,
+      "budget_seconds": 600,
+      "standard_deliveries": 452,
+      "llm_deliveries": 586,
+      "standard_coverage_percent": 56.5,
+      "llm_coverage_percent": 73.25,
+      "extra_deliveries": 134,
+      "extra_deliveries_percent": 29.646017699115035,
+      "unserved_reduction_percent": 38.50574712643679,
+      "same_served_customers": false,
+      "energy_saved_percent_at_same_customers": null,
+      "standard_first_full_seconds": null,
+      "llm_first_full_seconds": null,
+      "llm_calls": 4,
+      "llm_applied": 4,
+      "generator_version": 3,
+      "code_sha256": "7c95330cffdf4708e67e06db73cfaff30c694acf91180fe6c0ce1c9f6ecd1f24"
+    }
+  ]
+}

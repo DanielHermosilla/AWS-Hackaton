@@ -1,0 +1,179 @@
+<!doctype html>
+<html lang="es">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>ZMD Mobility · C · Demo</title>
+<link rel="icon" href="assets/brand/symbol.svg">
+<link rel="stylesheet" href="vendor/reveal/reset.css">
+<link rel="stylesheet" href="vendor/reveal/reveal.css">
+<link rel="stylesheet" href="shared/deck.css?v=2">
+<style>
+  .step { position:absolute; left:80px; top:70px; display:flex; align-items:center; gap:16px; }
+  .step .sn { width:46px; height:46px; border-radius:12px; background:var(--green); color:#fff; font-weight:700; font-size:22px; display:grid; place-items:center; }
+  .step .st { font-size:15px; font-weight:700; letter-spacing:.16em; text-transform:uppercase; color:var(--green); }
+  .rail { position:absolute; left:80px; right:80px; top:858px; display:flex; gap:8px; }
+  .rail span { flex:1; height:4px; border-radius:3px; background:var(--line); }
+  .rail span.on { background:var(--green); }
+  .ring { position:absolute; border:3px solid var(--green); border-radius:12px; box-shadow:0 0 0 6px #08795f22; }
+</style>
+</head>
+<body>
+<div class="reveal"><div class="slides">
+
+<!-- C1 · Portada con el producto -->
+<section data-background-color="#14251f" class="night">
+  <div class="shot rise" data-d=".25" style="left:700px;top:110px;width:1100px;height:688px;border-radius:16px 0 0 16px"><img src="assets/product/ui-94a-paradas-y-mapa.png" alt="Captura real: plan de reparto con lista de paradas y mapa"></div>
+  <img class="logo fadein" src="assets/brand/logo-inverse.svg" alt="ZMD Mobility">
+  <h1 class="abs display rise" style="left:80px;top:290px;width:600px;color:#fff;font-size:88px">Del caso al plan, en una pantalla.</h1>
+  <p class="abs lead rise" data-d=".4" style="left:84px;top:590px;width:560px;color:var(--mint);font-size:24px">Un planificador de entregas para flotas eléctricas que muestra qué hará cada vehículo y con cuánta batería vuelve.</p>
+  <p class="abs rise" data-d=".55" style="left:84px;top:770px;font-size:19px;color:#fff">Grupo 13 · Desafío CASE · AWS Breaking Barriers Chile 2026</p>
+  <div class="src" style="left:720px;top:820px;width:800px">Captura real · main@94a4e1d · run 6018e0f3. Mapa © OpenStreetMap contributors, OpenMapTiles.</div>
+  <aside class="notes">C1 · 0:00–0:15. «Les vamos a mostrar ZMD Mobility funcionando: del caso de CASE a un plan que una jefa de flota puede revisar en una pantalla.»</aside>
+</section>
+
+<!-- C2 · La necesidad -->
+<section data-background-color="#f5f6f1">
+  <img class="bleed" src="assets/photos/T12.jpg" alt="" style="width:640px;object-position:60% 50%">
+  <div class="abs k" style="left:740px;top:120px">Antes de salir</div>
+  <h2 class="abs h2 rise" style="left:740px;top:165px;width:780px">Carla necesita tres respuestas, no una ecuación.</h2>
+  <div class="abs" style="left:740px;top:400px;width:780px">
+    <div class="rise" data-d=".25" style="display:flex;gap:26px;align-items:baseline;padding:18px 0;border-top:1px solid var(--line)"><span class="num green" style="font-size:44px">1</span><span style="font-size:28px;font-weight:650">¿Qué vehículo atiende cada entrega?</span></div>
+    <div class="rise" data-d=".4" style="display:flex;gap:26px;align-items:baseline;padding:18px 0;border-top:1px solid var(--line)"><span class="num green" style="font-size:44px">2</span><span style="font-size:28px;font-weight:650">¿En qué orden y por qué calles?</span></div>
+    <div class="rise" data-d=".55" style="display:flex;gap:26px;align-items:baseline;padding:18px 0;border-top:1px solid var(--line);border-bottom:1px solid var(--line)"><span class="num green" style="font-size:44px">3</span><span style="font-size:28px;font-weight:650">¿Con cuánta batería vuelve cada uno?</span></div>
+  </div>
+  <div class="src" style="left:740px;width:700px">Carla, jefa de flota del caso, es un personaje ilustrativo. Foto de contexto: flota eléctrica, Warwick · Peter J Dunn / University of Warwick, CC BY-SA 4.0; no corresponde a ZMD, CASE ni al escenario oficial.</div>
+  <div class="folio">ZMD Mobility · C · 02</div>
+  <aside class="notes">C2 · 0:15–0:40. «Carla —un personaje ilustrativo del caso— tiene dos Nissan Leaf al 60 % y veinte locales. Antes de salir necesita tres respuestas: qué vehículo atiende cada entrega, en qué orden, y con cuánta batería vuelve cada uno. La herramienta responde exactamente eso.»</aside>
+</section>
+
+<!-- C3 · Paso 1 Preparar -->
+<section data-background-color="#eef1ee">
+  <div class="step"><div class="sn">1</div><div class="st">Preparar el caso</div></div>
+  <h2 class="abs h2 rise" style="left:80px;top:150px;width:520px;font-size:50px">Los supuestos quedan a la vista.</h2>
+  <p class="abs lead rise" data-d=".2" style="left:80px;top:330px;width:500px;font-size:23px">Se carga el caso de la hackatón —1 depósito, 20 clientes, 60 cargadores— y la flota con sus supuestos editables.</p>
+  <div class="shot rise" data-d=".1" style="left:640px;top:90px;width:880px;height:550px"><img src="assets/product/ui-94a-historico-cargado.png" alt="Captura real: diálogo Calcular rutas con el caso Competition cargado"></div>
+  <div class="zoom rise" data-d=".5" data-src="assets/product/ui-94a-historico-cargado.png" data-crop="480,580,640,300" data-alt="Ampliación: flota y supuestos" style="left:80px;top:500px;width:520px;height:244px"></div>
+  <div class="abs small" style="left:80px;top:760px;width:520px">Ampliación: 2 vehículos · 60 % · 24 kWh útiles · reserva 2,4 kWh · 0,2 kWh/km (supuestos configurables)</div>
+  <div class="src" style="left:640px;top:660px;width:880px"><span class="tag real">Captura real · main@94a4e1d</span>&nbsp; El CSV aporta lugares, no calles; la red vial la pone el servidor.</div>
+  <div class="rail"><span class="on"></span><span></span><span></span><span></span><span></span></div>
+  <aside class="notes">C3 · 0:40–1:10. Demo: abrir «Cargar y calcular», elegir «Caso competition», «Cargar caso histórico». «Primero cargamos el caso. La herramienta muestra la flota y los supuestos: capacidad útil, reserva y consumo no son oficiales, así que quedan editables y visibles.» No calcular en vivo; usar el resultado guardado 6018e0f3.</aside>
+</section>
+
+<!-- C4 · Paso 2 Calcular -->
+<section data-background-color="#eef1ee">
+  <div class="step"><div class="sn">2</div><div class="st">Calcular</div></div>
+  <h2 class="abs h2 rise" style="left:80px;top:150px;width:560px;font-size:50px">Un clic. El motor busca, acota y verifica.</h2>
+  <div class="abs" style="left:80px;top:360px;width:520px">
+    <div class="rise" data-d=".2" style="padding:16px 0;border-top:1px solid var(--line)"><div class="num green" style="font-size:52px">10 s</div><div class="small">presupuesto del solver en esta ejecución</div></div>
+    <div class="rise" data-d=".35" style="padding:16px 0;border-top:1px solid var(--line)"><div class="num" style="font-size:52px">136 s</div><div class="small">petición completa, con validación vial; la red en frío tomó 273 s antes</div></div>
+    <div class="rise" data-d=".5" style="padding:16px 0;border-top:1px solid var(--line);border-bottom:1px solid var(--line)"><div class="num" style="font-size:52px">≈ 31 s</div><div class="small">desde CSV en la campaña publicada posterior (5d8745e)</div></div>
+  </div>
+  <div class="shot rise" data-d=".1" style="left:680px;top:90px;width:840px;height:525px"><img src="assets/product/ui-94a-configuracion.png" alt="Captura real: parámetros del motor y botón Calcular rutas"></div>
+  <div class="zoom rise" data-d=".6" data-src="assets/product/ui-94a-configuracion.png" data-crop="480,780,660,200" data-alt="Ampliación: presupuesto del solver, gap y botón Calcular rutas" style="left:760px;top:560px;width:700px;height:212px"></div>
+  <div class="src" style="left:680px;top:800px;width:840px"><span class="tag real">Captura real · main@94a4e1d</span>&nbsp; Tiempos del run 6018e0f3 informados por separado: no es «todo en 10 segundos».</div>
+  <div class="rail"><span class="on"></span><span class="on"></span><span></span><span></span><span></span></div>
+  <aside class="notes">C4 · 1:10–1:35. «Con un clic, el motor busca rutas, calcula la cota y verifica el resultado. En esta ejecución el solver tuvo diez segundos; la petición completa, con validación sobre calles reales, tardó más. En la campaña publicada después, el caso oficial va de CSV a ruta validada en unos 31 segundos.» Fuente: ui-94a-result-summary.json; official-kpis.csv.</aside>
+</section>
+
+<!-- C5 · Paso 3 Leer el plan -->
+<section data-background-color="#eef1ee">
+  <div class="shot fadein" style="left:0;top:0;width:1600px;height:900px;border-radius:0;box-shadow:none"><img src="assets/product/ui-94a-mapa-20-20.png" alt="Captura real: mapa con dos rutas y 20 entregas" style="object-position:left top"></div>
+  <div class="abs" style="left:0;top:0;width:1600px;height:900px;background:rgba(20,37,31,.35)"></div>
+  <div class="ring rise" data-d=".3" style="left:830px;top:140px;width:540px;height:110px"></div>
+  <div class="abs ui-card rise" data-d=".2" style="left:60px;top:60px;width:470px;padding:30px 32px">
+    <div style="display:flex;gap:14px;align-items:center"><div class="sn" style="width:42px;height:42px;border-radius:11px;background:#08795f;color:#fff;font-weight:700;font-size:20px;display:grid;place-items:center">3</div><div class="k">Leer el plan</div></div>
+    <div style="font-size:40px;font-weight:700;letter-spacing:-.03em;line-height:1.05;margin:18px 0 14px;color:#19332c">20 de 20 entregas, dos rutas, cero recargas.</div>
+    <div class="small">Arriba, el resumen; en el mapa, cada vehículo con su color y el orden de visita.</div>
+  </div>
+  <div class="abs" style="left:0;top:820px;width:1600px;height:80px;background:rgba(20,37,31,.82)"></div>
+  <div class="src" style="color:#fff;top:838px">Captura real · main@94a4e1d · run 6018e0f3 · 14,9 kWh modelados con 0,2 kWh/km supuestos, gap 15,3 %. Mapa © OpenStreetMap contributors, OpenMapTiles.</div>
+  <div class="rail" style="top:880px"><span class="on"></span><span class="on"></span><span class="on"></span><span></span><span></span></div>
+  <aside class="notes">C5 · 1:35–2:00. Demo: «Abrir plan». «El plan aparece de inmediato: veinte de veinte entregas, dos rutas y ninguna recarga necesaria. Cada vehículo tiene su color y cada número es el orden de visita.» Señalar el resumen superior.</aside>
+</section>
+
+<!-- C6 · Paso 4 Batería en movimiento -->
+<section data-background-color="#eef1ee">
+  <div class="step"><div class="sn">4</div><div class="st">Revisar la batería</div></div>
+  <div class="zmap" data-map='{"routes":true,"chargers":true,"labels":true,"journey":0,"link":"c6v1","journeyMs":8000,"r":11}' style="left:480px;top:40px;width:1080px;height:800px"></div>
+  <h2 class="abs h2 rise" style="left:80px;top:150px;width:400px;font-size:46px">La batería baja con cada entrega.</h2>
+  <div id="c6v1" class="ui-card vehicle-card abs rise" data-d=".3" style="left:80px;top:380px;--route:#1664ec">
+    <div class="vh"><span class="vdot"></span>Vehículo 1</div><div class="vm">Nissan Leaf 2013 · ruta azul</div>
+    <div class="battery-track"><span class="j-bar"></span></div>
+    <div class="soc-row"><span>Batería</span><strong><span class="j-soc">2,9</span> kWh</strong></div>
+    <div class="vehicle-stats"><div><strong class="j-del">17</strong><small>entregas</small></div><div><strong class="j-km">57,6</strong><small>km</small></div><div><strong>0</strong><small>recargas</small></div></div>
+  </div>
+  <div class="abs rise" data-d=".5" style="left:80px;top:610px;width:360px;font-size:19px;line-height:1.45">Llega al depósito con <b style="color:#1664ec">2,88 kWh</b>, sobre la reserva de 2,4. El vehículo 2 vuelve con 11,1 kWh.</div>
+  <div class="src" style="left:480px;width:900px">Recreación animada desde la geometría y la batería del run 6018e0f3 (main@94a4e1d), con el estilo de tarjeta de la aplicación. No es un cálculo en vivo.</div>
+  <div class="rail"><span class="on"></span><span class="on"></span><span class="on"></span><span class="on"></span><span></span></div>
+  <aside class="notes">C6 · 2:00–2:35. Dejar correr. «Seguimos al vehículo azul: con cada entrega su batería baja, como en la tarjeta de la aplicación. Termina 17 entregas y vuelve con 2,88 kilowatt-hora, sobre la reserva. Si no alcanzara, el motor habría agregado una recarga o reasignado entregas.» Es una reproducción del resultado guardado.</aside>
+</section>
+
+<!-- C7 · Parada a parada -->
+<section data-background-color="#eef1ee">
+  <div class="step"><div class="sn">4</div><div class="st">Parada a parada</div></div>
+  <h2 class="abs h2 rise" style="left:80px;top:150px;width:440px;font-size:46px">Cada parada dice cuánta batería queda.</h2>
+  <div class="zoom rise" data-d=".2" data-src="assets/product/ui-94a-paradas-y-mapa.png" data-crop="80,355,340,500" data-alt="Ampliación: lista de paradas del vehículo 1 con porcentaje de batería" style="left:80px;top:360px;width:420px;height:470px"></div>
+  <div class="shot rise" data-d=".1" style="left:580px;top:90px;width:940px;height:588px"><img src="assets/product/ui-94a-paradas-y-mapa.png" alt="Captura real: lista de paradas y mapa"></div>
+  <div class="abs" style="left:580px;top:700px;width:940px;font-size:21px;line-height:1.45">Salida al <b>60 %</b> → cliente 12 al <b>57,9 %</b> → cliente 3 al <b>55 %</b> … La lista y el mapa están vinculados: elegir una parada la marca en la ruta.</div>
+  <div class="src" style="left:580px;width:900px"><span class="tag real">Captura real · main@94a4e1d · run 6018e0f3</span></div>
+  <div class="rail"><span class="on"></span><span class="on"></span><span class="on"></span><span class="on"></span><span></span></div>
+  <aside class="notes">C7 · 2:35–3:00. Demo: pestaña «Paradas», Vehículo 1. «Parada a parada, la herramienta dice cuánta batería queda: sale al 60 %, llega al cliente 12 con 57,9 %, al 3 con 55 %. Es lo que Carla necesita para confiar en el plan antes de despachar.»</aside>
+</section>
+
+<!-- C8 · Paso 5 Comprobar -->
+<section data-background-color="#eef1ee">
+  <div class="step"><div class="sn">5</div><div class="st">Comprobar y comunicar</div></div>
+  <h2 class="abs h2 rise" style="left:80px;top:150px;width:520px;font-size:46px">Lo que se cumple, y lo que no se sabe, está escrito.</h2>
+  <div class="zoom rise" data-d=".2" data-src="assets/product/ui-94a-datos-y-limites.png" data-crop="470,690,420,240" data-alt="Ampliación: comprobación independiente, todo cumple" style="left:80px;top:380px;width:560px;height:320px"></div>
+  <div class="zoom rise" data-d=".4" data-src="assets/product/ui-94a-datos-y-limites.png" data-crop="470,605,620,45" data-alt="Ampliación: CO2 evitado no disponible por falta de referencia" style="left:80px;top:722px;width:560px;height:41px"></div>
+  <div class="shot rise" data-d=".1" style="left:700px;top:90px;width:820px;height:513px"><img src="assets/product/ui-94a-datos-y-limites.png" alt="Captura real: resultados del cálculo, datos y límites"></div>
+  <div class="abs" style="left:700px;top:630px;width:820px;font-size:21px;line-height:1.45">Siete comprobaciones independientes: <b class="green">Cumple</b>. Ahorro y CO₂ aparecen como <b>No disponible</b> cuando falta una referencia: la herramienta no inventa cifras.</div>
+  <div class="src" style="left:700px;width:820px"><span class="tag real">Captura real · main@94a4e1d · run 6018e0f3</span>&nbsp; Exporta instancia, resultado nativo y ejecución completa.</div>
+  <div class="rail"><span class="on"></span><span class="on"></span><span class="on"></span><span class="on"></span><span class="on"></span></div>
+  <aside class="notes">C8 · 3:00–3:30. Demo: «Ver resultados» → «Datos y límites». «Un validador independiente revisa flota, retorno, entregas, batería, recarga y balance: todo cumple. Y cuando falta información, como el CO₂ evitado, la herramienta lo dice en vez de inventar.» En la campaña posterior (5d8745e) sí se publicaron estimaciones con factores de Michigan; esta captura es anterior.</aside>
+</section>
+
+<!-- C9 · Bajo la interfaz -->
+<section data-background-color="#f5f6f1">
+  <div class="abs k" style="left:80px;top:96px">Bajo la interfaz</div>
+  <h2 class="abs h2 rise" style="left:80px;top:140px;width:1440px;font-size:52px">La IA generativa ajusta la búsqueda; nunca la física.</h2>
+  <div class="abs" data-part="roles" style="left:80px;top:330px;width:1440px"></div>
+  <div class="src">Amazon Bedrock (us.openai.gpt-5.6-luna, us-east-1). Cohorte C de la campaña 5d8745e: 16/16 corridas con cambios del LLM aceptados, 0 respaldos; mejora a la política fija, no aún a reglas locales fuertes. La captura del producto corrió sin AWS.</div>
+  <div class="folio">ZMD Mobility · C · 09</div>
+  <aside class="notes">C9 · 3:30–4:10. «Lo que no se ve: un modelo en Amazon Bedrock observa la búsqueda y propone estrategias; las heurísticas construyen rutas; el método exacto calcula cuánto podría mejorar el plan, y el validador revisa todo. En la campaña publicada, el controlador mejora a una política fija; frente a reglas fuertes aún no, y lo decimos.»</aside>
+</section>
+
+<!-- C10 · Resultado y siguiente paso -->
+<section data-background-color="#14251f" class="night">
+  <img class="logo" src="assets/brand/logo-inverse.svg" alt="ZMD Mobility">
+  <div class="abs k" style="left:80px;top:200px">En el caso oficial</div>
+  <div class="abs num mint" style="left:72px;top:250px;font-size:180px"><span class="count" data-to="20">20</span>/20</div>
+  <div class="abs h3" style="left:80px;top:410px;width:680px;color:#fff">entregas con retorno al depósito<br><span class="mint">24,7 % menos energía</span> que una referencia simple</div>
+  <div class="abs" style="left:80px;top:530px;width:640px">
+    <div class="k" style="margin-bottom:14px">Siguiente paso con CASE</div>
+    <div style="font-size:22px;line-height:1.8;color:#fff">
+      <div class="rise" data-d=".3"><span class="mint">●</span>&nbsp; Probar el flujo con un operador real</div>
+      <div class="rise" data-d=".42"><span class="mint">●</span>&nbsp; Medir tiempo de planificación y errores evitados</div>
+      <div class="rise" data-d=".54"><span class="mint">●</span>&nbsp; Cargar la red y la flota de otra ciudad</div>
+    </div>
+  </div>
+  <div class="zoom rise" data-d=".3" data-src="assets/product/ui-94a-inicio-resultados.png" data-crop="278,258,1116,512" style="left:800px;top:250px;width:720px;height:330px;box-shadow:0 30px 80px #0006"></div>
+  <div class="abs small" style="left:800px;top:600px;width:720px">Inicio de la aplicación: flota, entregas y energía del run 6018e0f3 (captura real).</div>
+  <div class="abs" data-part="team" style="left:80px;top:760px;color:#fff"></div>
+  <div class="src" style="left:800px;top:820px;width:720px">20/20 y 24,7 %: campaña publicada main@5d8745e, energía modelada frente a referencia greedy con los mismos clientes. Piloto: propuesta, no acuerdo.</div>
+  <aside class="notes">C10 · 4:10–5:00. «En el caso oficial: veinte de veinte entregas con retorno, y 24,7 % menos energía modelada que una referencia simple. El siguiente paso es probar este flujo con un operador real junto a CASE y medir tiempo de planificación y errores evitados. Somos Diego, Daniel y Lucas. Gracias.»</aside>
+</section>
+
+<section data-part="backups" data-deck="C"></section>
+
+</div></div>
+<script src="vendor/reveal/reveal.js"></script>
+<script src="vendor/reveal/plugin/notes/notes.js"></script>
+<script src="vendor/motion/motion-14.2.0.js"></script>
+<script src="shared/data.js?v=2"></script>
+<script src="shared/parts.js?v=2"></script>
+<script src="shared/deck.js?v=2"></script>
+<script>ZMD.init();</script>
+</body>
+</html>

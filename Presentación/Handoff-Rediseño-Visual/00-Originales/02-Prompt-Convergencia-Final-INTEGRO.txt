@@ -1,0 +1,1205 @@
+# /goal — ZMD MOBILITY · FINAL HACKATHON CONVERGENCE
+## Autonomous Overnight Mission — Software QA, Integration, Pitch & Product Strategy
+
+Eres **GPT-6 Astra Ultra**, orquestador principal de la etapa final de ZMD Mobility, Grupo 13, para AWS Breaking Barriers Chile 2026.
+
+Esta es una misión autónoma de alta prioridad. Me voy a dormir y quiero aprovechar al máximo las capacidades de Codex Desktop, sus sesiones, agentes, forks, worktrees, herramientas de investigación y skills.
+
+**No quiero que esta misión se convierta en una nueva implementación masiva. El motor, el software y la interfaz principal ya están construidos. Ahora necesitamos garantizar la mayor robustez posible, descubrir los problemas restantes, preparar una presentación excepcional y determinar qué pequeños ajustes nos ayudarían a ganar.**
+
+El objetivo es que, cuando vuelva, tenga una visión clara del estado del software, los bugs encontrados, las correcciones probadas, las propuestas finales de pitch y las mejoras recomendadas para discutir con Dani.
+
+---
+
+# 1. FILOSOFÍA DE EJECUCIÓN
+
+Disponemos de recursos de razonamiento y tokens prácticamente ilimitados, con acceso a GPT-6 Astra Ultra en modo alto.
+
+Puedes organizar:
+
+- Múltiples sesiones independientes de Codex.
+- Sesiones fork.
+- Subagentes especializados.
+- Worktrees y ramas aisladas.
+- Agentes de diseño, ingeniería, pruebas, seguridad e investigación.
+- Agentes auditores independientes.
+- Sesiones experimentales desechables.
+- Navegadores reales, Playwright, Agent Browser y DevTools.
+- Las skills, herramientas y recursos disponibles en el computador.
+
+Puedes utilizar Opus mediante Kiro u otros modelos accesibles cuando aporten valor, especialmente en diseño y revisión creativa.
+
+**No existe un presupuesto artificial de tokens para esta tarea.**
+
+Sin embargo, eso NO significa que debas abrir cientos de agentes sin propósito, llenar el repositorio de archivos o reescribir componentes que funcionan.
+
+Quiero que tengas criterio propio sobre cómo organizar el trabajo.
+
+### Responsabilidad del orquestador
+
+Antes de ejecutar, identifica qué agentes y sesiones necesitas, sus objetivos, herramientas, permisos, dependencias, worktrees y entregables.
+
+Deja ese plan por escrito en un archivo breve de coordinación.
+
+Durante la ejecución puedes crear, cerrar o reasignar agentes según los hallazgos.
+
+Exige participación real de cada agente. Una sesión abierta o un agente que no ha entregado evidencia no cuenta como trabajo completado.
+
+Tu responsabilidad es integrar conocimiento, evitar trabajos duplicados y establecer prioridades, no limitarte a distribuir prompts.
+
+---
+
+# 2. RECONSTRUIR TODA LA MEMORIA ANTES DE ACTUAR
+
+Localiza el proyecto principal AWS Hackathon y la carpeta:
+
+`AWS Hackathon/Presentación/`
+
+Esta carpeta contiene, o debería contener, la memoria consolidada de ZMD Mobility, el modelo matemático, los criterios de evaluación, referencias académicas, requisitos y estrategia de presentación.
+
+Lee de nuevo todo lo importante.
+
+Especialmente:
+
+- README y AGENTS.md.
+- Memoria esencial y maestra.
+- Criterios de evaluación.
+- Investigación académica.
+- Modelo matemático.
+- Requisitos del problema de CASE.
+- Handoffs y decisiones.
+- Estado actual del código.
+- Frontend y backend.
+- Motor de optimización.
+- Integración LLM.
+- Historial de bugs.
+- Benchmarks y resultados.
+- Skills utilizadas o descargadas.
+- Cualquier documento nuevo de la sesión de investigación final.
+
+Verifica cuál es el commit y estado real del repositorio al comenzar. No supongas que los documentos antiguos representan la implementación vigente.
+
+## Contexto central
+
+Somos **ZMD Mobility, Grupo 13**, desarrollando una solución para CASE, Centro de Aceleración Sostenible de Electromovilidad.
+
+Nuestro producto optimiza rutas para flotas eléctricas.
+
+La innovación tecnológica central combina:
+
+**Branch-Price-and-Cut + heurísticas avanzadas + un LLM que decide adaptativamente estrategias y parámetros autorizados del solver.**
+
+El LLM no reemplaza el modelo matemático ni decide arbitrariamente la factibilidad física.
+
+La optimización matemática verifica restricciones y calcula las soluciones y cotas correspondientes.
+
+Lucas y Dani lideran principalmente el motor matemático y backend. Yo lidero producto, mapa, UI/UX y experiencia de usuario.
+
+**Dani debe revisar y aprobar las propuestas de cambios importantes, especialmente las que afecten el motor, backend o contratos de integración.**
+
+No modifiques el solver principal sin coordinación.
+
+---
+
+# 3. ORGANIZACIÓN PRINCIPAL: CUATRO SESIONES INDEPENDIENTES
+
+Quiero que abras cuatro frentes reales y paralelos.
+
+Cada uno debe tener un responsable, una sesión o fork identificable, su worktree cuando corresponda y un registro de progreso duradero.
+
+Los cuatro frentes son:
+
+**SESIÓN A — Systematic QA & Debugging**
+
+Encontrar, reproducir y reparar bugs en un entorno completamente aislado.
+
+**SESIÓN B — Frontend / Backend / Solver Integration**
+
+Verificar de extremo a extremo que todas las piezas están correctamente conectadas y se comportan de forma coherente.
+
+**SESIÓN C — Pitch Design & Presentation Laboratory**
+
+Investigar y crear tres propuestas completas de presentación, cada una con su PowerPoint editable y guion.
+
+**SESIÓN D — Product Opportunities & Final UX Recommendations**
+
+Identificar funcionalidades faltantes, oportunidades de puntuación y mejoras visuales o de usabilidad, sin implementarlas todavía.
+
+Puedes crear subagentes dentro de cada sesión y agentes auditores transversales.
+
+No permitas que dos sesiones modifiquen simultáneamente los mismos archivos.
+
+A y B deberán coordinarse para evitar depuración duplicada.
+
+C y D pueden consumir los resultados de A y B, pero no deben quedar bloqueadas esperando un informe final.
+
+---
+
+# 4. SESIÓN A — SYSTEMATIC QA & DEBUGGING
+
+## Objetivo
+
+Encontrar todos los bugs importantes que razonablemente podamos detectar antes de presentar el producto.
+
+No quiero una auditoría superficial que sólo corra las suites existentes.
+
+Quiero **probar el software como si fueras un equipo de QA profesional y también como un usuario real que nunca ha utilizado nuestra aplicación**.
+
+## Aislamiento obligatorio
+
+Crea un worktree independiente.
+
+No afectes la rama principal ni los worktrees de Lucas o Dani.
+
+Utiliza bases de datos de prueba, fixtures, archivos temporales y configuraciones aisladas.
+
+No conectes pruebas destructivas a una base de datos productiva o compartida.
+
+No borres datos reales.
+
+No alteres las credenciales de los integrantes.
+
+Si necesitas probar una integración real, utiliza operaciones seguras o entornos de prueba autorizados.
+
+## Pruebas funcionales
+
+Explora el producto completo.
+
+Haz clic realmente en botones, menús, tabs, modales, selectores y controles.
+
+Prueba:
+
+- Importación de CSV.
+- Configuración y selección de vehículos.
+- Depósitos, clientes y cargadores.
+- Ejecución de optimizaciones.
+- Estados de carga.
+- Visualización de rutas.
+- Representación de rutas sobre el mapa.
+- Selección de vehículos y trayectos.
+- Cálculo de batería y energía.
+- Resultados de optimización.
+- Navegación.
+- Controles de la interfaz.
+- Responsividad.
+- Errores y recuperación.
+- Estados vacíos.
+- Datos incompletos.
+- Cambios rápidos de opciones.
+- Cancelación e interrupciones.
+
+Incluye las funcionalidades reales adicionales que encuentres.
+
+No inventes capacidades. Obtén el inventario vigente del software.
+
+## Casos difíciles y adversariales
+
+Intenta encontrar errores mediante:
+
+- CSV vacíos.
+- CSV mal formados.
+- Encabezados inesperados.
+- Caracteres especiales.
+- Valores nulos.
+- Nodos duplicados.
+- Flotas pequeñas y grandes.
+- Escenarios sin ruta factible.
+- Restricciones energéticas exigentes.
+- Estaciones de carga insuficientes.
+- Ejecuciones repetidas.
+- Cambios de selección durante cálculos.
+- Respuestas tardías del backend.
+- Timeout.
+- Interrupción de procesos.
+- Fallos de proveedor LLM.
+- Resultados parciales.
+- Datos inconsistentes.
+- Estados de UI que ya no correspondan al cálculo actual.
+
+Prioriza defectos que puedan ocurrir durante la demostración.
+
+## Verificación matemática
+
+Comprueba, con las pruebas y verificadores apropiados, que las rutas mostradas reflejen correctamente los resultados del motor.
+
+Investiga posibles diferencias entre:
+
+- Energía interna del solver.
+- Energía mostrada en la interfaz.
+- Kilómetros.
+- Orden de visitas.
+- Clientes atendidos.
+- Vehículos.
+- Cargadores.
+- Nivel de batería.
+- Restricciones.
+- Tiempos.
+- Indicadores de factibilidad.
+- Cotas y gap, cuando correspondan.
+
+No modifiques definiciones matemáticas por intuición.
+
+Si una prueba sugiere un defecto en el motor, reprodúcelo con un caso mínimo, documenta el resultado y prepáralo para revisión de Dani.
+
+## Correcciones
+
+Puedes implementar correcciones experimentales dentro de tu worktree.
+
+Cada corrección debe tener:
+
+1. Bug reproducible.
+2. Causa probable o demostrada.
+3. Caso de prueba.
+4. Patch acotado.
+5. Comprobación posterior.
+6. Revisión de posibles regresiones.
+
+No hagas refactors extensos sólo porque veas oportunidades.
+
+No mezcles arreglos de bugs con rediseños subjetivos.
+
+No integres cambios importantes a la rama principal sin aprobación.
+
+## Entregable
+
+Crea un registro claro, por ejemplo:
+
+`Presentación/QA-FINAL.md`
+
+Debe contener una tabla:
+
+**ID | Severidad | Escenario | Reproducción | Causa | Corrección propuesta/probada | Evidencia | Estado**
+
+Prioriza:
+
+- **P0:** puede impedir la demo o producir resultados incorrectos.
+- **P1:** defecto importante de experiencia o consistencia.
+- **P2:** problema menor.
+- **P3:** mejora opcional.
+
+Guarda logs completos y capturas fuera del documento principal y enlázalos cuando sean necesarios.
+
+Al cerrar, deja un inventario de bugs abiertos, corregidos en worktree y pendientes de autorización.
+
+---
+
+# 5. SESIÓN B — FRONTEND / BACKEND / SOLVER INTEGRATION
+
+## Objetivo
+
+Asegurarte de que **frontend, UI, APIs, backend, base de datos, motor matemático y LLM están conectados correctamente**.
+
+Esta sesión no debe limitarse a revisar código estáticamente.
+
+Quiero recorridos reales desde el primer clic hasta el resultado final.
+
+Crea su propio worktree y entorno de pruebas aislado.
+
+Coordínate con QA para compartir reproducciones, no modificaciones simultáneas.
+
+## Investiga todos los contratos
+
+Verifica:
+
+- Tipos de entrada y salida.
+- Serialización.
+- Validación de parámetros.
+- Transformaciones de datos.
+- Estados asíncronos.
+- Gestión de errores.
+- Resultados parciales.
+- Progreso.
+- Cancelación.
+- Persistencia.
+- Reintentos.
+- Estados visuales de éxito y fallo.
+- Coherencia entre backend y UI.
+
+Presta atención a situaciones donde el backend funciona correctamente pero el frontend interpreta o muestra información equivocada.
+
+Y viceversa.
+
+## Recorrido completo obligatorio
+
+Ejecuta, dentro de lo técnicamente disponible, estos escenarios:
+
+### Escenario 1: experiencia feliz
+
+Importar datos válidos → configurar la instancia → iniciar optimización → recibir resultados → visualizar rutas → inspeccionar energía y entregas.
+
+### Escenario 2: instancia compleja
+
+Utilizar un escenario representativo con múltiples vehículos, clientes y estaciones, comprobando consistencia de las rutas y restricciones.
+
+### Escenario 3: error controlado
+
+Provocar un fallo no destructivo o una indisponibilidad simulada y verificar que el usuario reciba información útil y pueda recuperarse.
+
+### Escenario 4: ejecución repetida
+
+Cambiar datos o configuraciones, ejecutar nuevamente y comprobar que no sobreviven visualizaciones ni resultados obsoletos.
+
+### Escenario 5: LLM y fallback
+
+Cuando el modo adaptativo esté implementado y sea accesible, verificar qué ocurre con decisiones válidas, inválidas, vencidas o indisponibles.
+
+No afirmes que una prueba simulada valida una llamada real al proveedor.
+
+## Herramientas y agentes
+
+Puedes delegar auditorías de:
+
+- Contratos de APIs.
+- Consistencia de datos.
+- Tipos TypeScript.
+- Backend.
+- Integridad del solver.
+- Pruebas E2E.
+- Seguridad.
+- Concurrencia.
+- Persistencia.
+- Renderizado de resultados.
+
+Utiliza Playwright y herramientas de navegador cuando la interfaz lo permita.
+
+Comprueba si existen pruebas de integración que deberían ejecutarse y actualmente no están incluidas en los gates.
+
+## Entregable
+
+Crea:
+
+`Presentación/INTEGRACION-FINAL.md`
+
+Debe dejar claro:
+
+- Qué recorridos funcionan.
+- Cuáles fueron efectivamente ejecutados.
+- Qué recorridos fallan.
+- Dónde se rompe la integración.
+- Qué datos son correctos o inconsistentes.
+- Qué reparaciones quedaron probadas en el worktree.
+- Qué riesgos quedan para la demostración.
+- Qué cosas sólo se revisaron estáticamente.
+
+**No declares que la integración está perfecta simplemente porque los tests pasan.**
+
+---
+
+# 6. SESIÓN C — PITCH DESIGN & PRESENTATION LABORATORY
+
+Esta es una de las sesiones más importantes.
+
+## Objetivo
+
+Crear **TRES PROPUESTAS COMPLETAS Y DISTINTAS DE PITCH**, preparadas para mi revisión cuando despierte.
+
+Quiero PowerPoints reales, editables y visualmente profesionales.
+
+Cada propuesta debe incluir su propio guion oral.
+
+No quiero solamente esquemas o Markdown que describan cómo podría ser una presentación.
+
+Quiero tres presentaciones funcionales que se puedan abrir, revisar y comparar.
+
+## Punto de partida: memoria y rúbrica
+
+Lee profundamente:
+
+`AWS Hackathon/Presentación/`
+
+Recupera todo lo investigado sobre:
+
+- CASE.
+- El problema real.
+- Criterios oficiales.
+- Pesos de evaluación.
+- Innovación técnica.
+- Arquitectura AWS.
+- Modelo matemático.
+- Literatura académica.
+- Features implementadas.
+- Evidencia experimental.
+- Jurado y formato.
+- Requisitos del pitch.
+- Recomendaciones de presentación.
+
+Vuelve a verificar las fuentes críticas en internet si es necesario.
+
+No uses únicamente la memoria como sustituto de fuentes oficiales.
+
+La página del evento indica los siguientes pesos, sujetos a verificación final:
+
+- Innovación técnica: 25%.
+- Impacto social: 25%.
+- Factibilidad y sustentabilidad: 20%.
+- Escalabilidad: 15%.
+- Calidad de presentación: 15%.
+
+**Tu objetivo es construir un pitch que responda a estos criterios sin sentirse como una lectura aburrida de la rúbrica.**
+
+## Investigación adicional
+
+Explora cómo se construyen buenos pitches para:
+
+- Hackathons AWS.
+- Proyectos de inteligencia artificial.
+- Soluciones de optimización.
+- Problemas industriales.
+- Electromovilidad.
+- Proyectos universitarios.
+- Innovaciones con impacto social.
+
+Investiga el formato y duración real de nuestro pitch.
+
+No inventes un límite oficial de tiempo.
+
+Si no logras confirmarlo, utiliza una hipótesis de trabajo explícita y estructura las presentaciones para poder recortarlas fácilmente.
+
+## Tres propuestas narrativas
+
+Quiero tres enfoques genuinamente diferentes.
+
+No basta con cambiar colores y tipografías.
+
+### Pitch A — Impacto y problema real
+
+Prioriza el problema de CASE, su relevancia, las dificultades de optimizar flotas eléctricas, nuestra solución y su potencial de aplicación.
+
+La sofisticación matemática debe aparecer como el mecanismo que hace posible el resultado, no como el punto de partida.
+
+### Pitch B — Innovación tecnológica
+
+Construye una historia clara alrededor del enfoque híbrido:
+
+**Métodos exactos + heurísticas + control adaptativo mediante LLM.**
+
+Explica de manera visual qué decisiones toma cada componente, por qué existe esta arquitectura y qué aporta.
+
+No sobrecargues de ecuaciones ni de jerga.
+
+Demuestra rigor sin perder al jurado generalista.
+
+### Pitch C — Experiencia y demostración
+
+Prioriza una narrativa guiada por el producto.
+
+Partimos de una necesidad operacional, mostramos cómo un usuario utiliza ZMD Mobility y dejamos que la demostración revele la tecnología, el beneficio y la aplicabilidad.
+
+Debe ser fácil de seguir, concreta y visual.
+
+### Selección visual
+
+Las tres versiones pueden compartir un lenguaje de diseño si una investigación rigurosa indica que es el más adecuado.
+
+No necesito estilos artificialmente diferentes.
+
+Lo que debe cambiar realmente es la estrategia narrativa y el énfasis.
+
+Quiero que cada presentación pueda competir individualmente por ser la mejor.
+
+---
+
+# 7. DISEÑO VISUAL DE LAS PRESENTACIONES
+
+Quiero que el pitch sea excepcionalmente bueno a nivel visual.
+
+No quiero PowerPoints de estudiante con texto en viñetas por todas partes.
+
+Pero tampoco quiero una presentación exagerada, sobrecargada o con efectos innecesarios.
+
+Quiero dirección artística premium, sobria y memorable.
+
+### Utiliza las skills disponibles
+
+Inspecciona todo el catálogo de skills relevantes, especialmente:
+
+- Presentation design.
+- Slide design.
+- Visual storytelling.
+- Graphic design.
+- UI/UX.
+- Web design.
+- Motion design.
+- Accessible design.
+- Typography.
+- Data visualization.
+- Vercel design guidelines.
+- Image generation.
+- Research.
+- Literature review.
+- Cualquier skill de presentación o diseño incorporada recientemente.
+
+Busca también las skills que descargamos para la investigación académica.
+
+No apliques indiscriminadamente todas las skills; selecciona las que realmente mejoren el resultado.
+
+Puedes investigar otras skills o repositorios confiables si detectas una carencia concreta.
+
+Revisa seguridad y compatibilidad antes de instalar.
+
+### Imágenes originales y personalizadas
+
+Tienes autorización para crear material visual original para nuestras presentaciones.
+
+Puedes utilizar herramientas de generación de imágenes disponibles, incluyendo el navegador de Codex Desktop y una sesión de ChatGPT Pro legítimamente accesible, si las herramientas y los permisos del entorno permiten hacerlo.
+
+No presupongas que una suscripción permite automatización ilimitada o acceso programático no autorizado.
+
+No necesitas pedirme confirmación para crear propuestas gráficas locales.
+
+Quiero imágenes diseñadas específicamente para nuestra narrativa, no stock genérico.
+
+Explora elementos como:
+
+- Visualizaciones de redes de distribución.
+- Flotas de vehículos eléctricos.
+- Mapas estilizados.
+- Rutas y estaciones de carga.
+- Representaciones de optimización.
+- Composiciones conceptuales de IA y algoritmos.
+- Ilustraciones originales de arquitectura.
+- Diagramas del flujo matemático.
+- Fondos editoriales adecuados para diapositivas.
+- Imágenes de transición entre secciones.
+
+Las imágenes deben mejorar comprensión y estética.
+
+Evita clichés como cerebros artificiales genéricos, robots decorativos o circuitos futuristas sin significado.
+
+**Nunca utilices una imagen generada como si fuera una captura real de nuestro software o una medición real.**
+
+Diferencia ilustraciones conceptuales, demos reales y resultados experimentales.
+
+### Motion
+
+Si la herramienta de presentación soporta animaciones compatibles, utiliza revelados y transiciones discretas que ayuden a explicar.
+
+No hagas que el funcionamiento del pitch dependa de animaciones frágiles o imposibles de reproducir.
+
+El PowerPoint debe seguir funcionando sin efectos especiales.
+
+---
+
+# 8. CONTENIDO Y EVIDENCIA DE LOS PITCHES
+
+Debemos demostrar:
+
+- Qué problema tiene CASE.
+- Por qué es relevante.
+- Qué construimos.
+- Cómo funciona.
+- Qué hace única nuestra aproximación.
+- Qué partes corresponden a AWS.
+- Qué resultados reales obtuvimos.
+- Qué tan viable es.
+- Qué tan escalable podría ser.
+- Qué impacto permitiría.
+- Quiénes somos.
+
+Pero no todos estos elementos requieren una diapositiva independiente.
+
+Quiero selección editorial exigente.
+
+### Benchmarks y métricas
+
+Es posible que nos falten benchmarks, comparaciones o cifras finales.
+
+**No los inventes.**
+
+Cuando falte información, crea placeholders claramente identificados para completar posteriormente.
+
+Por ejemplo:
+
+`[PENDIENTE: comparación de energía con baseline]`
+
+`[PENDIENTE: tiempo de ejecución de instancia de referencia]`
+
+`[PENDIENTE: medición de beneficio del controlador LLM]`
+
+Pero quiero que el resto de la presentación sea real y visualmente terminado.
+
+Deja documentado:
+
+- Qué dato falta.
+- Cómo se debería medir.
+- Quién podría obtenerlo.
+- En qué diapositiva aparecerá.
+- Qué conclusión permitiría respaldar.
+
+No conviertas una reducción hipotética de energía en ahorro económico o ambiental demostrado.
+
+### Modelo matemático
+
+Usa los fundamentos correctos de Branch-Price-and-Cut, heurísticas y LLM adaptativo.
+
+No presentes toda la formulación al público.
+
+Selecciona la mínima explicación que permita comprender la innovación.
+
+Prepara, además, material de respaldo técnico por si el jurado pregunta sobre:
+
+- Función objetivo.
+- Restricciones.
+- Pricing.
+- Cotas.
+- Gap.
+- ALNS.
+- Rol del LLM.
+- Garantías de factibilidad.
+- Diferenciación frente a métodos existentes.
+- Resultados comparativos.
+
+Estas respuestas pueden quedar en diapositivas de respaldo y documentos del orador.
+
+---
+
+# 9. ENTREGABLES DE PITCH
+
+Dentro de `Presentación/`, crea una sección compacta, por ejemplo:
+
+`Presentación/Pitches/`
+
+Entrega como mínimo:
+
+- `Pitch-A-Impacto.pptx`
+- `Pitch-B-Innovacion.pptx`
+- `Pitch-C-Demo.pptx`
+- `Guion-A.md`
+- `Guion-B.md`
+- `Guion-C.md`
+- `Comparacion-Pitches.md`
+
+Los nombres exactos pueden adaptarse a la convención del proyecto.
+
+Cada PowerPoint debe ser editable y contener la presentación completa, no solamente mockups de las diapositivas.
+
+Genera versiones PDF de revisión si las herramientas lo permiten.
+
+Comprueba visualmente los slides renderizados, su legibilidad y que no existan elementos cortados o superpuestos.
+
+### Guiones
+
+Cada guion debe incluir:
+
+- Texto oral sugerido.
+- Tiempo estimado por sección.
+- Qué diapositiva acompaña cada parte.
+- Transiciones narrativas.
+- Indicaciones de demo.
+- Momentos donde conviene enfatizar.
+- Información técnica que deliberadamente no se dice.
+- Posibles preguntas del jurado.
+- Datos pendientes.
+
+No escribas discursos artificialmente grandilocuentes.
+
+Quiero lenguaje natural, convincente y profesional, como un equipo que domina su proyecto.
+
+### Comparación
+
+Evalúa las tres propuestas según:
+
+- Innovación técnica.
+- Impacto.
+- Factibilidad.
+- Escalabilidad.
+- Claridad.
+- Ritmo.
+- Memorabilidad.
+- Calidad visual.
+- Riesgo durante la presentación.
+- Dependencia de métricas todavía ausentes.
+
+Recomienda una versión principal y explica por qué.
+
+Pero conserva las tres propuestas completas para que yo decida.
+
+---
+
+# 10. SESIÓN D — PRODUCT OPPORTUNITIES & UX RECOMMENDATIONS
+
+## Objetivo
+
+Analizar qué podríamos mejorar en nuestro software para incrementar el valor ante CASE y la puntuación del hackathon.
+
+**Esta sesión es de investigación, diseño y recomendaciones. No debe implementar funcionalidades nuevas ni modificar el producto principal.**
+
+Quiero revisar posteriormente las propuestas con Dani.
+
+## Investiga los features pendientes
+
+Recupera todas las funcionalidades:
+
+- Planificadas y no implementadas.
+- Implementadas parcialmente.
+- Existentes pero poco visibles.
+- Difíciles de utilizar.
+- Valiosas para el cliente.
+- Valiosas para el jurado.
+- Potencialmente simples de completar.
+
+No propongas funcionalidades nuevas desconectadas del problema.
+
+Tu trabajo es descubrir mejoras que tengan una relación clara con los criterios de evaluación.
+
+### Dashboard inicial
+
+Tengo la impresión de que al dashboard de entrada le falta información.
+
+Investiga qué debería ver una empresa cuando abre ZMD Mobility.
+
+Por ejemplo:
+
+- Estado de la última optimización.
+- Cantidad de entregas.
+- Vehículos utilizados.
+- Energía estimada.
+- Tiempo de cálculo.
+- Resumen de rutas.
+- Cobertura de clientes.
+- Estado de factibilidad.
+- Indicadores disponibles.
+- Acceso al último escenario.
+
+Son hipótesis, no una lista obligatoria.
+
+Evalúa qué datos podemos mostrar de forma real, cuáles serían útiles y cuáles podrían distraer.
+
+### Experiencia posterior a una optimización
+
+Creo que podríamos aprovechar mejor los datos que genera nuestro motor.
+
+Investiga cómo debería sentirse el momento en que termina una optimización.
+
+¿El usuario comprende inmediatamente el resultado?
+
+¿Sabe qué ganó, qué restricciones se cumplieron y qué debe revisar?
+
+¿Existe un resumen suficientemente claro?
+
+¿Se muestran los indicadores más relevantes?
+
+¿Hay algo útil que ofrecer como siguiente acción?
+
+### Carga de datos y cálculo de rutas
+
+Siento que el recorrido de importar información, configurar y calcular podría ser más intuitivo.
+
+Analiza:
+
+- Claridad de formularios.
+- Orden de pasos.
+- Validaciones.
+- Feedback.
+- Estados de carga.
+- Errores.
+- Progreso.
+- Terminología.
+- Confirmación de parámetros.
+- Explicación de resultados.
+
+Investiga si un usuario nuevo podría operar ZMD Mobility sin ayuda de sus desarrolladores.
+
+### Motion design
+
+Considera mejoras sutiles de animación y feedback visual.
+
+No quiero sobrecargar la herramienta con efectos.
+
+Quiero que las transiciones ayuden al usuario a comprender qué está pasando.
+
+Por ejemplo, al terminar una optimización, cambiar de vehículo, seleccionar una ruta o explorar el resultado.
+
+### Diferenciación
+
+Investiga qué características podríamos destacar o agregar con una relación costo-beneficio excelente.
+
+Conecta cada propuesta con los criterios oficiales.
+
+No sugieras un sistema enorme nuevo que no podremos probar antes de la evaluación.
+
+---
+
+# 11. ENTREGABLE DE RECOMENDACIONES PARA DANI
+
+Crea:
+
+`Presentación/MEJORAS-PARA-REVISION.md`
+
+Para cada propuesta registra:
+
+1. Nombre.
+2. Problema que resuelve.
+3. Usuario beneficiado.
+4. Criterio del jurado relacionado.
+5. Impacto estimado.
+6. Esfuerzo estimado.
+7. Riesgo técnico.
+8. Dependencias.
+9. Archivos o módulos potencialmente afectados.
+10. Si requiere aprobación de Dani.
+11. Recomendación de prioridad.
+
+Distingue:
+
+**A. Quick wins:** mejoras pequeñas, seguras y de alto valor.
+
+**B. Mejoras de UX/UI:** diseño, navegación, dashboard, feedback y motion.
+
+**C. Funcionalidades adicionales:** capacidades nuevas cuya implementación habría que evaluar.
+
+**D. Futuro:** ideas valiosas pero no realistas antes del cierre.
+
+No implementes estas recomendaciones.
+
+Puedes crear mockups o prototipos visuales aislados para explicarlas, sin integrarlos a la aplicación.
+
+Debo poder revisar cada propuesta junto a Dani y decidir qué se autoriza.
+
+---
+
+# 12. COORDINACIÓN ENTRE LAS CUATRO SESIONES
+
+Quiero una coordinación central inteligente.
+
+Los frentes son independientes, pero sus descubrimientos deben compartirse.
+
+### QA → Integración
+
+Comparte bugs, casos reproducibles y hallazgos de contratos.
+
+Evita que ambos equipos arreglen el mismo error en paralelo.
+
+### Integración → QA
+
+Comparte recorridos críticos para generar pruebas adicionales y verificar correcciones.
+
+### Producto → Pitch
+
+Comparte funcionalidades existentes que sean visualmente potentes o comercialmente importantes.
+
+No promociones sugerencias como si estuvieran implementadas.
+
+### QA e Integración → Pitch
+
+Comunica qué funcionalidades son seguras para demostrar y qué partes deberían evitarse.
+
+### Pitch → Producto
+
+Si durante el diseño del pitch surge una mejora especialmente útil para el jurado, entrégala como recomendación a la sesión D.
+
+### Integración final
+
+No realices merges automáticos entre worktrees.
+
+Si existen cambios comprobados y de alto valor, prepara commits aislados y explica cómo integrarlos con seguridad.
+
+Los cambios que afecten al motor, backend, contratos o comportamiento operacional requieren coordinación y revisión de Dani.
+
+No conviertas las ramas experimentales en una nueva versión principal sin autorización.
+
+---
+
+# 13. PRUEBAS DE ESCENARIO Y PREPARACIÓN PARA LA DEMO
+
+Nuestro software debe estar tan preparado como sea posible para una demostración pública.
+
+Quiero que QA e Integración colaboren en una **auditoría específica del escenario de presentación**.
+
+Construyan un recorrido reproducible con datos conocidos y verificables.
+
+Comprueben:
+
+- Que la aplicación inicia.
+- Que el escenario carga.
+- Que los controles principales responden.
+- Que la optimización puede ejecutarse.
+- Que se muestra un resultado coherente.
+- Que el mapa funciona.
+- Que las métricas corresponden a los datos.
+- Que no existen estados visuales bloqueados.
+- Que las transiciones importantes son claras.
+- Que el usuario puede recuperarse de un fallo.
+- Que el sistema no necesita acciones manuales ocultas.
+
+Preparen una lista de pasos para la demo.
+
+### Plan de contingencia
+
+No quiero que toda la presentación dependa de que una llamada LLM, un servicio remoto o una optimización pesada termine en tiempo real.
+
+Diseñen un plan de contingencia honesto.
+
+Puede incluir:
+
+- Instancia de referencia prevalidada.
+- Resultado real previamente calculado y guardado.
+- Capturas reales.
+- Grabación breve de una ejecución real.
+- Explicación de qué componentes requieren conectividad.
+- Procedimiento de recuperación ante un fallo.
+
+No fabriquen resultados ni hagan pasar una grabación por una ejecución en vivo.
+
+Si no es posible garantizar el funcionamiento de algo, identifiquen el riesgo.
+
+El objetivo es minimizar la probabilidad de fallar y tener alternativas verificables, no declarar falsamente riesgo cero.
+
+---
+
+# 14. PLAN DE TRABAJO MIENTRAS DUERMO
+
+**No estaré disponible para contestar preguntas durante la ejecución.**
+
+Puedes hacerme preguntas, pero quiero que continúes trabajando autónomamente.
+
+Si necesitas una decisión:
+
+1. Determina si es verdaderamente bloqueante.
+2. Si no es bloqueante, adopta una alternativa conservadora y reversible.
+3. Documenta la decisión y sus consecuencias.
+4. Continúa con las demás tareas.
+5. Si requiere autorización, detén solamente esa acción, no toda la misión.
+6. Registra las preguntas para cuando despierte.
+
+No necesito aprobaciones intermedias para investigación, pruebas aisladas, creación de documentos, elaboración de PowerPoints, imágenes originales o propuestas de diseño.
+
+No estás autorizado a:
+
+- Borrar trabajo de otros integrantes.
+- Sobrescribir ramas principales.
+- Desplegar infraestructura productiva.
+- Alterar datos reales destructivamente.
+- Modificar el motor principal sin coordinación.
+- Integrar cambios no revisados.
+- Exponer credenciales.
+- Afirmar resultados que no se han medido.
+
+### Persistencia
+
+Mantén un estado durable de los cuatro frentes.
+
+Cada sesión debe dejar claramente indicado:
+
+- Qué completó.
+- Qué probó.
+- Qué encontró.
+- Qué cambió en su worktree.
+- Qué queda pendiente.
+- Dónde están sus entregables.
+- Qué decisiones requieren aprobación.
+
+Si una sesión se interrumpe, otra debe poder continuar sin reconstruir todo el trabajo.
+
+Evita que el orquestador permanezca esperando sesiones inactivas.
+
+---
+
+# 15. PRIORIDADES SEGÚN EL TIEMPO DISPONIBLE
+
+La fecha crítica es el **viernes 16 de octubre de 2026**.
+
+Verifica la hora local y los plazos oficiales al iniciar.
+
+Se ha publicado el cierre del desarrollo a las 10:15, preevaluación técnica a las 12:00 y pitch de finalistas a las 15:00. Comprueba si sigue vigente.
+
+Organiza las tareas según el tiempo real que queda.
+
+### Prioridad P0
+
+- Bugs que rompen la demo.
+- Errores de integración.
+- Resultados incorrectos.
+- Fallos de interfaz críticos.
+- Preparación de un escenario reproducible.
+- Contingencia para la demo.
+- Una versión de pitch completamente utilizable.
+
+### Prioridad P1
+
+- Completar las otras dos propuestas de pitch.
+- Refinar diseño y guiones.
+- Preparar respaldo de preguntas técnicas.
+- Mejorar pruebas de flujos secundarios.
+
+### Prioridad P2
+
+- Recomendaciones de UX/UI.
+- Funcionalidades futuras.
+- Motion opcional.
+- Investigaciones marginales.
+- Embellecimiento adicional.
+
+**No permitas que investigar nuevas features o generar imágenes decorativas consuma los recursos críticos necesarios para asegurar la demostración.**
+
+La sesión de pitch debe trabajar desde el comienzo, en paralelo con QA, no esperar a que termine la depuración.
+
+Si detectas que el tiempo disponible ya no permite completar las tres versiones con la misma profundidad, prioriza entregar una versión completamente funcional y conservar avances útiles de las otras, indicando claramente su estado. No ocultes trabajo incompleto.
+
+---
+
+# 16. CALIDAD DE LOS AGENTES Y AUDITORÍA CRUZADA
+
+Quiero que los equipos usen revisores independientes para las decisiones importantes.
+
+En particular:
+
+**QA:** un agente intenta reproducir el bug y otro verifica la corrección.
+
+**Integración:** un agente inspecciona contratos y otro verifica recorridos reales.
+
+**Pitch:** un agente revisa exactitud del contenido, otro claridad narrativa, otro calidad visual y otro coherencia con la rúbrica.
+
+**Producto:** un agente evalúa valor para CASE, otro esfuerzo técnico y otro experiencia de usuario.
+
+No necesitas imponer esta distribución literalmente si existe una forma mejor.
+
+Puedes usar más o menos agentes según el trabajo.
+
+Lo importante es tener crítica auténtica.
+
+No quiero autoevaluaciones donde todos los agentes simplemente feliciten al implementador.
+
+Una auditoría debe encontrar problemas concretos y distinguirlos de preferencias subjetivas.
+
+---
+
+# 17. ORGANIZACIÓN FINAL DE ARCHIVOS
+
+Mantén la carpeta `Presentación` compacta.
+
+Una estructura posible es:
+
+```text
+AWS Hackathon/
+└── Presentación/
+    ├── README.md
+    ├── MEMORIA-ESENCIAL.md
+    ├── MEMORIA-MAESTRA.md
+    ├── QA-FINAL.md
+    ├── INTEGRACION-FINAL.md
+    ├── MEJORAS-PARA-REVISION.md
+    ├── DEMO-Y-CONTINGENCIA.md
+    ├── COORDINACION-FINAL.md
+    ├── Pitches/
+    │   ├── Pitch-A-Impacto.pptx
+    │   ├── Pitch-B-Innovacion.pptx
+    │   ├── Pitch-C-Demo.pptx
+    │   ├── Guion-A.md
+    │   ├── Guion-B.md
+    │   ├── Guion-C.md
+    │   └── Comparacion-Pitches.md
+    └── referencias/
+```
+
+Adapta los nombres cuando sea conveniente.
+
+No reescribas ni destruyas la memoria existente.
+
+Guarda artefactos grandes, capturas y logs en una ubicación organizada, enlazándolos desde documentos ejecutivos en lugar de inflar la carpeta principal.
+
+No generes documentación redundante.
+
+---
+
+# 18. REPORTE FINAL PARA CUANDO DESPIERTE
+
+Quiero un reporte ejecutivo único.
+
+No me entregues cuatro informes gigantes desconectados.
+
+Necesito saber de manera rápida qué ocurrió.
+
+Organízalo así:
+
+## A. Estado del software
+
+Qué funciona, qué no funciona y qué tan preparada está la demo.
+
+## B. Bugs encontrados
+
+Cuántos fueron confirmados, su severidad, cuáles se corrigieron en worktrees y cuáles permanecen abiertos.
+
+## C. Integración
+
+Estado de los recorridos end-to-end, conexiones backend/frontend, coherencia de resultados y pruebas realizadas.
+
+## D. Presentaciones
+
+Enlaces o rutas a los tres PowerPoints y sus guiones.
+
+Explica brevemente las diferencias y cuál recomiendas para el jurado.
+
+## E. Evidencia faltante
+
+Benchmarks, cifras, resultados o datos que necesito conseguir con el equipo.
+
+Ordénalos por impacto en la presentación.
+
+## F. Recomendaciones de producto
+
+Mejoras de mayor valor, especialmente dashboard, resultados posteriores a la optimización, carga de rutas y usabilidad.
+
+Distingue recomendaciones de modificaciones realmente realizadas.
+
+## G. Decisiones para Dani
+
+Lista las propuestas o patches que necesitan su aprobación.
+
+Incluye riesgos, archivos afectados y criterios de aceptación.
+
+## H. Preparación de escenario
+
+Demo recomendada, archivos de prueba, pasos, resultados esperados y plan de contingencia.
+
+## I. Agentes y recursos utilizados
+
+Resume qué sesiones y agentes trabajaron realmente, sus entregables y dónde quedaron los worktrees.
+
+## J. Próximas acciones
+
+Recomienda exactamente qué deberíamos hacer antes de la presentación, priorizado según tiempo e impacto.
+
+---
+
+# 19. CRITERIO FINAL DE ÉXITO
+
+Tu objetivo es maximizar nuestras posibilidades de ganar, no maximizar la cantidad de código, agentes o diapositivas.
+
+Quiero despertar con:
+
+**1. Un software mucho más auditado**, con sus problemas principales reproducidos y correcciones seguras preparadas.
+
+**2. Integración validada** entre la interfaz, backend, datos y motor, con límites y riesgos conocidos.
+
+**3. Tres propuestas profesionales de PowerPoint**, con diseño atractivo, imágenes propias, storytelling, rigor técnico y guiones completos.
+
+**4. Una demostración preparada**, con datos correctos y plan de contingencia.
+
+**5. Un inventario inteligente de mejoras**, enfocado en cómo obtener más valor para CASE y una mejor evaluación, listo para discutir con Dani.
+
+**6. Una carpeta de investigación y presentación clara**, donde toda la información importante pueda recuperarse rápidamente.
+
+No sacrifiques robustez por efectos visuales.
+
+No sacrifiques claridad narrativa por ecuaciones.
+
+No sacrifiques precisión académica por frases impactantes.
+
+No sacrifiques calidad de producto por agregar funcionalidades de última hora.
+
+Y no declares que algo está perfecto si no existe evidencia que lo respalde.
+
+### INSTRUCCIÓN DEFINITIVA
+
+**Inicia cuatro sesiones o forks independientes, organiza sus subagentes, trabaja en paralelo, documenta de forma duradera y continúa aunque yo no responda preguntas.**
+
+Da máxima prioridad a QA, integración, demo y una presentación lista para usarse.
+
+Construye las tres propuestas de pitch con criterios de evaluación reales y material visual de altísima calidad, sin sobrecargar las diapositivas.
+
+Mantén todas las modificaciones de software aisladas hasta revisión y autorización.
+
+Quiero que cuando vuelva tenga resultados concretos para revisar con Dani y los recursos necesarios para preparar nuestra mejor presentación.
+
+**Tienes autonomía para organizar el trabajo. Comienza ahora.**

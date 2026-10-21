@@ -1,0 +1,15 @@
+{
+  "url": "https://overpass-api.de/api/interpreter",
+  "method": "POST",
+  "query": "[out:json][timeout:180];way[\"highway\"~\"^(motorway|trunk|primary|secondary|tertiary|residential|unclassified|motorway_link|trunk_link|primary_link|secondary_link)$\"](42.212051,-83.893209,42.337056,-83.644326);out geom;",
+  "bbox_swne": [
+    42.21205095999999,
+    -83.89320853599999,
+    42.33705604,
+    -83.64432566400001
+  ],
+  "margin": 0.08,
+  "downloaded_utc": "2026-10-16T14:02:36+00:00",
+  "bytes": 7958813,
+  "license": "ODbL 1.0 — © OpenStreetMap contributors"
+}

@@ -1,0 +1,55 @@
+{
+  "date": "2026-10-16",
+  "method": "Wikimedia Commons primary API exact titles",
+  "results": [
+    {
+      "title": "File:Beauchef 851, FCFM Universidad de Chile, Santiago 20231215.jpg",
+      "exists": true,
+      "width": 2806,
+      "height": 4209,
+      "license": "CC BY-SA 4.0"
+    },
+    {
+      "title": "File:Bus de RED 100% eléctrico por la Alameda.jpg",
+      "exists": true,
+      "width": 8000,
+      "height": 4500,
+      "license": "CC BY 4.0"
+    },
+    {
+      "title": "File:Estación de carga eléctrica Terminal Alameda.jpg",
+      "exists": true,
+      "width": 8000,
+      "height": 6000,
+      "license": "CC BY-SA 4.0"
+    },
+    {
+      "title": "File:Furgón eléctrico de reparto Chilexpress.jpg",
+      "exists": true,
+      "width": 8000,
+      "height": 4500,
+      "license": "CC BY 4.0"
+    },
+    {
+      "title": "File:Santiago de Chile, panorámica.jpg",
+      "exists": true,
+      "width": 8296,
+      "height": 1312,
+      "license": "CC BY-SA 4.0"
+    },
+    {
+      "title": "File:Skyline of Santiago, Chile.jpg",
+      "exists": true,
+      "width": 5760,
+      "height": 3840,
+      "license": "CC0"
+    },
+    {
+      "title": "File:Tricimoto eléctrica de Correos de Chile.jpg",
+      "exists": true,
+      "width": 8000,
+      "height": 4500,
+      "license": "CC BY-SA 4.0"
+    }
+  ]
+}

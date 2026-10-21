@@ -1,0 +1,47 @@
+<!doctype html>
+<html lang="es">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>ZMD Mobility · Pitches</title>
+<link rel="icon" href="assets/brand/symbol.svg">
+<style>
+  :root { --green:#08795f; --ink:#19332c; --paper:#f5f6f1; --muted:#5b6b64; --line:#d6ded8; --night:#14251f; --mint:#88e1bd;
+    --font:-apple-system, BlinkMacSystemFont, "SF Pro Display", Inter, "Segoe UI", system-ui, sans-serif; }
+  * { box-sizing:border-box; }
+  body { margin:0; font-family:var(--font); background:var(--paper); color:var(--ink); -webkit-font-smoothing:antialiased; }
+  main { max-width:1180px; margin:0 auto; padding:56px 24px 80px; }
+  header img { height:40px; }
+  h1 { font-size:clamp(34px, 5vw, 56px); letter-spacing:-.035em; line-height:1; margin:40px 0 12px; }
+  p.lead { font-size:19px; color:var(--muted); max-width:720px; line-height:1.5; margin:0 0 40px; }
+  .grid { display:grid; grid-template-columns:repeat(auto-fit, minmax(300px, 1fr)); gap:22px; }
+  a.card { display:block; text-decoration:none; color:inherit; background:#fff; border:1px solid #e0e5eb; border-radius:16px; overflow:hidden; box-shadow:0 8px 30px #172b4512; transition:transform .25s cubic-bezier(.22,1,.36,1), box-shadow .25s; }
+  a.card:hover { transform:translateY(-4px); box-shadow:0 18px 50px #172b4522; }
+  a.card img { display:block; width:100%; aspect-ratio:16/9; object-fit:cover; background:var(--night); }
+  .c { padding:20px 22px 22px; }
+  .k { font-size:13px; font-weight:700; letter-spacing:.16em; text-transform:uppercase; color:var(--green); }
+  .c h2 { font-size:26px; letter-spacing:-.02em; margin:8px 0 8px; }
+  .c p { margin:0; color:var(--muted); line-height:1.5; font-size:16px; }
+  .links { display:flex; gap:14px; margin-top:14px; font-size:14px; }
+  .links a { color:var(--green); font-weight:600; }
+  footer { margin-top:44px; font-size:14px; color:var(--muted); line-height:1.6; border-top:1px solid var(--line); padding-top:20px; }
+  kbd { font:600 12px var(--font); border:1px solid var(--line); border-radius:5px; padding:1px 6px; background:#fff; }
+</style>
+</head>
+<body>
+<main>
+  <header><img src="assets/brand/logo.svg" alt="ZMD Mobility"></header>
+  <h1>¿Alcanza la batería?</h1>
+  <p class="lead">Pitch final de ZMD Mobility · Grupo 13 · Desafío CASE · AWS Breaking Barriers Chile 2026.</p>
+  <div class="grid">
+    <a class="card" href="Pitch/"><img src="revision/Pitch/s-01.png" alt=""><div class="c"><div class="k">Pitch final</div><h2>Abrir presentación</h2><p>Problema, demo, cómo funciona, resultado, la IA a escala y la petición a CASE.</p></div></a>
+  </div>
+  <div class="links"><a href="guiones/Guion-Pitch.md">Guion</a><a href="pdf/Pitch.pdf">PDF de contingencia</a><a href="PROCEDENCIA.md">Procedencia</a></div>
+  <footer>
+    Navegar con <kbd>→</kbd> <kbd>←</kbd> o espacio. <kbd>S</kbd> abre la vista del orador con guion y tiempos. <kbd>F</kbd> pantalla completa. <kbd>Esc</kbd> vista general.<br>
+    Sin animaciones: añadir <code>?static</code> a la dirección. Si el navegador bloquea archivos locales, servir la carpeta con <code>python3 -m http.server</code>.<br>
+    Las animaciones de rutas reproducen un plan guardado desde la aplicación; no son cálculos en vivo.
+  </footer>
+</main>
+</body>
+</html>

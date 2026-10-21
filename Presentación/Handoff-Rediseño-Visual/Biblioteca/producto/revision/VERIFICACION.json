@@ -1,0 +1,17 @@
+{
+  "asset_entries": 35,
+  "all_asset_files_exist": true,
+  "all_dimensions_present": true,
+  "sha_matches": true,
+  "total_files": 74,
+  "total_bytes": 8080395,
+  "visual_review": "24 main slides by contact sheets;4 enlarged;8 benchmark charts enlarged; selected actual UI originals.",
+  "gpt_response_observed": true,
+  "software_modified": false,
+  "aws_calls": 0,
+  "solver_runs": 0,
+  "gallery_local_links": 93,
+  "gallery_missing_links": [],
+  "embedded_xlsx_crc_ok": true,
+  "all_hashes_match": true
+}

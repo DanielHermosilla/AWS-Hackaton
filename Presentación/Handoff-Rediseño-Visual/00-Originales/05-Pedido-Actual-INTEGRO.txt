@@ -1,0 +1,5 @@
+no me gustó los resultaods visuales pero:&#x20;
+
+confirma haz un handoff para otra LLM el cual incluya:&#x20;
+
+- la memoria completa o acceso a los archivos de memoria que investigamos en zmd memory, junto con lo qu epedi de como necesitamos que quede el prompt, las preferencias y todo . no puedes perder nadad de lo que te te pedi en el prompt original, explica el contexto de q avanzaste en esas 3 demos, y todo. y antes de eso, despliega todos los agentes que puedas, que se metan a sesiones de gpt browser y crea una "libreria" fotografica para que tenga recursos para poder agregar a la persentacion.  al final necesito que me dejes un contexto completio con la memoria, que necesito, una libreria, y todos los recursos, accesoa. a las skilss y carpetas para perfeccionar enormemente las 3 opciones. incluye dentro del prompt tambien que el problema de las 3 opciones no es la info que tienen , aunque siempre es mejorable, sino que es la calidad visual y de como mostramos y representamos la informacion. tambien tiene libertad de meterse al repo del software para entender mejor como funciona y podeer extraer recursos visuales etc.

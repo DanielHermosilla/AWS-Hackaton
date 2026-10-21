@@ -1,0 +1,979 @@
+{
+  "status": "passed",
+  "concept": 44,
+  "date": "2026-10-15",
+  "checks": [
+    {
+      "name": "ICO contains 16, 32 and 48px frames",
+      "passed": true,
+      "evidence": null
+    },
+    {
+      "name": "ICO 16px frame is the exact PNG",
+      "passed": true,
+      "evidence": null
+    },
+    {
+      "name": "ICO 32px frame is the exact PNG",
+      "passed": true,
+      "evidence": null
+    },
+    {
+      "name": "ICO 48px frame is the exact PNG",
+      "passed": true,
+      "evidence": null
+    },
+    {
+      "name": "Symbol hash matches the received Opus geometry",
+      "passed": true,
+      "evidence": "184c5494d1e240deb30838464edd1a65523cf2cf60a7ca6d060646f881669833"
+    },
+    {
+      "name": "Original SVG files remain byte-identical",
+      "passed": true,
+      "evidence": null
+    },
+    {
+      "name": "logo-black.svg: vector only and no external dependencies",
+      "passed": true,
+      "evidence": null
+    },
+    {
+      "name": "logo-black.svg: all approved symbol shapes unchanged",
+      "passed": true,
+      "evidence": null
+    },
+    {
+      "name": "logo-black.svg: matching intrinsic ratio",
+      "passed": true,
+      "evidence": null
+    },
+    {
+      "name": "logo-inverse.svg: vector only and no external dependencies",
+      "passed": true,
+      "evidence": null
+    },
+    {
+      "name": "logo-inverse.svg: all approved symbol shapes unchanged",
+      "passed": true,
+      "evidence": null
+    },
+    {
+      "name": "logo-inverse.svg: matching intrinsic ratio",
+      "passed": true,
+      "evidence": null
+    },
+    {
+      "name": "logo-white.svg: vector only and no external dependencies",
+      "passed": true,
+      "evidence": null
+    },
+    {
+      "name": "logo-white.svg: all approved symbol shapes unchanged",
+      "passed": true,
+      "evidence": null
+    },
+    {
+      "name": "logo-white.svg: matching intrinsic ratio",
+      "passed": true,
+      "evidence": null
+    },
+    {
+      "name": "logo.svg: vector only and no external dependencies",
+      "passed": true,
+      "evidence": null
+    },
+    {
+      "name": "logo.svg: all approved symbol shapes unchanged",
+      "passed": true,
+      "evidence": null
+    },
+    {
+      "name": "logo.svg: matching intrinsic ratio",
+      "passed": true,
+      "evidence": null
+    },
+    {
+      "name": "signature-black.svg: vector only and no external dependencies",
+      "passed": true,
+      "evidence": null
+    },
+    {
+      "name": "signature-black.svg: all approved symbol shapes unchanged",
+      "passed": true,
+      "evidence": null
+    },
+    {
+      "name": "signature-black.svg: matching intrinsic ratio",
+      "passed": true,
+      "evidence": null
+    },
+    {
+      "name": "signature-inverse.svg: vector only and no external dependencies",
+      "passed": true,
+      "evidence": null
+    },
+    {
+      "name": "signature-inverse.svg: all approved symbol shapes unchanged",
+      "passed": true,
+      "evidence": null
+    },
+    {
+      "name": "signature-inverse.svg: matching intrinsic ratio",
+      "passed": true,
+      "evidence": null
+    },
+    {
+      "name": "signature-white.svg: vector only and no external dependencies",
+      "passed": true,
+      "evidence": null
+    },
+    {
+      "name": "signature-white.svg: all approved symbol shapes unchanged",
+      "passed": true,
+      "evidence": null
+    },
+    {
+      "name": "signature-white.svg: matching intrinsic ratio",
+      "passed": true,
+      "evidence": null
+    },
+    {
+      "name": "signature.svg: vector only and no external dependencies",
+      "passed": true,
+      "evidence": null
+    },
+    {
+      "name": "signature.svg: all approved symbol shapes unchanged",
+      "passed": true,
+      "evidence": null
+    },
+    {
+      "name": "signature.svg: matching intrinsic ratio",
+      "passed": true,
+      "evidence": null
+    },
+    {
+      "name": "symbol-black.svg: vector only and no external dependencies",
+      "passed": true,
+      "evidence": null
+    },
+    {
+      "name": "symbol-black.svg: all approved symbol shapes unchanged",
+      "passed": true,
+      "evidence": null
+    },
+    {
+      "name": "symbol-black.svg: matching intrinsic ratio",
+      "passed": true,
+      "evidence": null
+    },
+    {
+      "name": "symbol-currentcolor.svg: vector only and no external dependencies",
+      "passed": true,
+      "evidence": null
+    },
+    {
+      "name": "symbol-currentcolor.svg: all approved symbol shapes unchanged",
+      "passed": true,
+      "evidence": null
+    },
+    {
+      "name": "symbol-currentcolor.svg: matching intrinsic ratio",
+      "passed": true,
+      "evidence": null
+    },
+    {
+      "name": "symbol-ink.svg: vector only and no external dependencies",
+      "passed": true,
+      "evidence": null
+    },
+    {
+      "name": "symbol-ink.svg: all approved symbol shapes unchanged",
+      "passed": true,
+      "evidence": null
+    },
+    {
+      "name": "symbol-ink.svg: matching intrinsic ratio",
+      "passed": true,
+      "evidence": null
+    },
+    {
+      "name": "symbol-mint.svg: vector only and no external dependencies",
+      "passed": true,
+      "evidence": null
+    },
+    {
+      "name": "symbol-mint.svg: all approved symbol shapes unchanged",
+      "passed": true,
+      "evidence": null
+    },
+    {
+      "name": "symbol-mint.svg: matching intrinsic ratio",
+      "passed": true,
+      "evidence": null
+    },
+    {
+      "name": "symbol-white.svg: vector only and no external dependencies",
+      "passed": true,
+      "evidence": null
+    },
+    {
+      "name": "symbol-white.svg: all approved symbol shapes unchanged",
+      "passed": true,
+      "evidence": null
+    },
+    {
+      "name": "symbol-white.svg: matching intrinsic ratio",
+      "passed": true,
+      "evidence": null
+    },
+    {
+      "name": "symbol.svg: vector only and no external dependencies",
+      "passed": true,
+      "evidence": null
+    },
+    {
+      "name": "symbol.svg: all approved symbol shapes unchanged",
+      "passed": true,
+      "evidence": null
+    },
+    {
+      "name": "symbol.svg: matching intrinsic ratio",
+      "passed": true,
+      "evidence": null
+    },
+    {
+      "name": "logo-1088.png: transparent background with visible art",
+      "passed": true,
+      "evidence": null
+    },
+    {
+      "name": "logo-1088.png: no clipped paint",
+      "passed": true,
+      "evidence": [
+        46,
+        63,
+        989,
+        197
+      ]
+    },
+    {
+      "name": "logo-1088.png: embedded color profile",
+      "passed": true,
+      "evidence": null
+    },
+    {
+      "name": "logo-2176.png: transparent background with visible art",
+      "passed": true,
+      "evidence": null
+    },
+    {
+      "name": "logo-2176.png: no clipped paint",
+      "passed": true,
+      "evidence": [
+        94,
+        125,
+        1980,
+        396
+      ]
+    },
+    {
+      "name": "logo-2176.png: embedded color profile",
+      "passed": true,
+      "evidence": null
+    },
+    {
+      "name": "logo-544.png: transparent background with visible art",
+      "passed": true,
+      "evidence": null
+    },
+    {
+      "name": "logo-544.png: no clipped paint",
+      "passed": true,
+      "evidence": [
+        23,
+        31,
+        494,
+        99
+      ]
+    },
+    {
+      "name": "logo-544.png: embedded color profile",
+      "passed": true,
+      "evidence": null
+    },
+    {
+      "name": "logo-black-1088.png: transparent background with visible art",
+      "passed": true,
+      "evidence": null
+    },
+    {
+      "name": "logo-black-1088.png: no clipped paint",
+      "passed": true,
+      "evidence": [
+        46,
+        63,
+        989,
+        197
+      ]
+    },
+    {
+      "name": "logo-black-1088.png: embedded color profile",
+      "passed": true,
+      "evidence": null
+    },
+    {
+      "name": "logo-black-2176.png: transparent background with visible art",
+      "passed": true,
+      "evidence": null
+    },
+    {
+      "name": "logo-black-2176.png: no clipped paint",
+      "passed": true,
+      "evidence": [
+        94,
+        125,
+        1980,
+        396
+      ]
+    },
+    {
+      "name": "logo-black-2176.png: embedded color profile",
+      "passed": true,
+      "evidence": null
+    },
+    {
+      "name": "logo-black-544.png: transparent background with visible art",
+      "passed": true,
+      "evidence": null
+    },
+    {
+      "name": "logo-black-544.png: no clipped paint",
+      "passed": true,
+      "evidence": [
+        23,
+        31,
+        494,
+        99
+      ]
+    },
+    {
+      "name": "logo-black-544.png: embedded color profile",
+      "passed": true,
+      "evidence": null
+    },
+    {
+      "name": "logo-inverse-1088.png: transparent background with visible art",
+      "passed": true,
+      "evidence": null
+    },
+    {
+      "name": "logo-inverse-1088.png: no clipped paint",
+      "passed": true,
+      "evidence": [
+        46,
+        63,
+        989,
+        197
+      ]
+    },
+    {
+      "name": "logo-inverse-1088.png: embedded color profile",
+      "passed": true,
+      "evidence": null
+    },
+    {
+      "name": "logo-inverse-2176.png: transparent background with visible art",
+      "passed": true,
+      "evidence": null
+    },
+    {
+      "name": "logo-inverse-2176.png: no clipped paint",
+      "passed": true,
+      "evidence": [
+        94,
+        125,
+        1980,
+        396
+      ]
+    },
+    {
+      "name": "logo-inverse-2176.png: embedded color profile",
+      "passed": true,
+      "evidence": null
+    },
+    {
+      "name": "logo-inverse-544.png: transparent background with visible art",
+      "passed": true,
+      "evidence": null
+    },
+    {
+      "name": "logo-inverse-544.png: no clipped paint",
+      "passed": true,
+      "evidence": [
+        23,
+        31,
+        494,
+        99
+      ]
+    },
+    {
+      "name": "logo-inverse-544.png: embedded color profile",
+      "passed": true,
+      "evidence": null
+    },
+    {
+      "name": "logo-white-1088.png: transparent background with visible art",
+      "passed": true,
+      "evidence": null
+    },
+    {
+      "name": "logo-white-1088.png: no clipped paint",
+      "passed": true,
+      "evidence": [
+        46,
+        63,
+        989,
+        197
+      ]
+    },
+    {
+      "name": "logo-white-1088.png: embedded color profile",
+      "passed": true,
+      "evidence": null
+    },
+    {
+      "name": "logo-white-2176.png: transparent background with visible art",
+      "passed": true,
+      "evidence": null
+    },
+    {
+      "name": "logo-white-2176.png: no clipped paint",
+      "passed": true,
+      "evidence": [
+        94,
+        125,
+        1980,
+        396
+      ]
+    },
+    {
+      "name": "logo-white-2176.png: embedded color profile",
+      "passed": true,
+      "evidence": null
+    },
+    {
+      "name": "logo-white-544.png: transparent background with visible art",
+      "passed": true,
+      "evidence": null
+    },
+    {
+      "name": "logo-white-544.png: no clipped paint",
+      "passed": true,
+      "evidence": [
+        23,
+        31,
+        494,
+        99
+      ]
+    },
+    {
+      "name": "logo-white-544.png: embedded color profile",
+      "passed": true,
+      "evidence": null
+    },
+    {
+      "name": "signature-1536.png: transparent background with visible art",
+      "passed": true,
+      "evidence": null
+    },
+    {
+      "name": "signature-1536.png: no clipped paint",
+      "passed": true,
+      "evidence": [
+        102,
+        97,
+        1434,
+        575
+      ]
+    },
+    {
+      "name": "signature-1536.png: embedded color profile",
+      "passed": true,
+      "evidence": null
+    },
+    {
+      "name": "signature-768.png: transparent background with visible art",
+      "passed": true,
+      "evidence": null
+    },
+    {
+      "name": "signature-768.png: no clipped paint",
+      "passed": true,
+      "evidence": [
+        51,
+        48,
+        717,
+        288
+      ]
+    },
+    {
+      "name": "signature-768.png: embedded color profile",
+      "passed": true,
+      "evidence": null
+    },
+    {
+      "name": "signature-black-1536.png: transparent background with visible art",
+      "passed": true,
+      "evidence": null
+    },
+    {
+      "name": "signature-black-1536.png: no clipped paint",
+      "passed": true,
+      "evidence": [
+        102,
+        97,
+        1434,
+        575
+      ]
+    },
+    {
+      "name": "signature-black-1536.png: embedded color profile",
+      "passed": true,
+      "evidence": null
+    },
+    {
+      "name": "signature-black-768.png: transparent background with visible art",
+      "passed": true,
+      "evidence": null
+    },
+    {
+      "name": "signature-black-768.png: no clipped paint",
+      "passed": true,
+      "evidence": [
+        51,
+        48,
+        717,
+        288
+      ]
+    },
+    {
+      "name": "signature-black-768.png: embedded color profile",
+      "passed": true,
+      "evidence": null
+    },
+    {
+      "name": "signature-inverse-1536.png: transparent background with visible art",
+      "passed": true,
+      "evidence": null
+    },
+    {
+      "name": "signature-inverse-1536.png: no clipped paint",
+      "passed": true,
+      "evidence": [
+        102,
+        97,
+        1434,
+        575
+      ]
+    },
+    {
+      "name": "signature-inverse-1536.png: embedded color profile",
+      "passed": true,
+      "evidence": null
+    },
+    {
+      "name": "signature-inverse-768.png: transparent background with visible art",
+      "passed": true,
+      "evidence": null
+    },
+    {
+      "name": "signature-inverse-768.png: no clipped paint",
+      "passed": true,
+      "evidence": [
+        51,
+        48,
+        717,
+        288
+      ]
+    },
+    {
+      "name": "signature-inverse-768.png: embedded color profile",
+      "passed": true,
+      "evidence": null
+    },
+    {
+      "name": "signature-white-1536.png: transparent background with visible art",
+      "passed": true,
+      "evidence": null
+    },
+    {
+      "name": "signature-white-1536.png: no clipped paint",
+      "passed": true,
+      "evidence": [
+        102,
+        97,
+        1434,
+        575
+      ]
+    },
+    {
+      "name": "signature-white-1536.png: embedded color profile",
+      "passed": true,
+      "evidence": null
+    },
+    {
+      "name": "signature-white-768.png: transparent background with visible art",
+      "passed": true,
+      "evidence": null
+    },
+    {
+      "name": "signature-white-768.png: no clipped paint",
+      "passed": true,
+      "evidence": [
+        51,
+        48,
+        717,
+        288
+      ]
+    },
+    {
+      "name": "signature-white-768.png: embedded color profile",
+      "passed": true,
+      "evidence": null
+    },
+    {
+      "name": "symbol-1024.png: transparent background with visible art",
+      "passed": true,
+      "evidence": null
+    },
+    {
+      "name": "symbol-1024.png: no clipped paint",
+      "passed": true,
+      "evidence": [
+        64,
+        234,
+        960,
+        790
+      ]
+    },
+    {
+      "name": "symbol-1024.png: embedded color profile",
+      "passed": true,
+      "evidence": null
+    },
+    {
+      "name": "symbol-256.png: transparent background with visible art",
+      "passed": true,
+      "evidence": null
+    },
+    {
+      "name": "symbol-256.png: no clipped paint",
+      "passed": true,
+      "evidence": [
+        16,
+        58,
+        240,
+        198
+      ]
+    },
+    {
+      "name": "symbol-256.png: embedded color profile",
+      "passed": true,
+      "evidence": null
+    },
+    {
+      "name": "symbol-512.png: transparent background with visible art",
+      "passed": true,
+      "evidence": null
+    },
+    {
+      "name": "symbol-512.png: no clipped paint",
+      "passed": true,
+      "evidence": [
+        32,
+        117,
+        480,
+        395
+      ]
+    },
+    {
+      "name": "symbol-512.png: embedded color profile",
+      "passed": true,
+      "evidence": null
+    },
+    {
+      "name": "symbol-ink-1024.png: transparent background with visible art",
+      "passed": true,
+      "evidence": null
+    },
+    {
+      "name": "symbol-ink-1024.png: no clipped paint",
+      "passed": true,
+      "evidence": [
+        64,
+        234,
+        960,
+        790
+      ]
+    },
+    {
+      "name": "symbol-ink-1024.png: embedded color profile",
+      "passed": true,
+      "evidence": null
+    },
+    {
+      "name": "symbol-ink-256.png: transparent background with visible art",
+      "passed": true,
+      "evidence": null
+    },
+    {
+      "name": "symbol-ink-256.png: no clipped paint",
+      "passed": true,
+      "evidence": [
+        16,
+        58,
+        240,
+        198
+      ]
+    },
+    {
+      "name": "symbol-ink-256.png: embedded color profile",
+      "passed": true,
+      "evidence": null
+    },
+    {
+      "name": "symbol-ink-512.png: transparent background with visible art",
+      "passed": true,
+      "evidence": null
+    },
+    {
+      "name": "symbol-ink-512.png: no clipped paint",
+      "passed": true,
+      "evidence": [
+        32,
+        117,
+        480,
+        395
+      ]
+    },
+    {
+      "name": "symbol-ink-512.png: embedded color profile",
+      "passed": true,
+      "evidence": null
+    },
+    {
+      "name": "symbol-mint-1024.png: transparent background with visible art",
+      "passed": true,
+      "evidence": null
+    },
+    {
+      "name": "symbol-mint-1024.png: no clipped paint",
+      "passed": true,
+      "evidence": [
+        64,
+        234,
+        960,
+        790
+      ]
+    },
+    {
+      "name": "symbol-mint-1024.png: embedded color profile",
+      "passed": true,
+      "evidence": null
+    },
+    {
+      "name": "symbol-mint-256.png: transparent background with visible art",
+      "passed": true,
+      "evidence": null
+    },
+    {
+      "name": "symbol-mint-256.png: no clipped paint",
+      "passed": true,
+      "evidence": [
+        16,
+        58,
+        240,
+        198
+      ]
+    },
+    {
+      "name": "symbol-mint-256.png: embedded color profile",
+      "passed": true,
+      "evidence": null
+    },
+    {
+      "name": "symbol-mint-512.png: transparent background with visible art",
+      "passed": true,
+      "evidence": null
+    },
+    {
+      "name": "symbol-mint-512.png: no clipped paint",
+      "passed": true,
+      "evidence": [
+        32,
+        117,
+        480,
+        395
+      ]
+    },
+    {
+      "name": "symbol-mint-512.png: embedded color profile",
+      "passed": true,
+      "evidence": null
+    },
+    {
+      "name": "symbol-white-1024.png: transparent background with visible art",
+      "passed": true,
+      "evidence": null
+    },
+    {
+      "name": "symbol-white-1024.png: no clipped paint",
+      "passed": true,
+      "evidence": [
+        64,
+        234,
+        960,
+        790
+      ]
+    },
+    {
+      "name": "symbol-white-1024.png: embedded color profile",
+      "passed": true,
+      "evidence": null
+    },
+    {
+      "name": "symbol-white-256.png: transparent background with visible art",
+      "passed": true,
+      "evidence": null
+    },
+    {
+      "name": "symbol-white-256.png: no clipped paint",
+      "passed": true,
+      "evidence": [
+        16,
+        58,
+        240,
+        198
+      ]
+    },
+    {
+      "name": "symbol-white-256.png: embedded color profile",
+      "passed": true,
+      "evidence": null
+    },
+    {
+      "name": "symbol-white-512.png: transparent background with visible art",
+      "passed": true,
+      "evidence": null
+    },
+    {
+      "name": "symbol-white-512.png: no clipped paint",
+      "passed": true,
+      "evidence": [
+        32,
+        117,
+        480,
+        395
+      ]
+    },
+    {
+      "name": "symbol-white-512.png: embedded color profile",
+      "passed": true,
+      "evidence": null
+    },
+    {
+      "name": "icon-192: dimensions and opaque background",
+      "passed": true,
+      "evidence": null
+    },
+    {
+      "name": "icon-maskable-192: dimensions and opaque background",
+      "passed": true,
+      "evidence": null
+    },
+    {
+      "name": "Maskable 192: symbol inside the 40% safe circle",
+      "passed": true,
+      "evidence": {
+        "maximumRadius": 67.78274116617003,
+        "safeRadius": 76.80000000000001
+      }
+    },
+    {
+      "name": "icon-512: dimensions and opaque background",
+      "passed": true,
+      "evidence": null
+    },
+    {
+      "name": "icon-maskable-512: dimensions and opaque background",
+      "passed": true,
+      "evidence": null
+    },
+    {
+      "name": "Maskable 512: symbol inside the 40% safe circle",
+      "passed": true,
+      "evidence": {
+        "maximumRadius": 180.5117724692769,
+        "safeRadius": 204.8
+      }
+    },
+    {
+      "name": "Apple touch dimensions",
+      "passed": true,
+      "evidence": null
+    },
+    {
+      "name": "Social image dimensions",
+      "passed": true,
+      "evidence": null
+    },
+    {
+      "name": "PDF contains four pages",
+      "passed": true,
+      "evidence": null
+    },
+    {
+      "name": "PDF page 1: vector artwork, no raster image objects",
+      "passed": true,
+      "evidence": null
+    },
+    {
+      "name": "PDF page 1: artwork drawing commands exist",
+      "passed": true,
+      "evidence": null
+    },
+    {
+      "name": "PDF page 2: vector artwork, no raster image objects",
+      "passed": true,
+      "evidence": null
+    },
+    {
+      "name": "PDF page 2: artwork drawing commands exist",
+      "passed": true,
+      "evidence": null
+    },
+    {
+      "name": "PDF page 3: vector artwork, no raster image objects",
+      "passed": true,
+      "evidence": null
+    },
+    {
+      "name": "PDF page 3: artwork drawing commands exist",
+      "passed": true,
+      "evidence": null
+    },
+    {
+      "name": "PDF page 4: vector artwork, no raster image objects",
+      "passed": true,
+      "evidence": null
+    },
+    {
+      "name": "PDF page 4: artwork drawing commands exist",
+      "passed": true,
+      "evidence": null
+    }
+  ],
+  "scope": "Asset structure, fidelity, export dimensions and PDF structure. Visual inspection is recorded separately."
+}

@@ -1,0 +1,247 @@
+You said:
+Estoy preparando una biblioteca visual pública para un pitch sobre planificación de entregas eléctricas. Investiga 8 fotografías o recursos institucionales de Santiago de Chile, movilidad eléctrica, contexto urbano y CASE/FCFM Universidad de Chile. Prioriza Wikimedia Commons y páginas institucionales, con autor, licencia explícita, enlace a la página y archivo original. No inventes licencias: logos/fotos institucionales sin permiso abierto deben quedar solo como referencia. Necesito imágenes de buena composición para diapositivas, no estadísticas. Distingue Santiago como contexto de eventual aplicación y Ann Arbor como geografía de un dataset; no impliques adopción por CASE ni respaldes una empresa. Sugiere uso visual y advierte restricciones. Solo información pública. Puedes navegar para investigar.
+Worked for 6m 31s
+ChatGPT said:
+Biblioteca visual para pitch de electromovilidad
+
+8 recursos públicos — Santiago, reparto eléctrico, infraestructura de carga y contexto académico FCFM/Universidad de Chile.
+
+Criterio editorial para las presentaciones:
+
+Santiago de Chile: contexto urbano de una eventual aplicación del planificador, no escenario de un piloto demostrado.
+
+Ann Arbor, Michigan: geografía del dataset utilizado; no debe presentarse como Santiago.
+
+CASE / FCFM: contexto institucional o del desafío, únicamente en los términos que puedan acreditarse. Ninguna fotografía debe insinuar adopción, validación, patrocinio o resultados operacionales.
+
+Derechos: una licencia Creative Commons permite ciertos usos de la fotografía, pero no implica autorización para utilizar marcas comerciales como respaldo del proyecto.
+
+Priorizo archivos originales de alta resolución con autoría y condiciones de reutilización identificables.
+
+8 recursos seleccionados
+
+7 fotografías de Wikimedia Commons con licencia explícita y 1 fotografía institucional con reutilización no autorizada expresamente.
+
+01. Skyline de Santiago y la cordillera
+
+Pablo García Saldaña · 2015 · 5760 × 3840 px
+
+Licencia: CC0 1.0. Reutilización permitida, sin atribución obligatoria.
+
+Uso: portada 16:9. Cielo con espacio negativo para titular y edificios en la mitad inferior.
+
+Ficha original
+
+·
+
+JPG original
+
+Wikimedia Commons
+
+02. Panorámica urbana desde Cerro Santa Lucía
+
+LBM1948 · 2008 · 8296 × 1312 px
+
+Licencia: CC BY-SA 4.0. Atribución y compartir adaptaciones bajo licencia compatible.
+
+Uso: franja panorámica o separador de capítulos. Muestra la extensión de la ciudad y la cordillera; no ideal para ocupar una diapositiva completa sin recorte.
+
+Ficha original
+
+·
+
+JPG original
+
+Wikimedia Commons
+
+03. Furgón eléctrico de última milla
+
+Igallards7 · 2023 · 8000 × 4500 px
+
+Licencia: CC BY 4.0.
+
+Uso: diapositiva del problema logístico. Excelente formato 16:9, vehículo a la izquierda y espacio libre a la derecha.
+
+Restricción: marca Chilexpress visible; no implica relación comercial, participación ni uso del software.
+
+Ficha original
+
+·
+
+JPG original
+
+Wikimedia Commons
+
+04. Bus eléctrico RED en la Alameda
+
+Igallards7 · 2023 · 8000 × 4500 px
+
+Licencia: CC BY 4.0.
+
+Uso: transición visual hacia la movilidad eléctrica en Santiago.
+
+Restricción: corresponde a transporte público de pasajeros, no a distribución de carga. No presentarlo como vehículo optimizado por la solución.
+
+Ficha original
+
+·
+
+JPG original
+
+Wikimedia Commons
+
+05. Terminal Alameda: infraestructura de carga
+
+José Ignacio Gallardo · 2022 · 8000 × 6000 px
+
+Licencia: CC BY-SA 4.0.
+
+Uso: introducir las restricciones energéticas y la infraestructura de carga. Buena composición horizontal con vehículos y patio de operaciones.
+
+Restricción: representa infraestructura real de buses, no infraestructura disponible para las rutas del dataset.
+
+Ficha original
+
+·
+
+JPG original
+
+Wikimedia Commons
+
+06. Tricimoto eléctrica de Correos de Chile
+
+José Ignacio Gallardo · 2023 · 8000 × 4500 px
+
+Licencia: CC BY-SA 4.0.
+
+Uso: fotografía de detalle sobre entregas urbanas y diversidad de vehículos eléctricos. Mejor como imagen secundaria que como portada.
+
+Restricción: aparecen trabajador, cajas y marca de Correos de Chile. No atribuirles participación en el prototipo.
+
+Ficha original
+
+·
+
+JPG original
+
+Wikimedia Commons
+
+07. Edificio Beauchef 851 — FCFM
+
+Carlos yo · 2023 · 2806 × 4209 px
+
+Licencia: CC BY-SA 4.0.
+
+Uso: contexto universitario, sede o créditos de la presentación. Fotografía vertical de arquitectura contemporánea con fachada de vidrio y vegetación.
+
+Restricción: la fotografía no constituye acreditación de respaldo académico al producto.
+
+Ficha original
+
+·
+
+JPG original
+
+Wikimedia Commons
+
+08. Lanzamiento institucional de CASE en la Universidad de Chile
+
+Publicación: Comunicaciones CASE y FCFM · octubre de 2023
+
+Licencia: no se verificó una licencia abierta para la fotografía.
+
+Autor: fotógrafo individual no identificado; las comunicaciones institucionales figuran como responsables de la publicación. Resolución nativa no verificada.
+
+Uso: referencia del contexto institucional del centro CASE y su relación con la FCFM.
+
+Restricción: referencia solamente. Solicitar autorización antes de incorporar al pitch público, especialmente por las personas identificables en la fotografía.
+
+Publicación oficial
+
+·
+
+Imagen publicada
+
+Universidad de Chile
+Verificación institucional adicional
+
+La FCFM identifica oficialmente a CASE como el Centro de Aceleración Sostenible de Electromovilidad, liderado por la Universidad de Chile, y documenta que el desafío de optimización de rutas eléctricas forma parte de la hackatón AWS Breaking Barriers celebrada entre el 14 y el 16 de octubre de 2026. Esto acredita el contexto del desafío, no que CASE haya adoptado o validado la solución del equipo. 
+Universidad de Chile
++1
+
+Fuentes institucionales pertinentes:
+
+CORFO — ficha institucional de CASE
+
+FCFM — convocatoria y desafíos de AWS Breaking Barriers
+
+Universidad de Chile — registro institucional de CASE
+
+Condiciones de uso y recomendaciones editoriales
+
+Tipo
+
+	
+
+Uso en el pitch
+
+
+
+
+CC0 1.0
+
+	
+
+Reutilización abierta, sin atribución obligatoria, aunque recomendable
+
+
+
+
+CC BY 4.0
+
+	
+
+Atribuir autor, enlazar licencia e indicar modificaciones
+
+
+
+
+CC BY-SA 4.0
+
+	
+
+Lo anterior y conservar licencia compatible para adaptaciones distribuidas
+
+
+
+
+Foto institucional sin licencia abierta
+
+	
+
+Referencia únicamente hasta obtener autorización expresa
+
+
+
+
+Vehículos con marcas
+
+	
+
+No insinuar afiliación, aval o uso del software
+
+Para las diapositivas, elegiría la 01 como portada, la 03 para el problema de última milla, la 05 para restricciones de recarga y la 07 para el contexto académico. La 08 quedaría fuera de la presentación publicada salvo autorización.
+
+Pie editorial sugerido para las imágenes ilustrativas:
+
+Imágenes de contexto. Santiago de Chile representa un posible escenario de aplicación. Los datos de prueba corresponden a Ann Arbor, Michigan. Las fotografías no representan pilotos, flotas clientes ni resultados del sistema.
+
+Todas las fotografías aquí enlazadas son recursos públicos preexistentes; no se ha generado ninguna imagen.
+
+ChatGPT can make mistakes. Check important info.
+Latest response
+
+
+
+
+High
