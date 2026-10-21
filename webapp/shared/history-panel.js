@@ -6,7 +6,7 @@ const number = value => Number.isFinite(value) ? new Intl.NumberFormat('es-CL', 
 
 // An independent input: telemetry never becomes a list of delivery locations.
 export function createHistoryPanel({host, onChange = () => {}, client = createHistoryClient()} = {}) {
-  host.innerHTML = `<div class="run-history-heading"><div><h4>Consumo con históricos</h4><span>Opcional</span></div><button id="history-aws" type="button">Conectar con AWS</button></div>
+  host.innerHTML = `<div class="run-history-heading"><div><h4>Consumo con históricos</h4><span>Opcional</span></div><button id="history-aws" type="button" hidden>Conectar con AWS</button></div>
     <p class="run-help">Adjunta mediciones eléctricas eVED u otro histórico: CSV hasta 4 GiB, JSON hasta 256 MiB. Donde haya evidencia, estimaremos el consumo por calle; en los demás tramos se usará tu consumo supuesto. Sin instancia, se cargarán las ubicaciones de la hackatón en Ann Arbor.</p>
     <p id="history-native-note" class="run-help" hidden>Este JSON ya incluye la energía de sus tramos. Para usar históricos, carga ubicaciones en CSV o crea una instancia editable.</p>
     <input id="history-file" class="run-visually-hidden" type="file" accept=".csv,.json" tabindex="-1" aria-label="Archivo de datos históricos">

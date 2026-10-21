@@ -10,6 +10,13 @@ uv sync --locked --extra dw
 AWS_PROFILE=hackathon uv run --locked --extra dw python -m backend.local_server --port 4294
 ```
 
+**Sin AWS/Bedrock (modo vigente):** ya no hay acceso a Bedrock. Se puede iniciar con
+`uv run --locked --extra dw python -m backend.local_server --port 4294` sin `AWS_PROFILE`.
+La búsqueda predeterminada es **Estándar** (sin LLM; se retiró la opción de Bedrock del
+panel y el botón «Conectar con AWS»). Sin `--graphml`, el caso original se carga con la
+red **geodésica sintética** declarada como tal; con GraphML usa calles. El asistente de
+chat funciona en modo local.
+
 Abrir `http://127.0.0.1:4294/`: el mapa carga automáticamente las ubicaciones de
 **competition en Ann Arbor, Michigan**. **Calcular rutas**, visible sobre el mapa,
 carga el histórico eléctrico eVED del servidor y ejecuta el caso con los supuestos

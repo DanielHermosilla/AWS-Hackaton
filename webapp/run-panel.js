@@ -49,7 +49,7 @@ export function initRunPanel() {
       <section class="run-card" aria-labelledby="engine-heading"><h3 id="engine-heading">Parámetros del motor</h3><div class="run-fields">
         <label>Presupuesto solver · s<input id="run-seconds" name="time_limit_seconds" type="number" min="1" max="120" step="1" value="120" required></label>
         <label>Gap de optimalidad · %<input id="run-gap" name="energy_gap_percent" type="number" min="0" max="100" step="any" value="0.5" required aria-describedby="engine-help"></label>
-        <label>Búsqueda<select id="run-policy" name="search_policy"><option value="adaptive">GPT rápido · Bedrock</option><option value="standard">Estándar</option><option value="deterministic">Determinista</option></select></label>
+        <label>Búsqueda<select id="run-policy" name="search_policy"><option value="standard">Estándar</option><option value="deterministic">Determinista</option></select></label>
         <label>Semilla<input id="run-seed" name="random_seed" type="number" min="0" max="2000000000" step="1" value="0" required></label>
       </div><p id="engine-help" class="run-help">Primero se buscan más entregas; después, menor consumo. El gap permite un pequeño margen en la energía. La semilla permite repetir la búsqueda.</p></section>
       <p id="run-message" class="run-message" role="status" aria-live="polite" tabindex="-1"></p>
@@ -329,13 +329,13 @@ export function initRunPanel() {
       const fields = Object.fromEntries([...dialog.querySelectorAll('.run-fields input, .run-fields select')]
         .filter(field => field.value !== '').map(field => [field.name, field.value]));
       dirty();
-      const prepareRequest = {api_version: API_VERSION, nodes: scenario.nodes, network_mode: 'road',
+      const prepareRequest = {api_version: API_VERSION, nodes: scenario.nodes, network_mode: scenario.network_mode || 'road',
         ...(scenario.scenario ? {scenario: scenario.scenario} : {}),
         fleet: {num_vehicles: 2, initial_soc: .6, battery_capacity_kwh: 24, reserve_kwh: 2.4, consumption_kwh_km: .2}};
       setInput({nodes: scenario.nodes, prepareRequest}, scenario.name);
       for (const [name, value] of Object.entries(fields)) $('run-form').elements.namedItem(name).value = value;
-      // Selecting the challenge always requests the real street network.
-      $('run-network').value = 'road';
+      // Streets when the server has a GraphML; otherwise the declared synthetic network.
+      $('run-network').value = scenario.network_mode || 'road';
       if (loaded.profile) history.useProfile(loaded.profile);
       synchronizeHistoryReference(history.profileId);
       $('instance-file').value = '';

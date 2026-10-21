@@ -152,7 +152,8 @@ class Handler(BaseHTTPRequestHandler):
                 params = parse_qs(parts.query, strict_parsing=True)
                 if set(params) != {"dataset"} or len(params["dataset"]) != 1:
                     raise service.SolveRequestError("Indica un único dataset de la hackatón.")
-                scenario = hackathon_scenario(params["dataset"][0])
+                scenario = hackathon_scenario(
+                    params["dataset"][0], road=self.server.runtime.graphml is not None)
                 self._send(200, {"api_version": service.API_VERSION, "scenario": scenario})
             except service.ProviderError as error:
                 self._error(error.status, error.code, str(error))

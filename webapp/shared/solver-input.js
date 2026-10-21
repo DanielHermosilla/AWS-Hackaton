@@ -288,7 +288,7 @@ export function inputFormValues(input) {
       ? instance.provenance?.consumption_kwh_km ?? instance.provenance?.energy_model?.kwh_per_km ?? ''
       : fleet.consumption_kwh_km ?? '',
     time_limit_seconds: solver.time_limit_seconds ?? 120,
-    search_policy: solver.search_policy ?? (input.request ? 'standard' : 'adaptive'),
+    search_policy: solver.search_policy ?? 'standard',
     energy_relative_gap: solver.energy_relative_gap ?? .005,
     energy_margin_percent: 100 * ((native ? instance.operations : input.prepareRequest?.operations)?.energy_margin_fraction ?? 0),
     random_seed: solver.random_seed ?? 0,

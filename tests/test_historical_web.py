@@ -337,7 +337,7 @@ def test_hackathon_endpoint_reads_local_csv_without_exposing_arbitrary_paths(
     load = scenarios.hackathon_scenario
     monkeypatch.setattr(
         scenarios, "hackathon_scenario",
-        lambda dataset: load(dataset, data_directory=tmp_path),
+        lambda dataset, **kwargs: load(dataset, data_directory=tmp_path, **kwargs),
     )
     _, fetch = history_server
     for dataset, latitude in (("competition", 42.27708), ("evaluation", 42.28)):

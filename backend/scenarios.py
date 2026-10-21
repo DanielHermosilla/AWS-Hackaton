@@ -10,7 +10,8 @@ def data_directory_path(data_directory=None):
     return Path(data_directory) if data_directory else Path(__file__).resolve().parents[1] / "data"
 
 
-def hackathon_scenario(dataset, *, data_directory=None):
+def hackathon_scenario(dataset, *, data_directory=None, road=True):
+    """Caso original; sin red vial en el servidor se declara geodésico (sin AWS ni GraphML)."""
     if dataset not in ("competition", "evaluation"):
         raise SolveRequestError("Elige competition o evaluation para el caso de la hackatón.")
     from ev_routing.inputs import load_routing_nodes
@@ -31,7 +32,7 @@ def hackathon_scenario(dataset, *, data_directory=None):
         "name": f"Hackatón · {dataset} · Ann Arbor, Michigan",
         "source_file": path.name,
         "nodes": nodes,
-        "network_mode": "road",
+        "network_mode": "road" if road else "haversine",
         "scenario": {"kind": "hackathon", "dataset": dataset},
     }
 
@@ -137,7 +138,8 @@ def simulate_hackathon(scenario, options, runtime):
 
 def load_historical_case(payload, runtime, *, data_directory=None):
     object_fields(payload, {"dataset", "simulation", "energy_profile_id"}, "caso", ("dataset",))
-    scenario = hackathon_scenario(payload["dataset"], data_directory=data_directory)
+    scenario = hackathon_scenario(
+        payload["dataset"], data_directory=data_directory, road=runtime.graphml is not None)
     if "simulation" in payload:
         scenario = simulate_hackathon(scenario, payload["simulation"], runtime)
     if "energy_profile_id" in payload:
