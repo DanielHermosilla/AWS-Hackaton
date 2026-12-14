@@ -116,7 +116,11 @@ def test_valid_empty_plan_keeps_legitimate_zero_counts_without_optimality_claim(
     assert "Se atendieron 0 entregas; quedaron 5 sin atender." in summary["resumen"]
     assert "optima (lexicografica)" not in summary["resumen"]
     response = assistant.turno("calcula")
-    assert "Plan listo: 0 entregas, 5 sin atender, 0 recarga(s)" in response.respuesta
+    assert response.resolvio is True
+    assert "0 de 5 entregas" in response.respuesta
+    assert "0 recarga" in response.respuesta
+    assert "óptim" not in response.respuesta.lower()
+    assert "optim" not in response.respuesta.lower()
 
 
 @pytest.mark.parametrize("feasible", [False, None])

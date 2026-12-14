@@ -1,30 +1,25 @@
 # Planificación de rutas y recargas para vehículos eléctricos
 
-La rama `main` integra la webapp y el motor eléctrico con GPT por AWS Bedrock.
-**Arranque local con interfaz:**
+[Mapa del código](STRUCTURE.md) · [Interfaz](webapp/README.md) · [Contrato del servidor](backend/API_CONTRACT.md) · [Guía de contribución](AGENTS.md)
 
-```bash
+## Ejecutar el panel local
+
+Desde la raíz, con `uv` instalado, prepara las dependencias y arranca el servidor.
+
+```sh
 uv sync --locked --extra dw
-AWS_PROFILE=hackathon uv run --locked --extra dw python -m backend.local_server \
-  --port 4294 --graphml artifacts/network/competition_delivery.graphml \
-  --network-profile delivery --tee
+uv run --locked --extra dw python -m backend.local_server --port 4294
 ```
 
-Abrir `http://127.0.0.1:4294/`, cargar el CSV y elegir **Calles del servidor**.
-**Cargar caso histórico** incluye las ubicaciones de Ann Arbor y `eVED_EV.csv`
-del servidor en un paso. **Simular una variante de este caso** permite reducir o
-añadir clientes y cargadores sobre esas calles, conservando el histórico. Puedes
-ajustar vehículos, batería, reserva y margen de consumo antes de calcular.
-También puedes adjuntar solo un histórico: se cargan automáticamente las
-ubicaciones del caso seleccionado. Los históricos CSV admiten hasta 4 GiB;
-los JSON históricos, hasta 256 MiB. Se requiere evidencia EV para calibrar
-consumo eléctrico por calle; combustión e híbridos no se usan como si fueran Leaf.
-El comando local encuentra `competition_delivery.graphml` en `artifacts/network/`
-automáticamente si no se indica otra ruta. El GraphML debe existir; sin él se admiten JSON elementales o preparación
-sintética explícita. La UI permite GPT-5.6 Luna `low` o el mismo motor sin LLM.
-Se mantiene gap energético de 0,5 %, con prueba y cota por fase.
-[Guía completa de integración, preparación y credenciales](docs/webapp-integration.md).
+Abre [el panel](http://127.0.0.1:4294/) y selecciona **Calcular rutas**. En **Ajustar flota y cálculo** puedes elegir la búsqueda estándar o determinista. El arranque local no requiere un perfil de AWS.
 
+El servidor usa `artifacts/network/competition_delivery.graphml` si existe. Para proporcionar otra red usa `--graphml RUTA`. Sin ese archivo el caso de ejemplo utiliza distancias geodésicas sintéticas. Indica qué red usaste al citar resultados.
+
+- [Panel y datos de entrada](webapp/README.md)
+- [Asistente del panel](docs/assist/chat_web.md) y [contrato del servidor](backend/API_CONTRACT.md)
+- [Integración de Bedrock](docs/webapp-integration.md) para la versión de la hackatón y las funciones que requieren credenciales. Comprueba la rama antes de reproducir ese flujo.
+
+## Objetivo y modelo
 
 Proyecto para la hackatón AWS Breaking Barriers Chile 2026 y el desafío de CASE, Centro de Aceleración Sostenible de Electromovilidad de la FCFM de la Universidad de Chile.
 
@@ -32,7 +27,7 @@ Queremos ayudar a un operador a planificar entregas sin quedarse sin batería: c
 
 El escenario del desafío considera dos Nissan Leaf 2013 con un 60 % de carga inicial. Las entradas actuales contienen un depósito, 20 locales y 60 cargadores. El mismo código deberá aceptar nuevas instancias y flotas parametrizadas.
 
-**Estado integrado:** webapp conectada al maestro por rutas **sin H**, pricing por coste reducido, ALNS, búsqueda memética y sub-SCIP de recombinación. Bedrock coordina políticas mediante inferencia asíncrona. Se conservan validación independiente y las referencias Pyomo/Gurobi/SCIP y GCG. El refinamiento local del panel, archivos y resultados está documentado en [la entrega de integración](docs/implementation/ZMD-FULL-INTEGRATION.md).
+**Estado integrado:** webapp conectada al maestro por rutas **sin H**, pricing por coste reducido, ALNS, búsqueda memética y sub-SCIP de recombinación. En ejecuciones adaptativas, Bedrock puede coordinar políticas mediante inferencia asíncrona. Se conservan validación independiente y las referencias Pyomo/Gurobi/SCIP y GCG. El refinamiento local del panel, archivos y resultados está documentado en [la entrega de integración](docs/implementation/ZMD-FULL-INTEGRATION.md).
 
 ## Nuestro modelamiento
 
@@ -424,6 +419,6 @@ Priorizamos código simple, modular y bibliotecas existentes. [STRUCTURE.md](STR
 Documentos de referencia:
 
 - [modelamiento.pdf](modelamiento.pdf): formulación matemática implementada.
-- [data/presentation.pptx](data/presentation.pptx): enunciado, reglas y KPI de la hackatón, distribuido localmente.
+- `data/presentation.pptx` (si tienes una copia local): enunciado, reglas y KPI de la hackatón, distribuido localmente.
 - [diccionario.md](diccionario.md): diccionario de los históricos eVED.
 - [AGENTS.md](AGENTS.md): arquitectura, contratos, reglas de implementación y trabajo en paralelo.

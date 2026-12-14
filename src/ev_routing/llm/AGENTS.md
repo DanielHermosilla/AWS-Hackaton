@@ -1,5 +1,7 @@
 # Control de búsqueda mediante Bedrock
 
+Para cambios en el chat de la web consulta [assist](../../../docs/assist/chat_web.md). Esta carpeta controla la búsqueda del solver. Usa las [pruebas del motor](../../../tests/AGENTS.md) para separar ambos recorridos.
+
 - El usuario autorizó la política adaptativa de la variante Dantzig–Wolfe.
   Centralizar llamadas reales en `bedrock.py`, con credenciales estándar,
   timeout, presupuesto de llamadas y registro de uso sin secretos.

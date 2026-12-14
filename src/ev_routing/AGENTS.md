@@ -1,5 +1,7 @@
 # Implementación de esta rama
 
+Consulta el [modelo](../../modelamiento.pdf) y el [contrato del servidor](../../backend/API_CONTRACT.md). Las políticas adaptativas tienen [reglas propias](llm/AGENTS.md). El [asistente](../../docs/assist/integracion.md) se integra por separado.
+
 - Seguir `modelamiento.pdf`: red vial elemental y entregas separadas del tránsito.
 - Comentar ecuaciones Pyomo con su número (1)–(16), unidades y significado.
 - El flujo predeterminado es `scip-routes`, maestro por rutas sin H con

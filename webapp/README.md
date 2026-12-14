@@ -2,20 +2,14 @@
 
 Interfaz HTML/CSS/JavaScript para planificar una flota eléctrica de reparto, desarrollada por ZMD Mobility. Tiene dos pantallas, Inicio y Plan, con cabecera y navegación compartidas. No requiere paquetes JavaScript ni compilación.
 
-La rama `main` conecta la interfaz con el **motor nativo de Daniel (`ev_routing`)**
-mediante el API 3.0. Desde la raíz del repositorio:
+El panel usa la [API 3.0](../backend/API_CONTRACT.md) del motor `ev_routing`. Desde la raíz del repositorio ejecuta lo siguiente.
 
 ```sh
 uv sync --locked --extra dw
-AWS_PROFILE=hackathon uv run --locked --extra dw python -m backend.local_server --port 4294
+uv run --locked --extra dw python -m backend.local_server --port 4294
 ```
 
-**Sin AWS/Bedrock (modo vigente):** ya no hay acceso a Bedrock. Se puede iniciar con
-`uv run --locked --extra dw python -m backend.local_server --port 4294` sin `AWS_PROFILE`.
-La búsqueda predeterminada es **Estándar** (sin LLM; se retiró la opción de Bedrock del
-panel y el botón «Conectar con AWS»). Sin `--graphml`, el caso original se carga con la
-red **geodésica sintética** declarada como tal; con GraphML usa calles. El asistente de
-chat funciona en modo local.
+El selector de `run-panel.js` ofrece **Estándar** y **Determinista**. El [chat](../docs/assist/chat_web.md) puede funcionar en modo local. Si no hay GraphML configurado ni un archivo predeterminado en `artifacts/network/`, el caso original usa una red sintética.
 
 Abrir `http://127.0.0.1:4294/`: el mapa carga automáticamente las ubicaciones de
 **competition en Ann Arbor, Michigan**. **Calcular rutas**, visible sobre el mapa,

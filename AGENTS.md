@@ -1,5 +1,15 @@
 # Guía de trabajo del proyecto
 
+## Antes de ejecutar
+
+Comprueba la rama con `git status -sb`. El panel del asistente se ejecuta según la [guía de interfaz](webapp/README.md). Las decisiones de integración de octubre describen el alcance de aquel trabajo. Distingue el [chat local](docs/assist/chat_web.md) de la [política adaptativa](src/ev_routing/llm/AGENTS.md). Para probar el primero no necesitas llamar a AWS.
+
+## Lectura por tarea
+
+- Interfaz y contratos del servidor → [webapp](webapp/README.md) y [API](backend/API_CONTRACT.md).
+- Solver y red → [estructura](STRUCTURE.md), [modelo](docs/model.md) y [caminos](docs/resource-paths.md).
+- Validación → [evidencia de integración](docs/main-integration-validation.md) y sección 10 de esta guía. Los resultados fechados describen su ejecución original. Comprueba la rama y los datos disponibles antes de reproducirlos.
+
 **Integración vigente autorizada por Daniel el 16-10-2026:** integrar en `main`
 la webapp y `codex/evrp-llm-search`, incluido el preprocesamiento auditado de
 `codex/investigacion-caminos-recursos`, SCIP sin H, heurísticas y GPT por Bedrock.

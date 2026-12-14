@@ -1,13 +1,15 @@
 # Cómo leer el proyecto
 
+[Pruebas](tests/AGENTS.md) · [Contrato de API](backend/API_CONTRACT.md) · [Interfaz](webapp/README.md)
+
 Flujo vigente: **CSV/GraphML → instancia → rutas sin H → SCIP → validación → JSON**.
 Pyomo/Gurobi/SCIP y GCG posicional se conservan como referencias explícitas.
 
 | Archivo | Funciones principales / propósito |
 |---|---|
-| `modelamiento.pdf` | Modelo matemático que implementamos. |
-| `modelamiento.tex` | Fuente editable: referencia posicional (1)–(24), maestro sin H (25)–(29) y perfiles (30)–(31). |
-| `diccionario.md` | Significado y unidades de los datos eVED. |
+| [modelamiento.pdf](modelamiento.pdf) | Modelo matemático que implementamos. |
+| [modelamiento.tex](modelamiento.tex) | Fuente editable: referencia posicional (1)–(24), maestro sin H (25)–(29) y perfiles (30)–(31). |
+| [diccionario.md](diccionario.md) | Significado y unidades de los datos eVED. |
 | `config/default.json` | Parámetros físicos y recursos del solver. |
 | `config/operations.example.json` | Escenario operacional ilustrativo, explícitamente parametrizado. |
 | `src/ev_routing/contracts.py` | Objetos validados: `ProblemInstance`, `SolverConfig`, rutas y resultados. |
@@ -69,7 +71,7 @@ Pyomo/Gurobi/SCIP y GCG posicional se conservan como referencias explícitas.
 | `docs/dantzig-wolfe.md` | Formulación descompuesta, decisiones admitidas, presupuesto y benchmark. |
 | `docs/orchestration.md` | Flujo del orquestador, acciones, presupuestos y demostración de las cotas energéticas. |
 | `docs/llm-head-search.md` | Integración actual, API de SCIP, trazabilidad, validación y mediciones. |
-| `docs/webapp-integration.md` | Gap energético 0,5 %, GPT-5.6 Luna probado en AWS, API Python y cambios para el futuro merge con webapp. |
+| `docs/webapp-integration.md` | Integración de octubre con AWS y contrato del motor. Para el panel local consulta `webapp/README.md`. |
 | `docs/performance-orchestrator.md` | Comparación medida, acceso real a modelos Bedrock, hashes y límites de la evidencia. |
 | `docs/benchmark-llm.md` | Comandos, familias sintéticas, métricas y controles de la evaluación del LLM. |
 | `docs/benchmarks/2026-10-16/` | PDF, gráficos, CSV y procedencia de las 436 corridas; originales masivos fuera de Git. |

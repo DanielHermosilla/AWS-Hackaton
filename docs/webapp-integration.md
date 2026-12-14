@@ -1,5 +1,7 @@
 # Webapp, motor eléctrico y GPT en `main`
 
+Esta página conserva el flujo de integración de octubre en `main`. Para ejecutar la interfaz con asistente local usa el [arranque de la webapp](../webapp/README.md). Las credenciales y políticas descritas aquí corresponden a la variante con Bedrock.
+
 `main` integra mediante merges con historia las ramas `codex/evrp-llm-search`
 (`ab67dc6`) y `codex/webapp` (`a372d03`). Se conserva la interfaz HTML/CSS/JS,
 el motor SCIP sin H y el preprocesamiento auditado de
